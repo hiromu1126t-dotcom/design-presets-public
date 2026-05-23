@@ -1,0 +1,3692 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+#gasshuku-lp-archive-20260524 {
+  box-sizing: border-box;
+  font-family: 'Noto Sans JP', 'Helvetica Neue', sans-serif;
+  font-size: 18px;
+  line-height: 1.9;
+  overflow-x: hidden;
+}
+#gasshuku-lp-archive-20260524 *, #gasshuku-lp-archive-20260524 *::before, #gasshuku-lp-archive-20260524 *::after {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+#gasshuku-lp-archive-20260524 {
+
+  --bg-dark:       #0A0B0F;
+  --bg-card:       #12141A;
+  --bg-section-alt:#16191F;
+  --text-primary:  #F0EDE8;
+  --text-secondary:#C8C6C2;
+  --text-muted:    #8A8886;
+  --gold:          #C9A84C;
+  --gold-light:    #E8C97A;
+  --gold-dark:     #8A6A28;
+  --accent-ai:     #5B8DF6;
+  --accent-result: #3DB580;
+  --accent-warn:   #E07A3C;
+  --border-subtle: rgba(201,168,76,0.3);
+  --border-card:   rgba(240,237,232,0.15);
+  --section-gap:   100px;
+  --container-max: 1080px;
+  --grid-gap:      24px;
+  --fs-hero:    clamp(40px, 5vw, 68px);
+  --fs-h1:      clamp(28px, 3.2vw, 46px);
+  --fs-body:    18px;
+}
+
+#gasshuku-lp-archive-20260524 .container {
+
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+#gasshuku-lp-archive-20260524 .section {
+
+  padding: var(--section-gap) 0;
+}
+
+#gasshuku-lp-archive-20260524 .section-eyebrow {
+
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  display: block;
+}
+
+#gasshuku-lp-archive-20260524 .section-title {
+
+  font-family: 'Noto Serif JP', Georgia, serif;
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.35;
+  color: var(--text-primary);
+  margin-bottom: 52px;
+}
+
+#gasshuku-lp-archive-20260524 .section-title-left {
+
+  text-align: left;
+}
+
+#gasshuku-lp-archive-20260524 .fade-in {
+
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+#gasshuku-lp-archive-20260524 .fade-in.visible {
+
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#gasshuku-lp-archive-20260524 .bg-dark {
+ background: var(--bg-dark); }
+
+#gasshuku-lp-archive-20260524 .bg-card {
+ background: var(--bg-card); }
+
+#gasshuku-lp-archive-20260524 .bg-alt {
+ background: var(--bg-section-alt); }
+
+#gasshuku-lp-archive-20260524 .cta-main {
+
+  display: inline-block;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  color: #0A0B0F;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: 'Noto Sans JP', sans-serif;
+  padding: 20px 48px;
+  border-radius: 50px;
+  border: none;
+  letter-spacing: 0.02em;
+  box-shadow: 0 8px 32px rgba(201,168,76,0.35);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+
+#gasshuku-lp-archive-20260524 .cta-main:hover {
+
+  transform: translateY(-3px);
+  box-shadow: 0 14px 44px rgba(201,168,76,0.5);
+}
+
+#gasshuku-lp-archive-20260524 .cta-sub {
+
+  font-size: 13px;
+  color: #9A9896;
+  text-align: center;
+  margin-top: 10px;
+  display: block;
+}
+
+#gasshuku-lp-archive-20260524 .cta-mid {
+
+  display: inline-block;
+  background: transparent;
+  color: var(--gold);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 36px;
+  border-radius: 50px;
+  border: 1.5px solid var(--gold);
+  transition: background 0.25s, color 0.25s;
+  text-decoration: none;
+}
+
+#gasshuku-lp-archive-20260524 .cta-mid:hover {
+
+  background: var(--gold);
+  color: #0A0B0F;
+}
+
+#gasshuku-lp-archive-20260524 .cta-wrap {
+
+  text-align: center;
+  margin-top: 48px;
+}
+
+#gasshuku-lp-archive-20260524 #sticky-cta {
+
+  position: fixed;
+  bottom: 24px;
+  right: 80px;
+  z-index: 200;
+  background: var(--gold);
+  color: #0A0B0F;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 14px 24px;
+  border-radius: 50px;
+  box-shadow: 0 4px 20px rgba(201,168,76,0.45);
+  text-decoration: none;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+#gasshuku-lp-archive-20260524 #sticky-cta.show {
+
+  opacity: 1;
+  pointer-events: all;
+}
+
+#gasshuku-lp-archive-20260524 #particles-canvas,
+#gasshuku-lp-archive-20260524 #particles-canvas-2 {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+}
+
+#gasshuku-lp-archive-20260524 #sec-hero {
+
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-dark);
+  overflow: hidden;
+  padding: 120px 0 80px;
+}
+
+#gasshuku-lp-archive-20260524 .hero-inner {
+
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  width: 100%;
+}
+
+#gasshuku-lp-archive-20260524 .hero-eyebrow {
+
+  font-size: 13px;
+  letter-spacing: 0.25em;
+  color: var(--gold);
+  margin-bottom: 20px;
+  display: block;
+  font-weight: 500;
+}
+
+#gasshuku-lp-archive-20260524 .hero-title {
+
+  font-family: 'Noto Serif JP', Georgia, serif;
+  font-size: var(--fs-hero);
+  font-weight: 700;
+  line-height: 1.25;
+  color: #fff;
+  margin-bottom: 28px;
+  letter-spacing: -0.01em;
+}
+
+#gasshuku-lp-archive-20260524 .hero-sub {
+
+  font-size: clamp(18px, 2.2vw, 22px);
+  color: var(--gold-light);
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+#gasshuku-lp-archive-20260524 .vsl-wrap {
+
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto 40px;
+  padding-top: 42.75%;
+  border-radius: 16px;
+  border: 1px solid var(--gold);
+  box-shadow: 0 0 40px rgba(201,168,76,0.2);
+}
+
+#gasshuku-lp-archive-20260524 .vsl-wrap iframe {
+
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  border: none;
+}
+
+#gasshuku-lp-archive-20260524 .hero-bar {
+
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 40px;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 16px 0;
+}
+
+#gasshuku-lp-archive-20260524 .hero-bar-item {
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 32px;
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+
+#gasshuku-lp-archive-20260524 .hero-bar-item + .hero-bar-item {
+
+  border-left: 1px solid var(--border-subtle);
+}
+
+#gasshuku-lp-archive-20260524 .hero-bar-item .icon {
+
+  font-size: 18px;
+}
+
+/* ── Countdown Timer ── */
+#gasshuku-lp-archive-20260524 .countdown-wrap {
+  text-align: center;
+  margin-bottom: 36px;
+}
+#gasshuku-lp-archive-20260524 .countdown-label {
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  margin-bottom: 12px;
+  display: block;
+}
+#gasshuku-lp-archive-20260524 .countdown-timer {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+#gasshuku-lp-archive-20260524 .countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 64px;
+}
+#gasshuku-lp-archive-20260524 .countdown-num {
+  font-family: 'Noto Serif JP', Georgia, serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--text-primary);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 10px 14px;
+  min-width: 64px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(201,168,76,0.12);
+}
+#gasshuku-lp-archive-20260524 .countdown-unit-label {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+#gasshuku-lp-archive-20260524 .countdown-sep {
+  font-size: 28px;
+  color: var(--gold-dark);
+  font-weight: 700;
+  padding-bottom: 20px;
+}
+#gasshuku-lp-archive-20260524 .countdown-expired {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent-warn);
+}
+
+#gasshuku-lp-archive-20260524 .hero-bar-item strong {
+
+  color: var(--text-primary);
+  font-size: 17px;
+}
+
+#gasshuku-lp-archive-20260524 .text-block {
+
+  max-width: 680px;
+  margin: 0 auto;
+  color: #C8C6C2;
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+#gasshuku-lp-archive-20260524 .text-block p {
+ margin-bottom: 20px; }
+
+#gasshuku-lp-archive-20260524 .text-block strong {
+ color: var(--text-primary); }
+
+#gasshuku-lp-archive-20260524 .emphasis-box {
+
+  background: rgba(224,122,60,0.08);
+  border-left: 3px solid var(--accent-warn);
+  padding: 20px 24px;
+  border-radius: 0 8px 8px 0;
+  margin: 32px auto;
+  max-width: 680px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+
+#gasshuku-lp-archive-20260524 .emphasis-box-gold {
+
+  background: rgba(201,168,76,0.08);
+  border: 1px solid var(--gold);
+  padding: 24px 32px;
+  border-radius: 12px;
+  margin: 32px auto;
+  max-width: 680px;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: center;
+  line-height: 1.7;
+}
+
+#gasshuku-lp-archive-20260524 .emphasis-quote {
+
+  border-left: 4px solid var(--gold);
+  padding: 12px 0 12px 24px;
+  font-family: 'Noto Serif JP', Georgia, serif;
+  font-size: 20px;
+  color: var(--text-primary);
+  margin: 32px auto;
+  max-width: 680px;
+  line-height: 1.7;
+}
+
+#gasshuku-lp-archive-20260524 .num-cards {
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+  margin: 40px 0;
+}
+
+#gasshuku-lp-archive-20260524 .num-card {
+
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 28px 20px;
+  text-align: center;
+}
+
+#gasshuku-lp-archive-20260524 .num-card .number {
+
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+#gasshuku-lp-archive-20260524 .num-card .label {
+
+  font-size: 13px;
+  color: #C8C6C2;
+  line-height: 1.5;
+}
+
+#gasshuku-lp-archive-20260524 .num-card.gold .number {
+ color: var(--gold); }
+
+#gasshuku-lp-archive-20260524 .num-card.green .number {
+ color: var(--accent-result); }
+
+#gasshuku-lp-archive-20260524 .num-card.blue .number {
+ color: var(--accent-ai); }
+
+#gasshuku-lp-archive-20260524 .cmp-table {
+
+  width: 100%;
+  border-collapse: collapse;
+  margin: 40px 0;
+  font-size: 15px;
+}
+
+#gasshuku-lp-archive-20260524 .cmp-table th, #gasshuku-lp-archive-20260524 .cmp-table td {
+
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border-card);
+  vertical-align: top;
+  line-height: 1.6;
+}
+
+#gasshuku-lp-archive-20260524 .cmp-table thead th {
+
+  background: rgba(201,168,76,0.1);
+  font-weight: 700;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+
+#gasshuku-lp-archive-20260524 .cmp-table thead th:first-child {
+ text-align: left; }
+
+#gasshuku-lp-archive-20260524 .cmp-table th:first-child {
+ color: var(--text-secondary); font-size: 13px; font-weight: 500; }
+
+#gasshuku-lp-archive-20260524 .cmp-table td {
+ color: var(--text-secondary); text-align: center; }
+
+#gasshuku-lp-archive-20260524 .cmp-table td.highlight-blue {
+
+  color: var(--accent-ai);
+  font-weight: 600;
+  background: rgba(91,141,246,0.06);
+}
+
+#gasshuku-lp-archive-20260524 .cmp-table td.strikethrough {
+ text-decoration: line-through; opacity: 0.6; }
+
+#gasshuku-lp-archive-20260524 .cmp-table td.positive {
+ color: var(--accent-result); font-weight: 600; }
+
+#gasshuku-lp-archive-20260524 .checklist {
+
+  list-style: none;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+#gasshuku-lp-archive-20260524 .checklist li {
+
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border-card);
+  color: #C8C6C2;
+  line-height: 1.7;
+}
+
+#gasshuku-lp-archive-20260524 .checklist li:last-child {
+ border-bottom: none; }
+
+#gasshuku-lp-archive-20260524 .checklist li .ck {
+
+  color: var(--accent-result);
+  font-weight: 700;
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+#gasshuku-lp-archive-20260524 .chk-cmp {
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 2px;
+  margin: 40px 0;
+}
+
+#gasshuku-lp-archive-20260524 .chk-cmp-col {
+
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#gasshuku-lp-archive-20260524 .chk-cmp-col-header {
+
+  padding: 16px 20px;
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+  letter-spacing: 0.05em;
+}
+
+#gasshuku-lp-archive-20260524 .chk-cmp-col.bad .chk-cmp-col-header {
+
+  background: rgba(224,122,60,0.15);
+  color: var(--accent-warn);
+}
+
+#gasshuku-lp-archive-20260524 .chk-cmp-col.good .chk-cmp-col-header {
+
+  background: rgba(61,181,128,0.12);
+  color: var(--accent-result);
+}
+
+#gasshuku-lp-archive-20260524 .chk-cmp-item {
+
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  border-bottom: 1px solid var(--border-card);
+}
+
+#gasshuku-lp-archive-20260524 .chk-cmp-item:last-child {
+ border-bottom: none; }
+
+#gasshuku-lp-archive-20260524 .chk-cmp-col.bad .chk-cmp-item {
+ color: var(--text-muted); }
+
+#gasshuku-lp-archive-20260524 .chk-cmp-col.bad .chk-cmp-item .mark {
+ color: var(--accent-warn); flex-shrink: 0; }
+
+#gasshuku-lp-archive-20260524 .chk-cmp-col.good .chk-cmp-item {
+ color: var(--text-primary); }
+
+#gasshuku-lp-archive-20260524 .chk-cmp-col.good .chk-cmp-item .mark {
+ color: var(--accent-result); flex-shrink: 0; }
+
+#gasshuku-lp-archive-20260524 .risk-cards {
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+  margin: 40px 0;
+}
+
+#gasshuku-lp-archive-20260524 .risk-card {
+
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 28px 20px;
+}
+
+#gasshuku-lp-archive-20260524 .risk-card-header {
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+#gasshuku-lp-archive-20260524 .risk-card-icon {
+
+  font-size: 22px;
+}
+
+#gasshuku-lp-archive-20260524 .risk-card-title {
+
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent-warn);
+}
+
+#gasshuku-lp-archive-20260524 .risk-card-row {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-card);
+  font-size: 13px;
+}
+
+#gasshuku-lp-archive-20260524 .risk-card-row:last-child {
+ border-bottom: none; }
+
+#gasshuku-lp-archive-20260524 .risk-card-row .lbl {
+ color: #9A9896; }
+
+#gasshuku-lp-archive-20260524 .risk-card-row .val-good {
+ color: var(--accent-result); font-weight: 600; }
+
+#gasshuku-lp-archive-20260524 .risk-card-row .val-bad {
+ color: var(--accent-warn); }
+
+#gasshuku-lp-archive-20260524 .agent-flow {
+
+  display: grid;
+  grid-template-columns: 1fr 48px 1fr 48px 1fr;
+  align-items: center;
+  gap: 0;
+  margin: 40px 0;
+}
+
+#gasshuku-lp-archive-20260524 .agent-box {
+
+  background: var(--bg-card);
+  border: 1px solid rgba(91,141,246,0.25);
+  border-radius: 12px;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+#gasshuku-lp-archive-20260524 .agent-box-num {
+
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--accent-ai);
+  line-height: 1;
+  margin-bottom: 6px;
+  opacity: 0.7;
+}
+
+#gasshuku-lp-archive-20260524 .agent-box-title {
+
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+#gasshuku-lp-archive-20260524 .agent-box-you {
+
+  font-size: 12px;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+#gasshuku-lp-archive-20260524 .agent-arrow {
+
+  text-align: center;
+  font-size: 24px;
+  color: var(--gold);
+}
+
+#gasshuku-lp-archive-20260524 .agent-detail-card {
+
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 24px;
+}
+
+#gasshuku-lp-archive-20260524 .agent-detail-num {
+
+  font-size: 64px;
+  font-weight: 700;
+  color: #C9A84C;
+  line-height: 1;
+  float: right;
+  margin-left: 20px;
+  text-shadow: 0 0 20px rgba(201,168,76,0.5);
+}
+
+#gasshuku-lp-archive-20260524 .agent-detail-title {
+
+  font-size: 18px;
+  font-weight: 700;
+  color: #F0EDE8;
+  margin-bottom: 16px;
+  line-height: 1.4;
+  padding-right: 80px;
+}
+
+#gasshuku-lp-archive-20260524 .agent-detail-you {
+
+  background: rgba(201,168,76,0.08);
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 13px;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 12px;
+  display: inline-block;
+}
+
+#gasshuku-lp-archive-20260524 .agent-detail-body {
+  color: #C8C6C2;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+#gasshuku-lp-archive-20260524 .ba-table {
+
+  width: 100%;
+  border-collapse: collapse;
+  margin: 40px 0;
+  font-size: 15px;
+}
+
+#gasshuku-lp-archive-20260524 .ba-table th, #gasshuku-lp-archive-20260524 .ba-table td {
+
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(240,237,232,0.2);
+  vertical-align: top;
+  line-height: 1.6;
+}
+
+#gasshuku-lp-archive-20260524 .ba-table thead th {
+
+  background: rgba(201,168,76,0.2);
+  color: #F0EDE8;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.05em;
+}
+
+#gasshuku-lp-archive-20260524 .ba-table thead th:nth-child(2) {
+ color: var(--text-muted); }
+
+#gasshuku-lp-archive-20260524 .ba-table thead th:nth-child(3) {
+ color: var(--accent-result); }
+
+#gasshuku-lp-archive-20260524 .ba-table td {
+ color: #C8C6C2; }
+
+#gasshuku-lp-archive-20260524 .ba-table td:first-child {
+ color: var(--text-muted); font-size: 13px; font-weight: 500; }
+
+#gasshuku-lp-archive-20260524 .ba-table .before-val {
+
+  color: var(--text-muted);
+  text-decoration: line-through;
+  font-size: 14px;
+}
+
+#gasshuku-lp-archive-20260524 .ba-table .after-val {
+
+  color: var(--accent-result);
+  font-weight: 600;
+}
+
+#gasshuku-lp-archive-20260524 .terminal {
+
+  background: #050609;
+  border: 1px solid rgba(91,141,246,0.3);
+  border-radius: 12px;
+  padding: 0;
+  max-width: 680px;
+  margin: 40px auto;
+  overflow: hidden;
+}
+
+#gasshuku-lp-archive-20260524 .terminal-header {
+
+  background: #0D0F18;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid rgba(91,141,246,0.15);
+}
+
+#gasshuku-lp-archive-20260524 .terminal-dot {
+
+  width: 12px; height: 12px; border-radius: 50%;
+}
+
+#gasshuku-lp-archive-20260524 .terminal-dot:nth-child(1) {
+ background: #FF5F57; }
+
+#gasshuku-lp-archive-20260524 .terminal-dot:nth-child(2) {
+ background: #FFBD2E; }
+
+#gasshuku-lp-archive-20260524 .terminal-dot:nth-child(3) {
+ background: #28CA41; }
+
+#gasshuku-lp-archive-20260524 .terminal-title {
+
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-left: 8px;
+}
+
+#gasshuku-lp-archive-20260524 .terminal-body {
+  padding: 20px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  line-height: 2;
+  color: #C8C6C2;
+}
+
+#gasshuku-lp-archive-20260524 .t-cmd {
+ color: #E8E6E2; }
+
+#gasshuku-lp-archive-20260524 .t-ok {
+ color: #3DB580; }
+
+#gasshuku-lp-archive-20260524 .t-line {
+ display: block; color: #C8C6C2; }
+
+@keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0; } }
+
+#gasshuku-lp-archive-20260524 .cursor {
+ animation: blink 1s infinite; color: var(--accent-ai); }
+
+#gasshuku-lp-archive-20260524 .steps-3 {
+
+  display: grid;
+  grid-template-columns: 1fr 32px 1fr 32px 1fr;
+  align-items: center;
+  gap: 0;
+  margin: 40px auto;
+  max-width: 680px;
+}
+
+#gasshuku-lp-archive-20260524 .step-box {
+
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 20px 16px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+#gasshuku-lp-archive-20260524 .step-arrow {
+ text-align: center; color: var(--gold); font-size: 20px; }
+
+#gasshuku-lp-archive-20260524 .flow-steps {
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+}
+
+#gasshuku-lp-archive-20260524 .flow-step {
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+#gasshuku-lp-archive-20260524 .flow-step.ai-step {
+ background: rgba(91,141,246,0.08); border: 1px solid rgba(91,141,246,0.15); }
+
+#gasshuku-lp-archive-20260524 .flow-step.you-step {
+ background: rgba(201,168,76,0.07); border: 1px solid var(--border-subtle); }
+
+#gasshuku-lp-archive-20260524 .flow-step .step-label {
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 4px;
+}
+
+#gasshuku-lp-archive-20260524 .flow-step.ai-step .step-label {
+ color: var(--accent-ai); }
+
+#gasshuku-lp-archive-20260524 .flow-step.you-step .step-label {
+ color: var(--gold); }
+
+#gasshuku-lp-archive-20260524 .flow-step .step-text {
+ font-size: 13px; color: var(--text-secondary); line-height: 1.5; }
+
+#gasshuku-lp-archive-20260524 .layer-diagram {
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+  margin: 40px 0;
+  position: relative;
+}
+
+#gasshuku-lp-archive-20260524 .layer-card {
+
+  padding: 28px 24px;
+  border: 1px solid var(--border-card);
+  border-right: none;
+  position: relative;
+}
+
+#gasshuku-lp-archive-20260524 .layer-card:last-child {
+ border-right: 1px solid var(--border-card); }
+
+#gasshuku-lp-archive-20260524 .layer-card:nth-child(1) {
+ border-radius: 12px 0 0 12px; background: rgba(91,141,246,0.04); }
+
+#gasshuku-lp-archive-20260524 .layer-card:nth-child(2) {
+ background: rgba(91,141,246,0.07); }
+
+#gasshuku-lp-archive-20260524 .layer-card:nth-child(3) {
+ border-radius: 0 12px 12px 0; background: rgba(91,141,246,0.11); }
+
+#gasshuku-lp-archive-20260524 .layer-num {
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent-ai);
+  margin-bottom: 8px;
+  opacity: 0.7;
+}
+
+#gasshuku-lp-archive-20260524 .layer-title {
+
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+#gasshuku-lp-archive-20260524 .layer-desc {
+
+  font-size: 13px;
+  color: #C0BEBC;
+  line-height: 1.7;
+}
+
+#gasshuku-lp-archive-20260524 .layer-bar {
+
+  height: 4px;
+  background: linear-gradient(to right, rgba(91,141,246,0.3), var(--accent-ai));
+  border-radius: 2px;
+  margin-top: 16px;
+}
+
+#gasshuku-lp-archive-20260524 .vsl-section {
+
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto 40px;
+}
+
+#gasshuku-lp-archive-20260524 .vsl-badge {
+
+  display: inline-block;
+  background: rgba(91,141,246,0.15);
+  color: var(--accent-ai);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+#gasshuku-lp-archive-20260524 .vsl-subtitle {
+
+  font-size: 15px;
+  color: #C0BEBC;
+  text-align: center;
+  margin-top: 12px;
+}
+
+#gasshuku-lp-archive-20260524 .data-table {
+
+  width: 100%;
+  border-collapse: collapse;
+  margin: 32px 0;
+}
+
+#gasshuku-lp-archive-20260524 .data-table td {
+
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border-card);
+  font-size: 15px;
+}
+
+#gasshuku-lp-archive-20260524 .data-table td:first-child {
+ color: var(--text-muted); font-size: 14px; }
+
+#gasshuku-lp-archive-20260524 .data-table td:last-child {
+ color: var(--accent-result); font-weight: 700; font-size: 18px; }
+
+#gasshuku-lp-archive-20260524 .timeline {
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 40px 0;
+}
+
+#gasshuku-lp-archive-20260524 .timeline-day {
+
+  background: var(--bg-card);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+#gasshuku-lp-archive-20260524 .timeline-day-header {
+
+  background: rgba(201,168,76,0.1);
+  border-radius: 8px 8px 0 0;
+  padding: 16px 24px;
+}
+
+#gasshuku-lp-archive-20260524 .timeline-day-label {
+
+  font-size: 13px;
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+#gasshuku-lp-archive-20260524 .timeline-day-date {
+
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+#gasshuku-lp-archive-20260524 .timeline-sessions {
+ padding: 8px 24px 24px; }
+
+#gasshuku-lp-archive-20260524 .timeline-session {
+
+  display: flex;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border-card);
+}
+
+#gasshuku-lp-archive-20260524 .timeline-session:last-child {
+ border-bottom: none; }
+
+#gasshuku-lp-archive-20260524 .timeline-session-time {
+
+  font-size: 12px;
+  color: var(--gold);
+  font-weight: 700;
+  min-width: 80px;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+#gasshuku-lp-archive-20260524 .timeline-session-content {
+}
+
+#gasshuku-lp-archive-20260524 .timeline-session-title {
+
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+#gasshuku-lp-archive-20260524 .timeline-session-desc {
+
+  font-size: 13px;
+  color: #B0AEA9;
+  line-height: 1.6;
+}
+
+#gasshuku-lp-archive-20260524 .timeline-session-left {
+
+  border-left: 2px solid var(--gold);
+  padding-left: 14px;
+}
+
+#gasshuku-lp-archive-20260524 .bonus-num-bg {
+
+  position: absolute;
+  top: -10px;
+  right: 20px;
+  font-size: 100px;
+  font-weight: 700;
+  color: rgba(201,168,76,0.55);
+  line-height: 1;
+  user-select: none;
+}
+
+#gasshuku-lp-archive-20260524 .bonus-badge {
+
+  display: inline-block;
+  background: rgba(91,141,246,0.15);
+  color: #B0C8FF;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+#gasshuku-lp-archive-20260524 .bonus-badge.current {
+ background: rgba(224,122,60,0.15); color: var(--accent-warn); }
+
+#gasshuku-lp-archive-20260524 .bonus-title {
+
+  font-size: 17px;
+  font-weight: 700;
+  color: #F0EDE8;
+  margin-bottom: 10px;
+  line-height: 1.4;
+  padding-right: 80px;
+}
+
+#gasshuku-lp-archive-20260524 .bonus-body {
+  color: #C0BEBC;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+#gasshuku-lp-archive-20260524 .req-icons {
+
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+#gasshuku-lp-archive-20260524 .req-item {
+
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 20px 24px;
+  text-align: center;
+  min-width: 140px;
+}
+
+#gasshuku-lp-archive-20260524 .req-icon {
+ font-size: 32px; margin-bottom: 8px; display: block; }
+
+#gasshuku-lp-archive-20260524 .req-label {
+ font-size: 13px; color: var(--accent-ai); font-weight: 700; margin-bottom: 4px; }
+
+#gasshuku-lp-archive-20260524 .req-note {
+ font-size: 12px; color: var(--text-muted); }
+
+#gasshuku-lp-archive-20260524 .safety-box {
+
+  background: rgba(61,181,128,0.06);
+  border: 1px solid rgba(61,181,128,0.2);
+  border-radius: 10px;
+  padding: 20px 24px;
+  font-size: 14px;
+  color: #C0BEBC;
+  line-height: 1.8;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+#gasshuku-lp-archive-20260524 .price-table {
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 40px 0;
+}
+
+#gasshuku-lp-archive-20260524 .price-col {
+
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  position: relative;
+}
+
+#gasshuku-lp-archive-20260524 .price-col.featured {
+
+  border-color: var(--gold);
+  box-shadow: 0 0 20px rgba(201,168,76,0.12);
+}
+
+#gasshuku-lp-archive-20260524 .price-col.best {
+
+  border-color: rgba(61,181,128,0.4);
+}
+
+#gasshuku-lp-archive-20260524 .price-tag {
+
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent-result);
+  color: #0A0B0F;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 16px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+#gasshuku-lp-archive-20260524 .price-tag-gold {
+
+  background: var(--gold);
+}
+
+#gasshuku-lp-archive-20260524 .price-plan {
+ font-size: 14px; color: #9A9896; margin-bottom: 8px; letter-spacing: 0.05em; }
+
+#gasshuku-lp-archive-20260524 .price-amount {
+ font-size: 36px; font-weight: 700; color: var(--gold); line-height: 1.2; }
+
+#gasshuku-lp-archive-20260524 .price-amount span {
+ font-size: 16px; }
+
+#gasshuku-lp-archive-20260524 .price-discount {
+ font-size: 13px; color: var(--accent-result); margin-top: 4px; }
+
+#gasshuku-lp-archive-20260524 .price-includes {
+
+  margin: 32px 0 0;
+}
+
+#gasshuku-lp-archive-20260524 .price-includes-title {
+
+  font-size: 14px;
+  color: #B0AEAA;
+  margin-bottom: 16px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+#gasshuku-lp-archive-20260524 .closing-questions p {
+
+  font-size: 20px;
+  color: #C0BEBC;
+  font-style: italic;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+#gasshuku-lp-archive-20260524 .future-steps {
+
+  max-width: 680px;
+  margin: 32px auto;
+  counter-reset: fstep;
+}
+
+#gasshuku-lp-archive-20260524 .future-step {
+
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 14px 0;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+#gasshuku-lp-archive-20260524 .future-step.visible {
+ opacity: 1; transform: translateY(0); }
+
+#gasshuku-lp-archive-20260524 .future-step-num {
+
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(201,168,76,0.15);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+#gasshuku-lp-archive-20260524 .future-step-text {
+
+  font-size: 16px;
+  color: #C0BEBC;
+  line-height: 1.7;
+}
+
+#gasshuku-lp-archive-20260524 .final-statement {
+
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.7;
+  max-width: 680px;
+  margin: 40px auto;
+}
+
+#gasshuku-lp-archive-20260524 .summary-box {
+
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 680px;
+  margin: 0 auto 48px;
+  font-size: 15px;
+  line-height: 2;
+  color: #C0BEBC;
+}
+
+#gasshuku-lp-archive-20260524 .summary-box dt {
+
+  color: var(--text-muted);
+  font-size: 13px;
+  float: left;
+  width: 100px;
+}
+
+#gasshuku-lp-archive-20260524 .summary-box dd {
+ margin-left: 100px; color: var(--text-primary); }
+
+#gasshuku-lp-archive-20260524 .dict-box {
+
+  background: #0D0E14;
+  border: 1px solid rgba(91,141,246,0.2);
+  border-radius: 12px;
+  padding: 24px 28px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 2;
+  max-width: 680px;
+  margin: 32px auto;
+}
+
+#gasshuku-lp-archive-20260524 .dict-box .dict-title {
+
+  font-size: 12px;
+  color: rgba(91,141,246,0.7);
+  letter-spacing: 0.1em;
+  margin-bottom: 14px;
+  font-weight: 700;
+}
+
+#gasshuku-lp-archive-20260524 .dict-item {
+ color: #B8B6B2; }
+
+#gasshuku-lp-archive-20260524 .dict-item::before {
+ content: '・'; color: rgba(91,141,246,0.6); margin-right: 6px; }
+
+#gasshuku-lp-archive-20260524 .qa-block {
+
+  max-width: 680px;
+  margin: 32px auto;
+}
+
+#gasshuku-lp-archive-20260524 .qa-q {
+
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+#gasshuku-lp-archive-20260524 .qa-a {
+
+  color: #C0BEBC;
+  font-size: 15px;
+  line-height: 1.8;
+  padding-left: 20px;
+  border-left: 2px solid var(--border-subtle);
+}
+
+#gasshuku-lp-archive-20260524 .sep {
+
+  width: 60px;
+  height: 1px;
+  background: var(--gold);
+  margin: 0 auto 40px;
+  opacity: 0.4;
+}
+
+@media (max-width: 768px) {
+
+  #gasshuku-lp-archive-20260524 {
+ --section-gap: 72px; }
+
+  #gasshuku-lp-archive-20260524 .container {
+ padding: 0 20px; }
+
+  #gasshuku-lp-archive-20260524 .num-cards {
+ grid-template-columns: 1fr; }
+
+  #gasshuku-lp-archive-20260524 .risk-cards {
+ grid-template-columns: 1fr; }
+
+  #gasshuku-lp-archive-20260524 .agent-flow {
+ grid-template-columns: 1fr; }
+
+  #gasshuku-lp-archive-20260524 .agent-arrow {
+ transform: rotate(90deg); }
+
+  #gasshuku-lp-archive-20260524 .steps-3 {
+ grid-template-columns: 1fr; }
+
+  #gasshuku-lp-archive-20260524 .step-arrow {
+ transform: rotate(90deg); }
+
+  #gasshuku-lp-archive-20260524 .flow-steps {
+ grid-template-columns: 1fr; }
+
+  #gasshuku-lp-archive-20260524 .layer-diagram {
+ grid-template-columns: 1fr; }
+
+  #gasshuku-lp-archive-20260524 .layer-card {
+ border-right: 1px solid var(--border-card) !important; border-bottom: none; border-radius: 0 !important; }
+
+  #gasshuku-lp-archive-20260524 .layer-card:first-child {
+ border-radius: 12px 12px 0 0 !important; }
+
+  #gasshuku-lp-archive-20260524 .layer-card:last-child {
+ border-radius: 0 0 12px 12px !important; border-bottom: 1px solid var(--border-card) !important; }
+
+  #gasshuku-lp-archive-20260524 .timeline {
+ grid-template-columns: 1fr; }
+
+  #gasshuku-lp-archive-20260524 .price-table {
+ grid-template-columns: 1fr; }
+
+  #gasshuku-lp-archive-20260524 .hero-bar {
+ flex-direction: column; gap: 8px; }
+
+  #gasshuku-lp-archive-20260524 .hero-bar-item {
+ border-left: none !important; border-top: 1px solid var(--border-subtle); padding: 12px 0; justify-content: center; }
+
+  #gasshuku-lp-archive-20260524 .hero-bar-item:first-child {
+ border-top: none; }
+
+  #gasshuku-lp-archive-20260524 .countdown-num {
+ min-width: 52px; padding: 8px 10px; }
+
+  #gasshuku-lp-archive-20260524 .countdown-sep {
+ font-size: 22px; padding-bottom: 16px; }
+
+  #gasshuku-lp-archive-20260524 .chk-cmp {
+ grid-template-columns: 1fr; }
+
+  #gasshuku-lp-archive-20260524 .req-icons {
+ gap: 12px; }
+
+  #gasshuku-lp-archive-20260524 .ba-table {
+ font-size: 13px; }
+
+  #gasshuku-lp-archive-20260524 .ba-table th, #gasshuku-lp-archive-20260524 .ba-table td {
+ padding: 10px 12px; }
+
+}
+
+/* ===== HERO GRID ANIMATION ===== */
+#gasshuku-lp-archive-20260524 #sec-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(201,168,76,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,168,76,0.06) 1px, transparent 1px);
+  background-size: 60px 60px;
+  animation: gridMove 12s linear infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+#gasshuku-lp-archive-20260524 #sec-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(201,168,76,0.07) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 1;
+}
+@keyframes gridMove {
+  0%   { background-position: 0 0, 0 0; }
+  100% { background-position: 60px 60px, 60px 60px; }
+}
+
+/* ===== HERO AGENT ORBS — SATELLITE ORBIT ===== */
+#gasshuku-lp-archive-20260524 .agent-orb-wrap {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  overflow: visible;
+}
+/* Orbit track — centred on hero-inner */
+#gasshuku-lp-archive-20260524 .orb-orbit {
+  position: absolute;
+  top: 32%;
+  left: 50%;
+  width: 92vw;
+  max-width: 1200px;
+  height: 420px;
+  transform: translateX(-50%) translateY(-50%);
+  transform-style: preserve-3d;
+  perspective: 900px;
+}
+#gasshuku-lp-archive-20260524 .agent-orb {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  will-change: transform;
+}
+/* Each orb revolves with offset */
+#gasshuku-lp-archive-20260524 .orb-1 { animation: satOrbit1 14s linear infinite; }
+#gasshuku-lp-archive-20260524 .orb-2 { animation: satOrbit2 14s linear infinite; }
+#gasshuku-lp-archive-20260524 .orb-3 { animation: satOrbit3 14s linear infinite; }
+
+/* Orb core sphere */
+#gasshuku-lp-archive-20260524 .orb-core {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  position: relative;
+  transition: transform 0.3s;
+}
+#gasshuku-lp-archive-20260524 .orb-1 .orb-core {
+  background: radial-gradient(circle at 35% 35%, rgba(232,201,122,0.9), rgba(201,168,76,0.4) 50%, rgba(138,106,40,0.2));
+  box-shadow: 0 0 24px rgba(201,168,76,0.6), 0 0 48px rgba(201,168,76,0.15), inset 0 0 16px rgba(255,255,255,0.1);
+}
+#gasshuku-lp-archive-20260524 .orb-2 .orb-core {
+  background: radial-gradient(circle at 35% 35%, rgba(150,190,255,0.95), rgba(91,141,246,0.5) 50%, rgba(50,80,180,0.2));
+  box-shadow: 0 0 24px rgba(91,141,246,0.7), 0 0 48px rgba(91,141,246,0.2), inset 0 0 16px rgba(255,255,255,0.15);
+}
+#gasshuku-lp-archive-20260524 .orb-3 .orb-core {
+  background: radial-gradient(circle at 35% 35%, rgba(120,230,190,0.9), rgba(61,181,128,0.4) 50%, rgba(30,120,80,0.2));
+  box-shadow: 0 0 24px rgba(61,181,128,0.6), 0 0 48px rgba(61,181,128,0.15), inset 0 0 16px rgba(255,255,255,0.1);
+}
+/* Self-spinning ring on each orb */
+#gasshuku-lp-archive-20260524 .orb-ring {
+  position: absolute;
+  top: 50%; left: 50%;
+  border-radius: 50%;
+  border: 1px solid;
+  transform-origin: center;
+}
+#gasshuku-lp-archive-20260524 .orb-1 .orb-ring { border-color: rgba(201,168,76,0.25); }
+#gasshuku-lp-archive-20260524 .orb-2 .orb-ring { border-color: rgba(91,141,246,0.25); }
+#gasshuku-lp-archive-20260524 .orb-3 .orb-ring { border-color: rgba(61,181,128,0.25); }
+#gasshuku-lp-archive-20260524 .orb-ring-1 {
+  width: 72px; height: 72px;
+  margin-top: -36px; margin-left: -36px;
+  animation: orbSpin 3.5s linear infinite;
+}
+#gasshuku-lp-archive-20260524 .orb-ring-2 {
+  width: 96px; height: 96px;
+  margin-top: -48px; margin-left: -48px;
+  animation: orbSpin 6s linear infinite reverse;
+  opacity: 0.4;
+}
+/* Orb label */
+#gasshuku-lp-archive-20260524 .orb-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-align: center;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+#gasshuku-lp-archive-20260524 .orb-1 .orb-label { color: rgba(201,168,76,0.85); }
+#gasshuku-lp-archive-20260524 .orb-2 .orb-label { color: rgba(91,141,246,0.9); }
+#gasshuku-lp-archive-20260524 .orb-3 .orb-label { color: rgba(61,181,128,0.85); }
+
+/* Elliptical orbit trail (decorative) */
+#gasshuku-lp-archive-20260524 .orb-orbit-trail {
+  position: absolute;
+  inset: 0;
+  border: 1px dashed rgba(201,168,76,0.08);
+  border-radius: 50%;
+}
+
+/* Satellite orbit keyframes — elliptical path, 120° offset per orb
+   Radius X = 560px, Radius Y = 190px — reaches near edge of viewport */
+@keyframes satOrbit1 {
+  0%   { transform: translate(calc(560px * cos(0deg) - 50%), calc(190px * sin(0deg) - 50%)) scale(0.7); opacity: 0.4; }
+  25%  { transform: translate(calc(560px * cos(90deg) - 50%), calc(190px * sin(90deg) - 50%)) scale(1.15); opacity: 1; }
+  50%  { transform: translate(calc(560px * cos(180deg) - 50%), calc(190px * sin(180deg) - 50%)) scale(0.7); opacity: 0.4; }
+  75%  { transform: translate(calc(560px * cos(270deg) - 50%), calc(190px * sin(270deg) - 50%)) scale(1.15); opacity: 1; }
+  100% { transform: translate(calc(560px * cos(360deg) - 50%), calc(190px * sin(360deg) - 50%)) scale(0.7); opacity: 0.4; }
+}
+@keyframes satOrbit2 {
+  0%   { transform: translate(calc(560px * cos(120deg) - 50%), calc(190px * sin(120deg) - 50%)) scale(0.7); opacity: 0.4; }
+  25%  { transform: translate(calc(560px * cos(210deg) - 50%), calc(190px * sin(210deg) - 50%)) scale(1.15); opacity: 1; }
+  50%  { transform: translate(calc(560px * cos(300deg) - 50%), calc(190px * sin(300deg) - 50%)) scale(0.7); opacity: 0.4; }
+  75%  { transform: translate(calc(560px * cos(30deg) - 50%), calc(190px * sin(30deg) - 50%)) scale(1.15); opacity: 1; }
+  100% { transform: translate(calc(560px * cos(480deg) - 50%), calc(190px * sin(480deg) - 50%)) scale(0.7); opacity: 0.4; }
+}
+@keyframes satOrbit3 {
+  0%   { transform: translate(calc(560px * cos(240deg) - 50%), calc(190px * sin(240deg) - 50%)) scale(0.7); opacity: 0.4; }
+  25%  { transform: translate(calc(560px * cos(330deg) - 50%), calc(190px * sin(330deg) - 50%)) scale(1.15); opacity: 1; }
+  50%  { transform: translate(calc(560px * cos(60deg) - 50%), calc(190px * sin(60deg) - 50%)) scale(0.7); opacity: 0.4; }
+  75%  { transform: translate(calc(560px * cos(150deg) - 50%), calc(190px * sin(150deg) - 50%)) scale(1.15); opacity: 1; }
+  100% { transform: translate(calc(560px * cos(600deg) - 50%), calc(190px * sin(600deg) - 50%)) scale(0.7); opacity: 0.4; }
+}
+@keyframes orbSpin {
+  from { transform: translate(-50%,-50%) rotate(0deg); }
+  to   { transform: translate(-50%,-50%) rotate(360deg); }
+}
+
+/* ===== HERO GRADIENT TEXT ===== */
+#gasshuku-lp-archive-20260524 .hero-agent-text {
+  background: linear-gradient(90deg, #E8C97A 0%, #7AADFF 50%, #5BF6B8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline;
+  animation: gradientShift 4s ease-in-out infinite alternate;
+  background-size: 200% auto;
+}
+@keyframes gradientShift {
+  0%   { background-position: 0% center; }
+  100% { background-position: 100% center; }
+}
+
+/* Responsive: hide orbs on small screens */
+@media (max-width: 768px) {
+  #gasshuku-lp-archive-20260524 .agent-orb-wrap { display: none; }
+}
+
+/* ===== HERO PRODUCT STATEMENT ===== */
+#gasshuku-lp-archive-20260524 .hero-product-statement {
+  margin: 0 auto 36px;
+  max-width: 680px;
+}
+#gasshuku-lp-archive-20260524 .hero-product-badge {
+  display: inline-block;
+  font-family: 'Noto Serif JP', Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 26px);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: linear-gradient(90deg, #E8C97A 0%, #C9A84C 40%, #7AADFF 70%, #5B8DF6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  background-size: 200% auto;
+  animation: badgeGlow 3.5s ease-in-out infinite alternate;
+  padding: 0 4px;
+  position: relative;
+}
+#gasshuku-lp-archive-20260524 .hero-product-badge::after {
+  content: '';
+  display: block;
+  height: 2px;
+  margin-top: 4px;
+  background: linear-gradient(90deg, #C9A84C, #5B8DF6);
+  border-radius: 2px;
+  opacity: 0.6;
+}
+@keyframes badgeGlow {
+  0%   { background-position: 0% center; }
+  100% { background-position: 100% center; }
+}
+#gasshuku-lp-archive-20260524 .hero-product-desc {
+  margin-top: 12px;
+  font-size: clamp(16px, 1.8vw, 19px);
+  color: rgba(240,237,232,0.75);
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+}
+
+/* 全テキストのfallback */
+#gasshuku-lp-archive-20260524 p,
+#gasshuku-lp-archive-20260524 li,
+#gasshuku-lp-archive-20260524 span:not(.hero-eyebrow):not(.hero-agent-text):not(.hero-product-badge):not(.cta-sub):not(.section-eyebrow):not(.countdown-num):not(.countdown-label):not(.countdown-unit-label):not(.countdown-sep):not(.countdown-expired) {
+  color: inherit;
+}
+
+/* ===== TESTIMONIAL VIDEO GRID ===== */
+#gasshuku-lp-archive-20260524 .tv-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 0 auto;
+}
+#gasshuku-lp-archive-20260524 .tv-item {
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(240,237,232,0.15);
+  background: #12141A;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+#gasshuku-lp-archive-20260524 .tv-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+#gasshuku-lp-archive-20260524 .tv-thumb-link {
+  display: block;
+  text-decoration: none;
+}
+#gasshuku-lp-archive-20260524 .tv-thumb {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  overflow: hidden;
+  background: #050609;
+}
+#gasshuku-lp-archive-20260524 .tv-thumb img {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+#gasshuku-lp-archive-20260524 .tv-item:hover .tv-thumb img {
+  transform: scale(1.03);
+}
+#gasshuku-lp-archive-20260524 .tv-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.2);
+  transition: background 0.2s;
+}
+#gasshuku-lp-archive-20260524 .tv-item:hover .tv-play {
+  background: rgba(0,0,0,0.05);
+}
+#gasshuku-lp-archive-20260524 .tv-play-btn {
+  width: 50px;
+  height: 50px;
+  background: rgba(220,0,0,0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #fff;
+  padding-left: 4px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.5);
+  transition: transform 0.2s;
+}
+#gasshuku-lp-archive-20260524 .tv-item:hover .tv-play-btn {
+  transform: scale(1.1);
+}
+#gasshuku-lp-archive-20260524 .tv-caption {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #D0CECC;
+  line-height: 1.6;
+  border-top: 1px solid rgba(240,237,232,0.1);
+  flex: 1;
+  font-weight: 400;
+}
+@media (max-width: 900px) {
+  #gasshuku-lp-archive-20260524 .tv-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  #gasshuku-lp-archive-20260524 .tv-grid { grid-template-columns: 1fr; }
+}
+
+/* ===== FAQ SECTION ===== */
+#gasshuku-lp-archive-20260524 .faq-list {
+  max-width: 720px;
+  margin: 0 auto;
+}
+#gasshuku-lp-archive-20260524 .faq-item {
+  border: 1px solid rgba(201,168,76,0.25);
+  border-radius: 12px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  background: #12141A;
+}
+#gasshuku-lp-archive-20260524 .faq-q {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px 28px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 700;
+  color: #F0EDE8;
+  line-height: 1.6;
+  user-select: none;
+  transition: background 0.2s;
+}
+#gasshuku-lp-archive-20260524 .faq-q:hover {
+  background: rgba(201,168,76,0.05);
+}
+#gasshuku-lp-archive-20260524 .faq-q-icon {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(201,168,76,0.15);
+  border: 1px solid rgba(201,168,76,0.4);
+  color: #C9A84C;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+#gasshuku-lp-archive-20260524 .faq-q-chevron {
+  margin-left: auto;
+  flex-shrink: 0;
+  color: #C9A84C;
+  font-size: 18px;
+  transition: transform 0.3s;
+  padding-top: 2px;
+}
+#gasshuku-lp-archive-20260524 .faq-item.open .faq-q-chevron {
+  transform: rotate(180deg);
+}
+#gasshuku-lp-archive-20260524 .faq-a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+  font-size: 16px;
+  color: #C8C6C2;
+  line-height: 1.85;
+  padding: 0 28px 0 72px;
+  border-top: 0px solid rgba(201,168,76,0.15);
+}
+#gasshuku-lp-archive-20260524 .faq-item.open .faq-a {
+  max-height: 600px;
+  padding: 0 28px 22px 72px;
+  border-top: 1px solid rgba(201,168,76,0.15);
+}
+#gasshuku-lp-archive-20260524 .faq-a strong {
+  color: #F0EDE8;
+}
+
+/* ===== BONUS CARD WITH IMAGE ===== */
+#gasshuku-lp-archive-20260524 .bonus-card {
+  background: #12141A;
+  border: 1px solid rgba(201,168,76,0.25);
+  border-radius: 16px;
+  padding: 0;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  min-height: 180px;
+}
+#gasshuku-lp-archive-20260524 .bonus-card-img {
+  width: 220px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 16px 0 0 16px;
+  position: relative;
+  background: #0A0B0F;
+}
+#gasshuku-lp-archive-20260524 .bonus-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0.92;
+  transition: opacity 0.2s;
+}
+#gasshuku-lp-archive-20260524 .bonus-card:hover .bonus-card-img img {
+  opacity: 1;
+}
+#gasshuku-lp-archive-20260524 .bonus-card-body {
+  flex: 1;
+  padding: 28px 32px 28px 28px;
+  position: relative;
+}
+@media (max-width: 768px) {
+  #gasshuku-lp-archive-20260524 .bonus-card {
+    flex-direction: column;
+  }
+  #gasshuku-lp-archive-20260524 .bonus-card-img {
+    width: 100%;
+    height: 160px;
+    border-radius: 16px 16px 0 0;
+  }
+}
+
+/* ===== VIDEO POPUP SLIDER ===== */
+#gasshuku-lp-archive-20260524 #lp-vslider-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.93);
+  z-index: 99999;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#gasshuku-lp-archive-20260524 #lp-vslider-overlay.active { display: flex; }
+#gasshuku-lp-archive-20260524 #lp-vslider-close {
+  position: absolute;
+  top: 16px; right: 24px;
+  color: #fff; font-size: 32px;
+  background: none; border: none;
+  cursor: pointer; opacity: 0.8;
+  line-height: 1; z-index: 1;
+}
+#gasshuku-lp-archive-20260524 #lp-vslider-close:hover { opacity: 1; }
+#gasshuku-lp-archive-20260524 #lp-vslider-wrap {
+  width: 92%; max-width: 860px;
+}
+#gasshuku-lp-archive-20260524 #lp-vslider-main {
+  position: relative;
+  padding-top: 56.25%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 0 60px rgba(0,0,0,0.9);
+  margin-bottom: 16px;
+}
+#gasshuku-lp-archive-20260524 #lp-vslider-main iframe {
+  position: absolute;
+  inset: 0; width: 100%; height: 100%;
+  border: none;
+}
+/* Caption */
+#gasshuku-lp-archive-20260524 #lp-vslider-caption {
+  text-align: center;
+  color: #E0DEDA;
+  font-size: 15px;
+  margin-bottom: 16px;
+  line-height: 1.5;
+  min-height: 2em;
+}
+#gasshuku-lp-archive-20260524 #lp-vslider-counter {
+  text-align: center;
+  color: rgba(201,168,76,0.7);
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+/* Thumbnail strip */
+#gasshuku-lp-archive-20260524 #lp-vslider-strip-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(201,168,76,0.4) transparent;
+}
+#gasshuku-lp-archive-20260524 #lp-vslider-strip-wrap::-webkit-scrollbar { height: 4px; }
+#gasshuku-lp-archive-20260524 #lp-vslider-strip-wrap::-webkit-scrollbar-thumb { background: rgba(201,168,76,0.4); border-radius: 2px; }
+#gasshuku-lp-archive-20260524 #lp-vslider-strip {
+  display: flex;
+  gap: 8px;
+  padding: 4px 2px 8px;
+  width: max-content;
+}
+#gasshuku-lp-archive-20260524 .lp-vslider-thumb {
+  width: 96px;
+  flex-shrink: 0;
+  cursor: pointer;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 2px solid transparent;
+  transition: border-color 0.2s, transform 0.2s;
+  position: relative;
+}
+#gasshuku-lp-archive-20260524 .lp-vslider-thumb:hover { transform: scale(1.05); }
+#gasshuku-lp-archive-20260524 .lp-vslider-thumb.active { border-color: #C9A84C; }
+#gasshuku-lp-archive-20260524 .lp-vslider-thumb img {
+  width: 100%; display: block;
+  aspect-ratio: 16/9; object-fit: cover;
+}
+/* Prev / Next buttons */
+#gasshuku-lp-archive-20260524 .lp-vslider-nav {
+  position: absolute;
+  top: 50%; transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  color: #fff; border: none;
+  width: 44px; height: 44px;
+  border-radius: 50%; font-size: 20px;
+  cursor: pointer; z-index: 2;
+  transition: background 0.2s;
+}
+#gasshuku-lp-archive-20260524 .lp-vslider-nav:hover { background: rgba(201,168,76,0.7); }
+#gasshuku-lp-archive-20260524 #lp-vslider-prev { left: -22px; }
+#gasshuku-lp-archive-20260524 #lp-vslider-next { right: -22px; }
+
+/* ===== STICKY HEADER NAV ===== */
+#gasshuku-lp-archive-20260524 .sticky-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 300;
+  background: rgba(10,11,15,0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,0.2);
+  transform: translateY(0);
+  pointer-events: all;
+}
+#gasshuku-lp-archive-20260524 .sticky-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  height: 56px;
+}
+#gasshuku-lp-archive-20260524 .sticky-nav-brand {
+  font-family: 'Noto Serif JP', Georgia, serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #C9A84C;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+#gasshuku-lp-archive-20260524 .sticky-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+#gasshuku-lp-archive-20260524 .sticky-nav-links::-webkit-scrollbar { display: none; }
+#gasshuku-lp-archive-20260524 .sticky-nav-links a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #C8C6C2;
+  text-decoration: none;
+  padding: 18px 16px;
+  white-space: nowrap;
+  transition: color 0.2s;
+  position: relative;
+}
+#gasshuku-lp-archive-20260524 .sticky-nav-links a:hover {
+  color: #E8C97A;
+}
+#gasshuku-lp-archive-20260524 .sticky-nav-links a.active {
+  color: #C9A84C;
+}
+#gasshuku-lp-archive-20260524 .sticky-nav-links a.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 16px;
+  right: 16px;
+  height: 2px;
+  background: #C9A84C;
+  border-radius: 2px;
+}
+#gasshuku-lp-archive-20260524 .sticky-nav-cta {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0A0B0F;
+  background: linear-gradient(135deg, #C9A84C, #E8C97A);
+  padding: 10px 24px;
+  border-radius: 24px;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-left: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+#gasshuku-lp-archive-20260524 .sticky-nav-cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(201,168,76,0.4);
+}
+@media (max-width: 768px) {
+  #gasshuku-lp-archive-20260524 .sticky-nav-inner { padding: 0 12px; height: 48px; }
+  #gasshuku-lp-archive-20260524 .sticky-nav-brand { display: none; }
+  #gasshuku-lp-archive-20260524 .sticky-nav-links a { font-size: 11px; padding: 14px 8px; }
+  #gasshuku-lp-archive-20260524 .sticky-nav-cta { font-size: 11px; padding: 7px 14px; }
+}
+
+/* ===== WHAT YOU GET — DARK THEME CARDS ===== */
+#gasshuku-lp-archive-20260524 .get-group-label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-align: center;
+  margin-bottom: 24px;
+}
+#gasshuku-lp-archive-20260524 .get-group-label.gold { color: var(--gold); }
+#gasshuku-lp-archive-20260524 .get-group-label.blue { color: var(--accent-ai); }
+/* Main cards — 2 col */
+#gasshuku-lp-archive-20260524 .get-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 52px;
+}
+#gasshuku-lp-archive-20260524 .get-card {
+  background: #1C1F28;
+  border-radius: 14px;
+  padding: 28px 28px 24px;
+  border-left: 4px solid;
+}
+#gasshuku-lp-archive-20260524 .get-card.c-gold  { border-left-color: var(--gold); }
+#gasshuku-lp-archive-20260524 .get-card.c-blue  { border-left-color: var(--accent-ai); }
+#gasshuku-lp-archive-20260524 .get-card.c-green { border-left-color: var(--accent-result); }
+#gasshuku-lp-archive-20260524 .get-card.c-warn  { border-left-color: var(--accent-warn); }
+#gasshuku-lp-archive-20260524 .get-card.c-purple{ border-left-color: #9B7FD4; }
+#gasshuku-lp-archive-20260524 .get-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #F0EDE8;
+  line-height: 1.55;
+  margin-bottom: 8px;
+}
+#gasshuku-lp-archive-20260524 .get-card-sub {
+  font-size: 15px;
+  color: #A8A6A2;
+  line-height: 1.7;
+}
+/* Bonus cards — 3 col */
+#gasshuku-lp-archive-20260524 .get-bonus-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 40px;
+}
+#gasshuku-lp-archive-20260524 .get-bonus-card {
+  background: #1C1F28;
+  border: 1px solid rgba(240,237,232,0.08);
+  border-radius: 12px;
+  padding: 22px 18px 18px;
+  text-align: center;
+}
+#gasshuku-lp-archive-20260524 .get-bonus-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-ai);
+  letter-spacing: 0.08em;
+  margin-bottom: 10px;
+}
+#gasshuku-lp-archive-20260524 .get-bonus-label {
+  font-size: 16px;
+  font-weight: 700;
+  color: #F0EDE8;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+#gasshuku-lp-archive-20260524 .get-bonus-sub {
+  font-size: 14px;
+  color: #A8A6A2;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+#gasshuku-lp-archive-20260524 .get-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 3px 12px;
+  border-radius: 10px;
+}
+#gasshuku-lp-archive-20260524 .get-tag.pdf { background: #5B8DF6; color: #fff; }
+#gasshuku-lp-archive-20260524 .get-tag.live { background: #E07A3C; color: #fff; }
+#gasshuku-lp-archive-20260524 .get-tag.video { background: #C9A84C; color: #fff; }
+#gasshuku-lp-archive-20260524 .get-tag.special { background: #C9A84C; color: #0A0B0F; font-weight: 800; }
+#gasshuku-lp-archive-20260524 .get-bonus-card.highlight {
+  background: rgba(201,168,76,0.08);
+  border: 1.5px solid var(--gold);
+}
+/* Footer */
+#gasshuku-lp-archive-20260524 .get-footer {
+  text-align: center;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-card);
+  font-size: 16px;
+  color: #A8A6A2;
+}
+#gasshuku-lp-archive-20260524 .get-footer strong {
+  color: #F0EDE8;
+}
+@media (max-width: 768px) {
+  #gasshuku-lp-archive-20260524 .get-cards { grid-template-columns: 1fr; }
+  #gasshuku-lp-archive-20260524 .get-bonus-cards { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  #gasshuku-lp-archive-20260524 .get-bonus-cards { grid-template-columns: 1fr; }
+}
+
+</style>
+<div id="gasshuku-lp-archive-20260524">
+
+<!-- STICKY HEADER NAV -->
+<nav class="sticky-nav" id="sticky-nav">
+  <div class="sticky-nav-inner">
+    <a href="#sec-hero" class="sticky-nav-brand">第8回 ビジネス合宿 アーカイブ</a>
+    <div class="sticky-nav-links">
+      <a href="#sec-problem" data-nav>課題</a>
+      <a href="#sec-agents" data-nav>AIエージェント</a>
+      <a href="#sec-program" data-nav>プログラム</a>
+      <a href="#sec-bonus" data-nav>特典</a>
+      <a href="#sec-testimonials" data-nav>参加者の声</a>
+      <a href="#sec-price" data-nav>料金</a>
+      <a href="#sec-faq" data-nav>FAQ</a>
+    </div>
+    <a href="https://connected-one.world/business-retreat/2026-0522-8-archive" class="sticky-nav-cta">アーカイブを購入</a>
+  </div>
+</nav>
+
+<!-- STICKY CTA -->
+<a href="https://connected-one.world/business-retreat/2026-0522-8-archive" id="sticky-cta">▶ アーカイブを購入する</a>
+
+<!-- ============================================================ -->
+<!-- SEC-0: HERO -->
+<!-- ============================================================ -->
+<section id="sec-hero">
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- 3 AI Agent Orbs — satellite orbit around headline -->
+  <div class="agent-orb-wrap" aria-hidden="true">
+    <div class="orb-orbit">
+      <div class="orb-orbit-trail"></div>
+      <div class="agent-orb orb-1">
+        <div class="orb-core">
+          <div class="orb-ring orb-ring-1"></div>
+          <div class="orb-ring orb-ring-2"></div>
+        </div>
+        <div class="orb-label">ブランド<br>戦略 AI</div>
+      </div>
+      <div class="agent-orb orb-2">
+        <div class="orb-core">
+          <div class="orb-ring orb-ring-1"></div>
+          <div class="orb-ring orb-ring-2"></div>
+        </div>
+        <div class="orb-label">ブログ<br>記事 AI</div>
+      </div>
+      <div class="agent-orb orb-3">
+        <div class="orb-core">
+          <div class="orb-ring orb-ring-1"></div>
+          <div class="orb-ring orb-ring-2"></div>
+        </div>
+        <div class="orb-label">SNS<br>展開 AI</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="hero-inner">
+      <span class="hero-eyebrow">第8回 コネワンビジネス合宿 アーカイブ</span>
+      <h1 class="hero-title fade-in">
+        あなたのコネワンサイトを、<br>
+        <span class="hero-agent-text">3人のAIエージェント</span>が育てる。
+      </h1>
+      <p class="hero-sub fade-in">
+        毎週、ブランドが磨かれ、記事が増え、SNSで広がる。<br>
+        AI検索で「○○ おすすめ」と調べた人が、あなたのサイトにたどり着く。
+      </p>
+
+      <!-- Hero product statement -->
+      <div class="hero-product-statement fade-in">
+        <span class="hero-product-badge">コネワン × Claude（AIエージェント）</span>
+        <p class="hero-product-desc">
+          3人のAIエージェントが、あなたのサイトを<br>
+          「経費」から「AIに紹介される資産」へと育てるアーカイブ動画一式。<br>
+          コネワン会員限定ページでいつでも視聴できます。
+        </p>
+      </div>
+
+      <!-- VSL① -->
+      <div class="fade-in" style="max-width:760px;margin:0 auto 36px;">
+        <div style="position:relative;overflow:hidden;width:100%;padding-top:56.25%;border-radius:16px;border:1px solid #C9A84C;box-shadow:0 0 40px rgba(201,168,76,0.2);">
+          <iframe style="position:absolute;top:0;left:0;width:100%;height:100%;" src="https://service-api.app-sources.com/video/embedded/de9e1e88-1ffe-4fbd-8249-8dd8427ab20f?videoLoopAsThumbStart=0&videoLoopAsThumbEnd=5000&videoMuted=true&" width="560" height="320" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <p style="text-align:center;font-size:12px;color:var(--text-muted);margin-top:10px;letter-spacing:0.02em;">※このVSL動画はClaude Codeで15分ほどで作成。こちらの作り方もアーカイブで紹介。</p>
+      </div>
+
+      <!-- 概要バー -->
+      <div class="hero-bar fade-in">
+        <div class="hero-bar-item"><span class="icon">📅</span><span><strong>2026年5月22日〜23日</strong><br>収録済み</span></div>
+        <div class="hero-bar-item"><span class="icon">🎥</span><span><strong>全プログラム動画</strong><br>会員限定ページで配信</span></div>
+        <div class="hero-bar-item"><span class="icon">👤</span><span><strong>コネワン利用者</strong><br>限定バージョン</span></div>
+      </div>
+
+      <div class="cta-wrap fade-in">
+        <a href="https://connected-one.world/business-retreat/2026-0522-8-archive" class="cta-main">▶ アーカイブを購入する</a>
+        <span class="cta-sub">¥49,800（税別） / コネワン利用者限定 / 合宿終了から1週間以内にお渡し</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-1: 問題提起（経費型サイト）| bg-card -->
+<!-- ============================================================ -->
+<section class="section bg-card" id="sec-problem">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      あなたのウェブサイトは毎月お金を「生んで」いますか？<br>それとも「食って」いますか？
+    </h2>
+    <div class="sep"></div>
+    <div class="text-block fade-in">
+      <p>ウェブサイトを作ったとき、数十万円かかったかもしれません。毎月のサーバー代やドメイン代も払い続けている。</p>
+      <p>でも、そのサイトが「稼いでくれた金額」はいくらですか？</p>
+      <p>キャンペーンのときにLPを作って、広告を出して、売上が立つ。広告を止めると、集客もゼロに戻る。キャンペーンとキャンペーンの間、サイトはただそこにあるだけ。</p>
+    </div>
+    <div class="emphasis-box fade-in">
+      毎月お金がかかっているのに、何も生み出していない。<br>それは「資産」ではなく「経費」です。
+    </div>
+    <div class="text-block fade-in">
+      <p>なぜ「経費」のまま止まっているのか？それは、サイトが<strong>「パンフレット」のまま</strong>だからです。</p>
+      <p>会社概要、サービス紹介、お問い合わせフォーム。作ったときのまま、何年も更新されていない。パンフレットは一度配ったら終わりです。新しいお客さんを連れてきてはくれません。</p>
+    </div>
+
+    <div class="fade-in" style="margin:40px 0;"><img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/diagram_03_checklist-5460745.jpg" alt="経費型サイト vs 資産型サイト チェックリスト比較" style="width:100%;max-width:860px;display:block;margin:0 auto;border-radius:12px;"></div>
+
+    <div class="text-block fade-in" style="margin-top:24px;">
+      <p>しかも今、この問題は急速に深刻化しています。<strong>人々の「情報の探し方」そのものが変わり始めたからです。</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-2: AI検索の脅威 | bg-dark -->
+<!-- ============================================================ -->
+<section class="section bg-dark">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      Google検索が25%消える時代。<br>あなたのサイトはAIに「見つけて」もらえますか？
+    </h2>
+    <div class="sep"></div>
+
+    <div class="num-cards fade-in">
+      <div class="num-card gold">
+        <div class="number">-25%</div>
+        <div class="label">2026年までに従来型<br>Google検索が減少<br><small style="color:var(--text-muted)">（Gartner予測）</small></div>
+      </div>
+      <div class="num-card blue">
+        <div class="number">58.5%</div>
+        <div class="label">AI検索でユーザーが<br>どのサイトもクリックせず<br>完結する割合</div>
+      </div>
+      <div class="num-card green">
+        <div class="number">+43%</div>
+        <div class="label">AI検索に引用された<br>サイトのトラフィック<br>増加率</div>
+      </div>
+    </div>
+
+    <div class="text-block fade-in">
+      <p>ChatGPT、Perplexity、GoogleのAI Overview——今、人々は「ググる」代わりに「AIに聞く」ようになっています。</p>
+      <p>では、AIはその回答をどこから持ってくるのか？<strong>ウェブ上に蓄積されたコンテンツです。</strong></p>
+      <p>専門的な記事が定期的に更新され、構造化されたコンテンツが蓄積されているサイトを読み込んで、引用して、ユーザーに提示しています。</p>
+    </div>
+
+    <div class="fade-in" style="margin:40px 0;"><img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/diagram_04_ai_citation-5460745.jpg" alt="AIに引用されるサイト vs 無視されるサイト" style="width:100%;max-width:860px;display:block;margin:0 auto;border-radius:12px;"></div>
+
+    <div class="text-block fade-in">
+      <p>AI検索に引用されたサイトは、トラフィックが平均43%増加。ブランド認知は28%向上。さらにAI経由の訪問者はコンバージョン率14.2%——従来の検索経由とは比較にならない質の高い見込み客です。</p>
+      <p><strong>AI時代に「見つけてもらえる」のは、コンテンツを蓄積し続けているサイトだけです。</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-3: SNS依存のリスク | bg-alt -->
+<!-- ============================================================ -->
+<section class="section bg-alt">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      「SNSで発信すればいい」が<br>通用しなくなった3つの理由
+    </h2>
+    <div class="sep"></div>
+
+    <div class="fade-in" style="margin:40px 0;"><img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/diagram_05_sns_risk-5460745.jpg" alt="SNS依存の3つのリスク" style="width:100%;max-width:860px;display:block;margin:0 auto;border-radius:12px;"></div>
+
+    <div class="emphasis-quote fade-in">
+      他社のプラットフォームだけに依存するのは、借地に家を建てるようなもの。
+    </div>
+
+    <div class="text-block fade-in">
+      <p>SNSやモールは使うべきです。ただ、<strong>そこだけに頼る</strong>のが危険だということです。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-4: ハブ＆スポーク戦略 | bg-card + gold overlay -->
+<!-- ============================================================ -->
+<section class="section bg-card" style="background: radial-gradient(ellipse at center, rgba(201,168,76,0.04) 0%, transparent 70%), var(--bg-card);">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      ブログ1本書くだけで、<br>SNS・メルマガ・noteまで全部更新される仕組み
+    </h2>
+    <div class="sep"></div>
+
+    <div class="text-block fade-in">
+      <p>では、どうすればいいのか？ SNSもやる。でもSNSだけに頼らない。自社サイトにもコンテンツを蓄積する。でもそれだけでも足りない。</p>
+      <p><strong>答えは、自分の「ハブ」を持ち、そこからすべてを展開する構造を作ること。</strong></p>
+    </div>
+
+    <div class="fade-in" style="margin:40px 0;"><img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/diagram_01_hub_spoke-5460744.jpg" alt="ハブ＆スポーク構造図" style="width:100%;max-width:860px;display:block;margin:0 auto;border-radius:12px;"></div>
+
+    <div class="emphasis-box-gold fade-in">
+      1つのコンテンツが、SNS投稿30日分に広がる。
+    </div>
+
+    <div class="text-block fade-in">
+      <p>しかも原本は自社ドメイン（コネワン）にある。SNSのアルゴリズムが変わっても、noteの規約が変わっても、ハブのコンテンツは消えません。顧客リストも行動データも、全部あなたのものです。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-5: 資産型サイトの複利効果 | bg-dark -->
+<!-- ============================================================ -->
+<section class="section bg-dark">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      記事が増えるたびに、広告費ゼロでも<br>集客が伸び続ける理由
+    </h2>
+    <div class="sep"></div>
+
+    <div class="num-cards fade-in">
+      <div class="num-card green">
+        <div class="number" data-count="13">×13倍</div>
+        <div class="label">定期更新サイトの<br>ROI（比較）</div>
+      </div>
+      <div class="num-card green">
+        <div class="number">-55%</div>
+        <div class="label">コンテンツマーケティングで<br>顧客獲得コスト低下</div>
+      </div>
+      <div class="num-card gold">
+        <div class="number">2,300%</div>
+        <div class="label">コンテンツ3年間<br>累積ROI（上限値）</div>
+      </div>
+    </div>
+
+    <div class="fade-in" style="margin:40px 0;"><img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/diagram_02_growth_chart-5460744.jpg" alt="経費型 vs 資産型 3年間の集客推移" style="width:100%;max-width:860px;display:block;margin:0 auto;border-radius:12px;"></div>
+
+    <div class="text-block fade-in">
+      <p>コンテンツがコネワンに蓄積されるほど、検索の権威性が上がる。権威性が上がるほど、AI検索に引用される確率が上がる。AI検索で引用されるほど、ブランドの信頼がさらに上がる。</p>
+      <p>一度書いた記事が、3年後も5年後もトラフィックを生み続ける。広告を止めたら集客がゼロに戻る「経費」のサイクルとは、根本的に違います。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-6: 2日間で解決するという約束 | bg-alt -->
+<!-- ============================================================ -->
+<section class="section bg-alt">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      「やるべきことはわかった。でも手が回らない」<br>——その問題を、アーカイブで解決します。
+    </h2>
+    <div class="sep"></div>
+    <div class="text-block fade-in">
+      <p>やるべきことは明確です。自社サイトにコンテンツを蓄積し、そこからSNS・メルマガ・noteに展開し続ける。</p>
+      <p>問題は、これを<strong>継続する手がないこと。</strong>月1本のブログ更新すら3ヶ月止まっている現実が、それを証明しています。</p>
+      <p><strong>2026年は、AIに働いてもらう時代です。</strong></p>
+      <p>AIに辞書（指示書）を読み込ませれば、ハブ（コネワン）に記事を作り、スポーク（SNS・メルマガ・note）に自動展開する。その全部を、AIが実行します。あなたの仕事は「今週のテーマを指示する」ことと「最終確認」だけ。</p>
+    </div>
+    <div class="emphasis-box-gold fade-in" style="font-size:20px;line-height:1.8;">
+      コネワン × AIエージェント ＝<br>
+      あなたのサイトが「経費」から<br>
+      「AIに紹介される資産」へと育つ仕組み。
+    </div>
+    <div class="text-block fade-in" style="text-align:center;">
+      <p>それが、このアーカイブで3人のAIエージェントとともに<strong>動かし始める</strong>ものです。</p>
+    </div>
+    <div class="cta-wrap fade-in">
+      <a href="https://connected-one.world/business-retreat/2026-0522-8-archive" class="cta-mid">▶ アーカイブを購入する</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-7: なぜClaudeなのか | bg-card -->
+<!-- ============================================================ -->
+<section class="section bg-card">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      ChatGPTでもGeminiでもなく、なぜClaudeなのか？<br>——「中学生レベル」と「社会人レベル」の差
+    </h2>
+    <div class="sep"></div>
+    <div class="text-block fade-in">
+      <p>AIエージェントを構築するAIは、実はChatGPTでもGeminiでもできます。<strong>ただし、合宿ではClaudeを使います。理由は明確です。</strong></p>
+      <p>AIエージェントに求められるのは、「ちょっとした質問に答える力」ではありません。長い辞書を正確に読み込み、ブログ記事を書き、HTMLに変換し、コネワンに実装し、SNSに投稿する——<strong>一連の「仕事」を、指示通りに最後までやり切る力</strong>です。</p>
+    </div>
+
+    <div class="fade-in" style="margin:40px 0;"><img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/diagram_08_ai_comparison-5460746.jpg" alt="ChatGPT/Gemini vs Claude 比較表" style="width:100%;max-width:860px;display:block;margin:0 auto;border-radius:12px;"></div>
+
+    <div class="text-block fade-in">
+      <p>指示の意図を汲み取る力、長い文脈を保持する力、仕事を最後まで完遂する力。そのくらいの経験値の差があります。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-8: 実演イメージ | bg-dark -->
+<!-- ============================================================ -->
+<section class="section bg-dark">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      コネワン流——<br>キーワード指定→AI記事作成→画像生成<br>→SNS投稿30日分をAIエージェントが代わりに作成
+    </h2>
+    <div class="sep"></div>
+    <div class="text-block fade-in">
+      <p><strong>アーカイブ動画で、あなたはこの光景を目の前で見ることになります。</strong></p>
+      <p>PCに向かって、Claudeにこう指示します。</p>
+    </div>
+
+    <!-- ターミナル -->
+    <div class="terminal fade-in">
+      <div class="terminal-header">
+        <div class="terminal-dot"></div>
+        <div class="terminal-dot"></div>
+        <div class="terminal-dot"></div>
+        <span class="terminal-title">Claude Cowork</span>
+      </div>
+      <div class="terminal-body">
+        <span class="t-line" style="color:#E8E6E2;font-family:'Courier New',monospace;">&gt; このキーワードでAEO対策のブログ記事を作って</span>
+        <span class="t-line" style="color:rgba(240,237,232,0.3)">─────────────────────────────────────</span>
+        <span class="t-line"><span class="t-ok">✓</span> <span style="color:rgba(240,237,232,0.7)">記事構成を生成中...</span></span>
+        <span class="t-line"><span class="t-ok">✓</span> <span style="color:rgba(240,237,232,0.7)">本文1万字を執筆中...</span></span>
+        <span class="t-line"><span class="t-ok">✓</span> <span style="color:rgba(240,237,232,0.7)">SEO/AEO最適化を適用中...</span></span>
+        <span class="t-line"><span class="t-ok">✓</span> <span style="color:rgba(240,237,232,0.7)">HTMLに変換中...</span></span>
+        <span class="t-line"><span class="t-ok">✓</span> <span style="color:rgba(240,237,232,0.7)">アイキャッチ画像を生成中...</span></span>
+        <span class="t-line"><span class="t-ok">✓</span> <span style="color:rgba(240,237,232,0.9);font-weight:700;">完了 ── 記事1万字＋画像セット</span><span class="cursor">▌</span></span>
+      </div>
+    </div>
+
+    <div class="text-block fade-in" style="text-align:center;">
+      <p style="font-size:18px;color:var(--text-primary);font-weight:700;">画面を見ているだけ。マウスにもキーボードにも触れていません。</p>
+    </div>
+
+    <div class="steps-3 fade-in">
+      <div class="step-box"><span style="color:var(--gold);font-weight:700;display:block;margin-bottom:4px;">STEP 1</span>指示を出す</div>
+      <div class="step-arrow">→</div>
+      <div class="step-box"><span style="color:var(--gold);font-weight:700;display:block;margin-bottom:4px;">STEP 2</span>独自性を加える</div>
+      <div class="step-arrow">→</div>
+      <div class="step-box"><span style="color:var(--gold);font-weight:700;display:block;margin-bottom:4px;">STEP 3</span>公開する</div>
+    </div>
+
+    <div class="text-block fade-in" style="margin-top:40px;">
+      <p>次にこう指示します。</p>
+      <p style="font-style:italic;color:var(--text-muted);padding-left:20px;border-left:2px solid var(--border-subtle);">「今の記事からSNS投稿30日分を作って、Notionに格納して」</p>
+      <p>AIがブログ記事を読み込み、X・Instagram・note・Facebook・Threads・LinkedInそれぞれのフォーマットに変換し、Notionのデータベースに自動で格納する。<strong>あとは好きなタイミングで、Notionからコピーして投稿するだけ。</strong></p>
+      <p>これは未来の話ではありません。ある実践者は、ブログ20本分のSNS投稿を約4分で生成しました。このAIの新機能は「Cowork」と呼ばれています。チャットで文章を作るだけのAIではありません。<strong>ブラウザを操作して、コネワンへの実装もSNS投稿も、実際に「実行」するAI</strong>です。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-9: 3エージェント | bg-alt -->
+<!-- ============================================================ -->
+<section class="section bg-alt" id="sec-agents">
+  <div class="container">
+    <div class="fade-in" style="margin:40px 0;"><img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/diagram_09_agent_flow-5460746.jpg" alt="3人のAIエージェント連携フロー" style="width:100%;max-width:860px;display:block;margin:0 auto;border-radius:12px;"></div>
+
+    <h2 class="section-title fade-in" style="margin-top:64px;">
+      あなたのコネワンサイトを育てる<br>3人のAIエージェント
+    </h2>
+    <div class="sep"></div>
+
+    <div class="fade-in" style="margin:40px 0;"><img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/diagram_06_agent_comparison-5460745.jpg" alt="3つのAIエージェント あなたがやること vs AIがやること" style="width:100%;max-width:860px;display:block;margin:0 auto;border-radius:12px;"></div>
+
+    <!-- エージェント詳細カード -->
+    <div class="agent-detail-card fade-in">
+      <div class="agent-detail-num" style="font-size:64px;font-weight:700;color:#C9A84C;line-height:1;float:right;margin-left:20px;opacity:1;text-shadow:0 0 20px rgba(201,168,76,0.5);">①</div>
+      <div class="agent-detail-title">質問に答えるだけで、あなたの「独自のウリ」が言語化される<br>「ブランド戦略エージェント」</div>
+      <div class="agent-detail-you">あなたがやること：事業への想い・商品情報・理想の顧客像を、AIの質問に答えながら伝える</div>
+      <div class="agent-detail-body">
+        AIがやること：競合5〜10社を自動で調査・分析 → 空白ポジションを特定 → USP（独自のウリ）を言語化 → ブランドストーリーとマイクロスクリプトを生成 → ブランド戦略ドキュメントとして納品。<br><br>
+        「何が自分のウリかわからない」「発信しても刺さらない」——その根本原因は、USPが曖昧なままだからです。このエージェントが出力するブランド戦略ドキュメントは、残り2つのエージェント全ての土台になります。
+      </div>
+    </div>
+
+    <div class="agent-detail-card fade-in">
+      <div class="agent-detail-num" style="font-size:64px;font-weight:700;color:#C9A84C;line-height:1;float:right;margin-left:20px;opacity:1;text-shadow:0 0 20px rgba(201,168,76,0.5);">②</div>
+      <div class="agent-detail-title">キーワードを入力するだけで、AEO対策済みの記事と画像が完成する<br>「ブログ記事エージェント」</div>
+      <div class="agent-detail-you">あなたがやること：キーワードまたはタイトルを1つ指示する</div>
+      <div class="agent-detail-body">
+        AIがやること：AI検索に最適化された記事を作成 → HTMLに変換 → アイキャッチ画像や図解コンテンツを自動生成 → 完成。<br><br>
+        これまで記事作成から画像制作まで3〜4時間かかっていた作業が、「キーワードを入力して、待つだけ」になります。チェックして独自性を加えたら、あとは手動で公開するだけ。
+      </div>
+    </div>
+
+    <div class="agent-detail-card fade-in">
+      <div class="agent-detail-num" style="font-size:64px;font-weight:700;color:#C9A84C;line-height:1;float:right;margin-left:20px;opacity:1;text-shadow:0 0 20px rgba(201,168,76,0.5);">③</div>
+      <div class="agent-detail-title">ブログURLを渡すだけで、SNS投稿30日分が自動生成される<br>「SNS展開エージェント」</div>
+      <div class="agent-detail-you">あなたがやること：ブログ記事のURLをAIに渡す</div>
+      <div class="agent-detail-body">
+        AIがやること：1万字の記事をX・Instagram・note・Facebook・Threads・LinkedInそれぞれのフォーマットに変換 → テキストを入力 → 投稿。<br><br>
+        1本の記事から5〜30投稿分のコンテンツが生成できます。毎日投稿しても1ヶ月分——それが1記事から出てきます。生成されたコンテンツはNotionに自動格納されるので、好きなタイミングでコピーして投稿するだけ。
+      </div>
+    </div>
+
+    <div class="fade-in" style="margin:40px 0;"><img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/diagram_10_content_expansion-5460747.jpg" alt="1記事→SNS投稿30日分 展開イメージ" style="width:100%;max-width:860px;display:block;margin:0 auto;border-radius:12px;"></div>
+
+    <div class="text-block fade-in" style="text-align:center;margin-top:16px;">
+      <p style="font-size:17px;"><strong>3つ全部作ってもいいし、1つだけじっくり磨いてもOK。</strong><br>あなたのビジネスで一番ボトルネックになっている作業から始めてください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-10: 手に入れるもの | bg-card -->
+<!-- ============================================================ -->
+<section class="section bg-card">
+  <div class="container">
+    <h2 class="section-title fade-in">このアーカイブであなたが手に入れるもの</h2>
+    <div class="sep"></div>
+
+    <!-- アーカイブで構築するもの — カード -->
+    <div class="get-group-label gold fade-in">アーカイブで構築するもの</div>
+    <div class="get-cards fade-in">
+      <div class="get-card c-gold">
+        <div class="get-card-title">AIエージェントが最低1〜最大3つ、あなたのPCに構築される</div>
+        <div class="get-card-sub">辞書3セット（完全版）付き。動画を見終えた翌日からすぐ使える状態。</div>
+      </div>
+      <div class="get-card c-blue">
+        <div class="get-card-title">「KW1つ→記事＋画像」「URL→SNS30日分」が動くようになる</div>
+        <div class="get-card-sub">アーカイブ動画でライブ構築を再現。目の前で動くのを確認しながら進められます。</div>
+      </div>
+      <div class="get-card c-green">
+        <div class="get-card-title">「辞書→AIに仕事をさせる」型を身につける</div>
+        <div class="get-card-sub">視聴後も自分で新しいAIエージェントを追加できる、一生使えるスキル。</div>
+      </div>
+      <div class="get-card c-warn">
+        <div class="get-card-title">無料個別相談1回でつまずきをフォロー</div>
+        <div class="get-card-sub">セットアップの手伝いから、自走後の質問まで（3ヶ月以内）。</div>
+      </div>
+      <div class="get-card c-purple">
+        <div class="get-card-title">視聴後30日間のアクションプランを作成</div>
+        <div class="get-card-sub">動画を見終えた翌週から即実践できるロードマップ。</div>
+      </div>
+    </div>
+
+    <!-- 5つの特典 — カード -->
+    <div class="get-group-label blue fade-in">アーカイブ購入者限定 5つの特典</div>
+    <div class="get-bonus-cards fade-in">
+      <div class="get-bonus-card">
+        <div class="get-bonus-num">特典 ①</div>
+        <div class="get-bonus-label">AI検索ブランディングガイド</div>
+        <span class="get-tag pdf">PDF</span>
+      </div>
+      <div class="get-bonus-card">
+        <div class="get-bonus-num">特典 ②</div>
+        <div class="get-bonus-label">AEO完全ガイド 2026年版</div>
+        <span class="get-tag pdf">PDF</span>
+      </div>
+      <div class="get-bonus-card">
+        <div class="get-bonus-num">特典 ③</div>
+        <div class="get-bonus-label">NanoBanana一発仕上げ術</div>
+        <span class="get-tag video">動画</span>
+      </div>
+      <div class="get-bonus-card">
+        <div class="get-bonus-num">特典 ④</div>
+        <div class="get-bonus-label">NotebookLMスライド最短作成法</div>
+        <span class="get-tag video">動画</span>
+      </div>
+      <div class="get-bonus-card highlight">
+        <div class="get-bonus-num">特典 ⑤</div>
+        <div class="get-bonus-label">無料個別相談 1回</div>
+        <div class="get-bonus-sub">合宿終了後から3ヶ月以内 / 消化しなくてもOK</div>
+        <span class="get-tag special">アーカイブ限定</span>
+      </div>
+    </div>
+
+    <!-- 含まれるもの -->
+    <div class="get-footer fade-in">
+      <strong>コネワン会員限定ページ</strong>で配信 ／ <strong>合宿終了から1週間以内</strong>にお渡し
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-11: 辞書の説明 | bg-dark -->
+<!-- ============================================================ -->
+<section class="section bg-dark">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      コード1行も書かずに、プログラミング未経験者が<br>AI自動化を実現した方法
+    </h2>
+    <div class="sep"></div>
+    <div class="text-block fade-in">
+      <p>秘密は「辞書（指示書）」にあります。</p>
+      <p>AIは賢いですが、あなたのビジネスのことは知りません。だから「いい感じにブログ書いて」と指示しても、使えない文章が出てくる。</p>
+    </div>
+    <div class="dict-box fade-in">
+      <div class="dict-title">辞書（指示書）の中身</div>
+      <div class="dict-item">記事の構成ルール（見出しの数・順序・文字数）</div>
+      <div class="dict-item">SEO/AEO対策の要件（AI検索に引用されるための構造）</div>
+      <div class="dict-item">HTMLの書き方（コネワンに実装できる形式）</div>
+      <div class="dict-item">コネワンの実装ルール（あなたのサイト仕様）</div>
+      <div class="dict-item">SNSごとの文字数・トーンの違い（6媒体対応）</div>
+      <div class="dict-item">ブランドのNG表現・口調の統一ルール</div>
+    </div>
+    <div class="qa-block fade-in">
+      <div class="qa-q">Q. エンジニアじゃないとできないんでしょう？</div>
+      <div class="qa-a">いいえ。辞書の作成にコードは1行も書きません。日本語のテキストファイルです。実際に、プログラミング経験ゼロの方がBufferやMakeといった自動化ツールのGUI設定に挫折した後、Claudeの自然言語指示だけで同等以上の自動化を実現した事例もあります。</div>
+    </div>
+    <div class="text-block fade-in" style="margin-top:24px;">
+      <p><strong>この「辞書を読み込ませてAIに仕事をさせる」という型そのものを身につけること。</strong></p>
+      <p>この型がわかれば、合宿後も自分で新しい辞書を作って、新しいAIエージェントを追加できます。競合調査を自動化する。提案書を自動生成する——応用は無限です。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-12: 品質とAIの役割分担 | bg-alt -->
+<!-- ============================================================ -->
+<section class="section bg-alt">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      AIが奪うのは「作業時間」であって、<br>あなたの「判断」ではありません
+    </h2>
+    <div class="sep"></div>
+
+    <div class="flow-steps fade-in">
+      <div class="flow-step ai-step">
+        <div>
+          <div class="step-label">AI</div>
+          <div class="step-text">記事・投稿文・<br>ブランドドキュメントを生成</div>
+        </div>
+      </div>
+      <div class="flow-step you-step">
+        <div>
+          <div class="step-label">あなた</div>
+          <div class="step-text">読んでチェック・<br>独自性を加える</div>
+        </div>
+      </div>
+      <div class="flow-step ai-step" style="background:rgba(61,181,128,0.07);border-color:rgba(61,181,128,0.15);">
+        <div>
+          <div class="step-label" style="color:var(--accent-result);">完了</div>
+          <div class="step-text">OKなら<br>配信・公開</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-block fade-in">
+      <p>AIが記事を書いたら、あなたが読んで確認する。SNS投稿文を生成したら、あなたがトーンをチェックする。ブランド戦略ドキュメントが完成したら、あなたが方向性を確認する。</p>
+    </div>
+    <div class="emphasis-box-gold fade-in" style="font-size:20px;">
+      AIが奪うのは「作業時間」であって、「判断」ではありません。
+    </div>
+    <div class="text-block fade-in">
+      <p>あなたのブランドの最終品質を決めるのは、あなたです。AIはその判断に集中できるよう、面倒な作業をすべて引き受けるだけです。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-13: Claudeの3レイヤー | bg-card -->
+<!-- ============================================================ -->
+<section class="section bg-card">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      同じClaude。使い方を変えるだけで<br>「共同制作」から「完全自動」まで段階的に進化する
+    </h2>
+    <div class="sep"></div>
+
+    <div style="text-align:center;font-size:13px;color:var(--text-muted);margin-bottom:16px;letter-spacing:0.1em;" class="fade-in">
+      人間の関与　高い ←————————→ 低い（右に行くほど自動化）
+    </div>
+
+    <div class="fade-in" style="margin:40px 0;"><img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/diagram_07_claude_layers-5460746.jpg" alt="Claudeの3つのレイヤー" style="width:100%;max-width:860px;display:block;margin:0 auto;border-radius:12px;"></div>
+
+    <div class="text-block fade-in" style="margin-top:32px;">
+      <p>この3つは、別々のツールではなく、<strong>同じClaudeの使い方の段階</strong>です。レイヤー①②③を順番に体験することで、「AIに何をどこまで任せられるのか」が体感でわかります。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-14: 実績VSL | bg-dark -->
+<!-- ============================================================ -->
+<section class="section bg-dark">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      月2〜3本だったブログが、翌週から<br>月60本ペースで動き出す
+    </h2>
+    <div class="sep"></div>
+
+    <!-- VSL② -->
+    <div class="vsl-section fade-in">
+      <div style="text-align:center;margin-bottom:12px;">
+        <span class="vsl-badge">ウェビナー動画</span>
+      </div>
+      <div style="position:relative;overflow:hidden;width:100%;padding-top:56.25%;border-radius:16px;border:1px solid #C9A84C;box-shadow:0 0 40px rgba(201,168,76,0.2);">
+        <iframe style="position:absolute;top:0;left:0;width:100%;height:100%;" src="https://service-api.app-sources.com/video/embedded/ab79f64b-27b2-4594-83ee-12e16cbb8329?videoLoopAsThumbStart=0&videoLoopAsThumbEnd=5000&videoMuted=true&" width="560" height="320" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <div class="vsl-subtitle">「30日で1記事1万文字を60記事ほどClaudeにブログを書いてもらったらどうなった？」</div>
+    </div>
+
+    <div class="text-block fade-in" style="text-align:center;margin-bottom:32px;">
+      <p style="font-size:17px;font-weight:700;color:var(--text-primary);">これは実際のデータです。</p>
+      <p>2月22日——Claudeでブログを書き始めた初日。それまで月2〜3本だったブログが、この日を境に動き始めました。</p>
+    </div>
+
+    <!-- 数字表 -->
+    <div class="fade-in">
+      <table class="data-table" style="max-width:640px;margin:0 auto 32px;">
+        <tr><td>完成した記事</td><td>66本（平均文字数1万字）</td></tr>
+        <tr><td>Googleインデックス済</td><td>60本以上</td></tr>
+        <tr><td>表示回数</td><td>174,000回</td></tr>
+        <tr><td>アクティブユーザー</td><td>前期比 +20.6%</td></tr>
+        <tr><td>セッション</td><td>前期比 +13.6%</td></tr>
+      </table>
+    </div>
+
+    <!-- GAスクリーンショット実画像 -->
+    <div class="fade-in" style="max-width:760px;margin:0 auto 32px;">
+      <img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/Googleanalyticsdata-5464656.png" alt="Googleアナリティクス実績データ（2月22日〜3月31日）" style="width:100%;display:block;border-radius:12px;border:1px solid rgba(201,168,76,0.25);box-shadow:0 0 24px rgba(0,0,0,0.4);">
+      <p style="text-align:center;color:#909090;font-size:13px;margin-top:8px;">Googleアナリティクス実データ（2月22日〜3月31日）</p>
+    </div>
+
+    <div class="text-block fade-in" style="text-align:center;">
+      <p style="font-size:17px;font-weight:700;color:var(--gold);">広告費ゼロ。やったことは「AIに記事を書かせる」だけ。</p>
+      <p>1ヶ月で66本、平均1万字。これが合宿で構築するAIエージェントの実力です。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-14B: ウェビナーアーカイブ | bg-card -->
+<!-- ============================================================ -->
+<section class="section bg-card">
+  <div class="container">
+    <span class="section-eyebrow fade-in">LIVE PREVIEW</span>
+    <h2 class="section-title fade-in">
+      アーカイブで学べる内容を、ライブ配信で解説しました
+    </h2>
+    <div class="sep"></div>
+    <div class="text-block fade-in" style="text-align:center;margin-bottom:32px;">
+      <p>3人のAIエージェントの全容、ライブデモ——<br>アーカイブ動画で扱う内容を、ウェビナーで詳しくお話ししています。</p>
+    </div>
+    <div class="fade-in" style="max-width:760px;margin:0 auto;">
+      <div style="position:relative;overflow:hidden;width:100%;padding-top:56.25%;border-radius:16px;border:1px solid var(--gold);box-shadow:0 0 40px rgba(201,168,76,0.2);">
+        <iframe style="position:absolute;top:0;left:0;width:100%;height:100%;" src="https://service-api.app-sources.com/video/embedded/ae3fe8ba-5f68-47fe-8a61-6e839f67046a?" width="560" height="320" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-15: Before / After | bg-alt -->
+<!-- ============================================================ -->
+<section class="section bg-alt">
+  <div class="container">
+    <h2 class="section-title fade-in">視聴前と視聴後——何が変わるか</h2>
+    <div class="sep"></div>
+    <div class="fade-in">
+      <table class="ba-table">
+        <thead>
+          <tr>
+            <th style="width:120px;"></th>
+            <th>今のあなた</th>
+            <th>視聴後のあなた</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ブランディング</td>
+            <td class="before-val">「自分のウリ」が言葉にならない。発信がブレる</td>
+            <td class="after-val">競合分析→USP→ブランドストーリーがAIで完成</td>
+          </tr>
+          <tr>
+            <td>ブログ更新</td>
+            <td class="before-val">ネタ探し〜公開まで3〜4時間。月2〜3本が限界</td>
+            <td class="after-val">KW指示→記事＋画像が完成。月60本ペースも現実（実績）</td>
+          </tr>
+          <tr>
+            <td>SNS投稿</td>
+            <td class="before-val">1記事のSNS展開に30分以上。結局やらない</td>
+            <td class="after-val">1記事→SNS30日分が数分で完了</td>
+          </tr>
+          <tr>
+            <td>一括処理</td>
+            <td class="before-val">ブログ20本のSNS展開？想像もできない</td>
+            <td class="after-val">20本→最大600投稿分をまとめて生成</td>
+          </tr>
+          <tr>
+            <td>マーケ全体</td>
+            <td class="before-val">「やりたいけど、時間がない」が口癖</td>
+            <td class="after-val">「指示を出すだけ」で回るから、戦略に集中できる</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cta-wrap fade-in">
+      <a href="https://connected-one.world/business-retreat/2026-0522-8-archive" class="cta-mid">▶ アーカイブを購入する</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-16: 2日間タイムライン | bg-card -->
+<!-- ============================================================ -->
+<section class="section bg-card" id="sec-program">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      収録された2日間プログラム：動画でじっくり学んで、<br>あなたのPCでAIエージェントを動かす
+    </h2>
+    <div class="sep"></div>
+    <div class="fade-in" style="margin:40px 0;"><img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/diagram_11_timeline-5460747.jpg" alt="2日間タイムライン" style="width:100%;max-width:860px;display:block;margin:0 auto;border-radius:12px;"></div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-17: 5つの特典 | bg-dark -->
+<!-- ============================================================ -->
+<section class="section bg-dark" id="sec-bonus">
+  <div class="container">
+    <h2 class="section-title fade-in">アーカイブ購入者だけが受け取れる5つの特典</h2>
+    <div class="sep"></div>
+
+    <div class="fade-in">
+      <div class="bonus-card">
+        <div class="bonus-card-img">
+          <img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/bonus_01_ai_branding_pdf-5465037.jpg" alt="特典01" loading="lazy">
+        </div>
+        <div class="bonus-card-body">
+          <div class="bonus-num-bg" style="position:absolute;bottom:12px;right:16px;font-size:80px;font-weight:700;color:rgba(201,168,76,0.2);line-height:1;user-select:none;z-index:0;">01</div>
+          <div class="bonus-badge" style="background:rgba(91,141,246,0.15);color:#B0C8FF;display:inline-block;font-size:11px;font-weight:700;letter-spacing:0.08em;padding:4px 12px;border-radius:20px;margin-bottom:10px;position:relative;z-index:1;">PDF</div>
+          <div class="bonus-title" style="position:relative;z-index:1;">AI検索ブランディング ― AIから紹介されるエキスパートになる方法</div>
+          <div class="bonus-body" style="position:relative;z-index:1;">ChatGPTやPerplexityで「○○ おすすめ」と聞かれたとき、あなたの名前が出てくるためには何が必要か。AIに「この分野はこの人」と認識されるための5つのステップ戦略。</div>
+        </div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-card-img">
+          <img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/bonus_02_aeo_guide_pdf-5465038.jpg" alt="特典02" loading="lazy">
+        </div>
+        <div class="bonus-card-body">
+          <div class="bonus-num-bg" style="position:absolute;bottom:12px;right:16px;font-size:80px;font-weight:700;color:rgba(201,168,76,0.2);line-height:1;user-select:none;z-index:0;">02</div>
+          <div class="bonus-badge" style="background:rgba(91,141,246,0.15);color:#B0C8FF;display:inline-block;font-size:11px;font-weight:700;letter-spacing:0.08em;padding:4px 12px;border-radius:20px;margin-bottom:10px;position:relative;z-index:1;">PDF</div>
+          <div class="bonus-title" style="position:relative;z-index:1;">AEO完全ガイド ― SEOの次に来るAI時代の集客戦略【2026年版】</div>
+          <div class="bonus-body" style="position:relative;z-index:1;">AIがどう情報を選び、どういう記事構成がAIに引用されやすいかを網羅したガイド。アーカイブのブログ記事エージェントの辞書が「なぜあの構成になっているか」の背景がわかります。</div>
+        </div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-card-img">
+          <img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/bonus_04_nanobanana_video-5465038.jpg" alt="特典03" loading="lazy">
+        </div>
+        <div class="bonus-card-body">
+          <div class="bonus-num-bg" style="position:absolute;bottom:12px;right:16px;font-size:80px;font-weight:700;color:rgba(201,168,76,0.2);line-height:1;user-select:none;z-index:0;">03</div>
+          <div class="bonus-badge" style="background:rgba(201,168,76,0.12);color:#C9A84C;display:inline-block;font-size:11px;font-weight:700;letter-spacing:0.08em;padding:4px 12px;border-radius:20px;margin-bottom:10px;position:relative;z-index:1;">動画</div>
+          <div class="bonus-title" style="position:relative;z-index:1;">NanoBanana活用術 ― やり取りなしの一発で、バナー・チラシ・図解を仕上げる方法</div>
+          <div class="bonus-body" style="position:relative;z-index:1;">何度もやり取りしているのに思った通りのデザインが出ない——コネワン流では1回のチャットで一発で仕上げています。何度もやり取りしている人と、一発で出せる人の違いは何か？ 具体的な方法を解説します。</div>
+        </div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-card-img">
+          <img src="https://content.app-sources.com/s/6749129377474963/uploads/Images/bonus_05_notebooklm_video-5465618.jpg" alt="特典04" loading="lazy">
+        </div>
+        <div class="bonus-card-body">
+          <div class="bonus-num-bg" style="position:absolute;bottom:12px;right:16px;font-size:80px;font-weight:700;color:rgba(201,168,76,0.2);line-height:1;user-select:none;z-index:0;">04</div>
+          <div class="bonus-badge" style="background:rgba(201,168,76,0.12);color:#C9A84C;display:inline-block;font-size:11px;font-weight:700;letter-spacing:0.08em;padding:4px 12px;border-radius:20px;margin-bottom:10px;position:relative;z-index:1;">動画</div>
+          <div class="bonus-title" style="position:relative;z-index:1;">NotebookLMスライド作成術 ― セミナー・講座で実際に使えるスライドを最短で作る方法</div>
+          <div class="bonus-body" style="position:relative;z-index:1;">NotebookLMでスライドを作ろうとして、ソース素材を大量に入れていませんか？ 実はそれが「うまくいかない原因」です。コネワン流でセミナーや講座で実際に使っているスライドをどう作っているのか。最小限の入力で最大限の出力を得る作成フローを解説します。</div>
+        </div>
+      </div>
+      <div class="bonus-card" style="border-color:var(--gold);box-shadow:0 0 32px rgba(201,168,76,0.18);">
+        <div class="bonus-card-img" style="background:linear-gradient(135deg,#16191F 0%,#1f1810 60%,#2a1f0e 100%);display:flex;align-items:center;justify-content:center;min-height:220px;position:relative;overflow:hidden;">
+          <div style="position:absolute;inset:0;background:radial-gradient(circle at 30% 40%,rgba(201,168,76,0.28) 0%,transparent 60%);"></div>
+          <div style="text-align:center;position:relative;z-index:1;padding:24px;">
+            <div style="font-size:12px;letter-spacing:0.3em;color:#C9A84C;margin-bottom:12px;">PERSONAL CONSULT</div>
+            <div style="font-family:'Noto Serif JP',Georgia,serif;font-size:32px;font-weight:700;line-height:1.3;color:#F0EDE8;">無料個別相談<br><span style="color:#E8C97A;font-size:44px;">1回</span></div>
+            <div style="font-size:13px;color:#C8C6C2;margin-top:12px;letter-spacing:0.06em;">3ヶ月以内 / 合宿終了後から受付</div>
+          </div>
+        </div>
+        <div class="bonus-card-body">
+          <div class="bonus-num-bg" style="position:absolute;bottom:12px;right:16px;font-size:80px;font-weight:700;color:rgba(201,168,76,0.2);line-height:1;user-select:none;z-index:0;">05</div>
+          <div class="bonus-badge" style="background:linear-gradient(135deg,rgba(201,168,76,0.25),rgba(91,141,246,0.2));color:#E8C97A;display:inline-block;font-size:11px;font-weight:700;letter-spacing:0.08em;padding:4px 12px;border-radius:20px;margin-bottom:10px;position:relative;z-index:1;">アーカイブ限定</div>
+          <div class="bonus-title" style="font-size:19px;color:#E8C97A;position:relative;z-index:1;">無料個別相談 1回 ― セットアップの手伝いから、自走後の質問まで</div>
+          <div class="bonus-body" style="position:relative;z-index:1;">合宿終了後から3ヶ月以内であれば、いつでも申し込めます。「動画を見ながら一緒にセットアップしてほしい」「自分でやってみたけど、ここがわからない」——どちらの使い方でもOK。<strong style="color:#F0EDE8;">消化しなくても問題ありません。</strong>必要なときに必要な分だけ、お使いください。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-18<!-- SEC-18: 参加者の声 | bg-alt -->
+<!-- ============================================================ -->
+<section class="section bg-alt" id="sec-testimonials" style="padding-bottom:80px;">
+  <div class="container" style="max-width:1100px;">
+    <h2 class="section-title fade-in">コネワンビジネス合宿 参加者の声</h2>
+    <div class="sep"></div>
+    <p class="fade-in" style="text-align:center;color:#C0BEBC;font-size:16px;margin-bottom:32px;">全18名のリアルな声をご覧ください（画像クリックでYouTube再生）</p>
+
+    <div class="tv-grid fade-in">
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(0);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/PsZdLqeFKW4/mqdefault.jpg" alt="すぐにその場で解決できて、みなさんと一緒だから頑張れた！" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">すぐにその場で解決できて、みなさんと一緒だから頑張れた！</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(1);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/GpDnEez3Vp4/mqdefault.jpg" alt="コネワン初めて1ヶ月で200万を達成！次は1000万を目指したい" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">コネワン初めて1ヶ月で200万を達成！次は1000万を目指したい</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(2);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/SYoYUwAKr74/mqdefault.jpg" alt="リアルで作業できたことがすごく何よりも楽しかった！定期的にやってほしい。" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">リアルで作業できたことがすごく何よりも楽しかった！定期的にやってほしい。</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(3);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/0rcetHgqCD0/mqdefault.jpg" alt="日頃はお店が忙しく集中ができなかったけど、集中して作成ができたのがすごく良かった！" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">日頃はお店が忙しく集中ができなかったけど、集中して作成ができたのがすごく良かった！</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(4);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/kkF8vPrtiIU/mqdefault.jpg" alt="メンバーの方が着々と進んでいるのを見て私にも希望が見えてきた" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">メンバーの方が着々と進んでいるのを見て私にも希望が見えてきた</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(5);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/U5WGP1ltQ4s/mqdefault.jpg" alt="始めたばかりだったのですぐ聞けて良かった！色々な業種の方がいるのも楽しかった！" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">始めたばかりだったのですぐ聞けて良かった！色々な業種の方がいるのも楽しかった！</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(6);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/nsgmCIH6ZKs/mqdefault.jpg" alt="新しいPDF資料がまとまった！やっぱり、集中をして作業ができる！" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">新しいPDF資料がまとまった！やっぱり、集中をして作業ができる！</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(7);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/aQJHm6RSTkg/mqdefault.jpg" alt="日常は誘惑が多く進まないことが多かったけど、やる環境でかなり進んだ！" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">日常は誘惑が多く進まないことが多かったけど、やる環境でかなり進んだ！</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(8);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/bIGzOHoR_pU/mqdefault.jpg" alt="コネワンに対する苦手意識は思い込みだった！でもその気持ちが払拭された。" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">コネワンに対する苦手意識は思い込みだった！でもその気持ちが払拭された。</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(9);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/kD4ULxJ4dA0/mqdefault.jpg" alt="コネワンだけに集中できたし、皆さんとコミュニケーションができたの良かった！" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">コネワンだけに集中できたし、皆さんとコミュニケーションができたの良かった！</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(10);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/vs1p2UgwaSQ/mqdefault.jpg" alt="コネワンを使わないとこのビジネスは無理だな！どうにかして活用したい" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">コネワンを使わないとこのビジネスは無理だな！どうにかして活用したい</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(11);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/DpBJhV_Xd5s/mqdefault.jpg" alt="LPが3つ、ビデオセールスレターが2つ、eBook1つが2日間でできました！" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">LPが3つ、ビデオセールスレターが2つ、eBook1つが2日間でできました！</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(12);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/eEFgL8-R5Pk/mqdefault.jpg" alt="ファネルの設計図から形にするところまですごく進みました！本当に参加して良かった。" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">ファネルの設計図から形にするところまですごく進みました！本当に参加して良かった。</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(13);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/jX28SrJcJik/mqdefault.jpg" alt="コネワンの可能性がありすぎて、散らかっていたのが2日間で整理されてきました。" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">コネワンの可能性がありすぎて、散らかっていたのが2日間で整理されてきました。</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(14);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/sI4YINTuISs/mqdefault.jpg" alt="ほぼゼロ位置で参加しましたが、ebookやオプトインLPができました。参加しなかったら何ヶ月も進まなかった。" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">ほぼゼロ位置で参加しましたが、ebookやオプトインLPができました。参加しなかったら何ヶ月も進まなかった。</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(15);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/zGmWJoB27Nc/mqdefault.jpg" alt="動画のサイト、クイズフォームなどできました。ちょっとしたことを参加者の方同士で質問をすぐできて良かったです。" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">動画のサイト、クイズフォームなどできました。ちょっとしたことを参加者の方同士で質問をすぐできて良かったです。</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(16);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/jndXel6HVwE/mqdefault.jpg" alt="ファネルの仕組みや考え方を直接聞けて良かったです！" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">ファネルの仕組みや考え方を直接聞けて良かったです！</div>
+      </div>
+      <div class="tv-item">
+        <a href="javascript:void(0)" onclick="lpSliderOpen(17);return false;" class="tv-thumb-link">
+          <div class="tv-thumb">
+            <img src="https://img.youtube.com/vi/aTzB2Soxsqw/mqdefault.jpg" alt="今回は一部講師としても参加しました。また皆さんの役に立つように精進したいです。" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <div class="tv-play">
+              <div class="tv-play-btn">▶</div>
+            </div>
+          </div>
+        </a>
+        <div class="tv-caption">今回は一部講師としても参加しました。また皆さんの役に立つように精進したいです。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-19: 参加条件 | bg-card -->
+<!-- ============================================================ -->
+<section class="section bg-card">
+  <div class="container">
+    <h2 class="section-title fade-in">
+      AI経験ゼロでも始められます。<br>必要なものはノートPC1台だけ
+    </h2>
+    <div class="sep"></div>
+    <div class="req-icons fade-in">
+      <div class="req-item">
+        <span class="req-icon">💻</span>
+        <div class="req-label">ノートPC</div>
+        <div class="req-note">Mac / Windows</div>
+      </div>
+      <div class="req-item">
+        <span class="req-icon">🔑</span>
+        <div class="req-label">コネワンアカウント</div>
+        <div class="req-note">利用中の方が対象</div>
+      </div>
+      <div class="req-item">
+        <span class="req-icon">🤖</span>
+        <div class="req-label">Claude Pro</div>
+        <div class="req-note">月額$20</div>
+      </div>
+      <div class="req-item">
+        <span class="req-icon">🌐</span>
+        <div class="req-label">Google Chrome</div>
+        <div class="req-note">最新版</div>
+      </div>
+    </div>
+    <div class="safety-box fade-in">
+      Claude ProプランとClaude Desktopアプリのインストール手順は、購入後にお送りする事前準備ガイドに全て書いてあります。さらに特典⑤の<strong>無料個別相談1回</strong>を使えば、セットアップの手伝いも、自分でやってみた後の質問もOK。<strong>AIの経験がゼロでも問題ありません。</strong>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-20: 開催概要・料金 | bg-dark -->
+<!-- ============================================================ -->
+<section class="section bg-dark" id="sec-price">
+  <div class="container">
+    <h2 class="section-title fade-in">開催概要・料金</h2>
+    <div class="sep"></div>
+
+    <div class="summary-box fade-in">
+      <dl>
+        <dt>収録</dt><dd>2026年5月22日（金）〜 23日（土）1泊2日<br>ホテルアジア会館（東京都港区赤坂8-10-32）にて収録</dd>
+        <dt>お渡し</dt><dd>合宿終了から1週間以内</dd>
+        <dt>配信方法</dt><dd>コネワン会員限定ページにて配信<br>会員ページで何度でも視聴可能</dd>
+        <dt>対象</dt><dd>コネワン利用者限定バージョン</dd>
+      </dl>
+    </div>
+
+    <!-- 料金(1プラン構成) -->
+    <div class="price-table fade-in" style="grid-template-columns:1fr;max-width:520px;margin:0 auto;">
+      <div class="price-col best">
+        <div class="price-tag">コネワン利用者限定価格</div>
+        <div class="price-plan" style="margin-top:8px;">アーカイブ動画＋特典一式</div>
+        <div class="price-amount">¥<span style="font-size:36px;">49,800</span></div>
+        <div class="price-discount" style="color:var(--accent-result);">（税別）</div>
+      </div>
+    </div>
+
+    <!-- 含まれるもの -->
+    <div class="price-includes fade-in">
+      <div class="price-includes-title">料金に含まれるもの</div>
+      <ul class="checklist">
+        <li><span class="ck">✓</span>2日間の全プログラム動画（会員限定ページで配信）</li>
+        <li><span class="ck">✓</span>AIエージェント用の辞書3セット＋Coworkスキル一式</li>
+        <li><span class="ck">✓</span>特典5つ（PDF×2・動画×2・無料個別相談1回）</li>
+        <li><span class="ck">✓</span>無料個別相談1回（合宿終了後から3ヶ月以内）</li>
+      </ul>
+    </div>
+
+    <div class="cta-wrap fade-in">
+      <a href="https://connected-one.world/business-retreat/2026-0522-8-archive" class="cta-main">▶ アーカイブを購入する</a>
+      <span class="cta-sub">¥49,800（税別） / コネワン利用者限定</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FAQ: よくある質問 | bg-section-alt -->
+<!-- ============================================================ -->
+<section class="bg-alt" id="sec-faq" style="padding:64px 0 56px;">
+  <div class="container">
+    <h2 class="section-title fade-in">よくある質問</h2>
+    <div class="sep"></div>
+
+    <div class="faq-list fade-in">
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">
+          <span class="faq-q-icon">Q</span>
+          <span>AIやClaudeを使ったことがありませんが大丈夫ですか？</span>
+          <span class="faq-q-chevron">▾</span>
+        </div>
+        <div class="faq-a">
+          問題ありません。アーカイブ動画ではClaudeのインストール手順から実演しています。さらに特典⑤の<strong>無料個別相談1回</strong>でセットアップの手伝いも依頼できます。AI未経験の方が合宿で多数成果を出しているのと同じ流れを、ご自身のペースで進められます。
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">
+          <span class="faq-q-icon">Q</span>
+          <span>プログラミング経験がなくても理解できますか？</span>
+          <span class="faq-q-chevron">▾</span>
+        </div>
+        <div class="faq-a">
+          はい、コード1行も書きません。AIエージェントの構築は<strong>日本語のテキストファイル（辞書）を読み込ませるだけ</strong>です。プログラミング経験ゼロの方が同等以上の自動化を実現した事例が多数あります。
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">
+          <span class="faq-q-icon">Q</span>
+          <span>コネワンをまだ使い始めたばかりです。視聴できますか？</span>
+          <span class="faq-q-chevron">▾</span>
+        </div>
+        <div class="faq-a">
+          このアーカイブは<strong>コネワン利用者限定バージョン</strong>です。コネワンを利用中であれば、使い始めたばかりの方でも問題ありません。コネワン初めて1ヶ月で200万円を達成した方も、スタートは合宿でした。アーカイブ動画＋個別相談で、あなたのレベルに合わせて進められます。
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">
+          <span class="faq-q-icon">Q</span>
+          <span>視聴期間はいつまでですか？</span>
+          <span class="faq-q-chevron">▾</span>
+        </div>
+        <div class="faq-a">
+          アーカイブ動画は<strong>コネワン会員限定ページ</strong>で配信されます。コネワン会員ページが利用できる間は<strong>何度でも視聴可能</strong>です。動画は合宿終了から1週間以内にお渡しします。
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">
+          <span class="faq-q-icon">Q</span>
+          <span>無料個別相談はいつ、どう申し込みますか？</span>
+          <span class="faq-q-chevron">▾</span>
+        </div>
+        <div class="faq-a">
+          <strong>合宿終了後から受付開始、期間は3ヶ月以内</strong>です。使い方は自由で、「動画を見ながら一緒にセットアップしてほしい」「自分でやってみたけど、ここがわからない」のどちらでもOK。<strong>消化しなくても問題ありません</strong>ので、必要なときにご利用ください。申し込み方法は購入後にお送りするご案内に記載されています。
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">
+          <span class="faq-q-icon">Q</span>
+          <span>動画だけで本当にAIエージェントを動かせるようになりますか？</span>
+          <span class="faq-q-chevron">▾</span>
+        </div>
+        <div class="faq-a">
+          はい。アーカイブには2日間の全プログラムが収録されており、「キーワード1つ→ブログ記事＋画像完成」「URL1つ→SNS投稿30日分自動生成」を実演しています。ご自身のペースで動画を見ながら進められるうえ、<strong>つまずいたら個別相談1回でフォロー</strong>できます。
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.closest('.faq-item').classList.toggle('open')">
+          <span class="faq-q-icon">Q</span>
+          <span>返金ポリシーを教えてください。</span>
+          <span class="faq-q-chevron">▾</span>
+        </div>
+        <div class="faq-a">
+          アーカイブはデジタル商品の性質上、購入後の返金はお受けできません。あらかじめご了承ください。ご不安な点がありましたら、購入前にお問い合わせください。
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SEC-22: クロージング | bg-dark + particles -->
+<!-- ============================================================ -->
+<section class="section bg-dark" id="sec-closing" style="padding-top:48px;padding-bottom:80px;position:relative;overflow:hidden;">
+  <canvas id="particles-canvas-2"></canvas>
+  <div class="container" style="position:relative;z-index:2;">
+    <h2 class="section-title fade-in">
+      3ヶ月間ゼロだったブログ更新が、<br>指示2行・数分で再開する
+    </h2>
+    <div class="sep"></div>
+
+    <div class="closing-questions fade-in" style="text-align:center;margin-bottom:40px;">
+      <p>この3ヶ月、あなたはブログを何本書きましたか？</p>
+      <p>SNSに何回投稿しましたか？</p>
+      <p>あなたのサイトは、AIに紹介されていますか？</p>
+    </div>
+
+    <div class="text-block fade-in" style="text-align:center;margin-bottom:40px;">
+      <p>「やらなきゃ」と思いながら、できなかった。それはあなたの意志の問題じゃない。<strong>「やること」が多すぎて、物理的に手が回らなかっただけです。</strong></p>
+      <p style="margin-top:16px;font-weight:700;color:var(--text-primary);font-size:17px;">2026年は、AIに働いてもらう時代です。</p>
+    </div>
+
+    <div style="text-align:center;margin-bottom:16px;" class="fade-in">
+      <p style="font-size:16px;color:var(--text-muted);margin-bottom:24px;">アーカイブを見終えた翌週——</p>
+    </div>
+
+    <!-- 未来シナリオ -->
+    <div class="future-steps">
+      <div class="future-step"><div class="future-step-num">1</div><div class="future-step-text">Claudeに「今週のブログ記事を書いて」と指示する</div></div>
+      <div class="future-step"><div class="future-step-num">2</div><div class="future-step-text">AIが記事を書き、HTMLに変換し、アイキャッチ画像や図解コンテンツを生成する</div></div>
+      <div class="future-step"><div class="future-step-num">3</div><div class="future-step-text">チェックして独自性を加えたら、手動でコネワンに公開する</div></div>
+      <div class="future-step"><div class="future-step-num">4</div><div class="future-step-text">「この記事からSNS投稿30日分を作って、Notionに格納して」と続ける</div></div>
+      <div class="future-step"><div class="future-step-num">5</div><div class="future-step-text">AIがブログ記事を読み込み、各SNSフォーマットに変換し、Notionに自動で格納する</div></div>
+      <div class="future-step"><div class="future-step-num">6</div><div class="future-step-text">あとは好きなタイミングでコピーして投稿するだけ</div></div>
+    </div>
+
+    <div class="final-statement fade-in">
+      あなたが打った文字は2行。所要時間、数分。<br>
+      <span style="color:var(--gold);">あなたのサイトに、コンテンツが積み上がり始めます。</span><br>
+      積み上がるたびに、あなたのサイトは「資産」に変わっていきます。
+    </div>
+
+    <div class="text-block fade-in" style="text-align:center;margin-bottom:16px;">
+      <p style="font-size:17px;font-weight:700;color:var(--text-muted);">コネワン利用者限定。</p>
+    </div>
+
+    <div class="cta-wrap fade-in">
+      <a href="https://connected-one.world/business-retreat/2026-0522-8-archive" class="cta-main" style="font-size:20px;padding:24px 56px;">▶ アーカイブを購入する</a>
+      <span class="cta-sub" style="margin-top:14px;font-size:14px;">¥49,800（税別） / コネワン利用者限定 / 合宿終了から1週間以内にお渡し</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIDEO POPUP SLIDER ===== -->
+<div id="lp-vslider-overlay">
+  <button id="lp-vslider-close" onclick="lpSliderClose()">✕</button>
+  <div id="lp-vslider-wrap">
+    <div style="position:relative;">
+      <button class="lp-vslider-nav" id="lp-vslider-prev" onclick="lpSliderGoto(lpSliderCur-1)">‹</button>
+      <div id="lp-vslider-main">
+        <iframe id="lp-vslider-iframe" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <button class="lp-vslider-nav" id="lp-vslider-next" onclick="lpSliderGoto(lpSliderCur+1)">›</button>
+    </div>
+    <div id="lp-vslider-caption"></div>
+    <div id="lp-vslider-counter"></div>
+    <div id="lp-vslider-strip-wrap">
+      <div id="lp-vslider-strip">
+        <div class="lp-vslider-thumb" onclick="lpSliderGoto(0)" id="lp-thumb-0"><img src="https://img.youtube.com/vi/PsZdLqeFKW4/mqdefault.jpg" alt="すぐにその場で解決できて、みなさんと一緒"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(1)" id="lp-thumb-1"><img src="https://img.youtube.com/vi/GpDnEez3Vp4/mqdefault.jpg" alt="コネワン初めて1ヶ月で200万を達成！次"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(2)" id="lp-thumb-2"><img src="https://img.youtube.com/vi/SYoYUwAKr74/mqdefault.jpg" alt="リアルで作業できたことがすごく何よりも楽"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(3)" id="lp-thumb-3"><img src="https://img.youtube.com/vi/0rcetHgqCD0/mqdefault.jpg" alt="日頃はお店が忙しく集中ができなかったけど"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(4)" id="lp-thumb-4"><img src="https://img.youtube.com/vi/kkF8vPrtiIU/mqdefault.jpg" alt="メンバーの方が着々と進んでいるのを見て私"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(5)" id="lp-thumb-5"><img src="https://img.youtube.com/vi/U5WGP1ltQ4s/mqdefault.jpg" alt="始めたばかりだったのですぐ聞けて良かった"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(6)" id="lp-thumb-6"><img src="https://img.youtube.com/vi/nsgmCIH6ZKs/mqdefault.jpg" alt="新しいPDF資料がまとまった！やっぱり、"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(7)" id="lp-thumb-7"><img src="https://img.youtube.com/vi/aQJHm6RSTkg/mqdefault.jpg" alt="日常は誘惑が多く進まないことが多かったけ"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(8)" id="lp-thumb-8"><img src="https://img.youtube.com/vi/bIGzOHoR_pU/mqdefault.jpg" alt="コネワンに対する苦手意識は思い込みだった"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(9)" id="lp-thumb-9"><img src="https://img.youtube.com/vi/kD4ULxJ4dA0/mqdefault.jpg" alt="コネワンだけに集中できたし、皆さんとコミ"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(10)" id="lp-thumb-10"><img src="https://img.youtube.com/vi/vs1p2UgwaSQ/mqdefault.jpg" alt="コネワンを使わないとこのビジネスは無理だ"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(11)" id="lp-thumb-11"><img src="https://img.youtube.com/vi/DpBJhV_Xd5s/mqdefault.jpg" alt="LPが3つ、ビデオセールスレターが2つ、"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(12)" id="lp-thumb-12"><img src="https://img.youtube.com/vi/eEFgL8-R5Pk/mqdefault.jpg" alt="ファネルの設計図から形にするところまです"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(13)" id="lp-thumb-13"><img src="https://img.youtube.com/vi/jX28SrJcJik/mqdefault.jpg" alt="コネワンの可能性がありすぎて、散らかって"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(14)" id="lp-thumb-14"><img src="https://img.youtube.com/vi/sI4YINTuISs/mqdefault.jpg" alt="ほぼゼロ位置で参加しましたが、ebook"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(15)" id="lp-thumb-15"><img src="https://img.youtube.com/vi/zGmWJoB27Nc/mqdefault.jpg" alt="動画のサイト、クイズフォームなどできまし"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(16)" id="lp-thumb-16"><img src="https://img.youtube.com/vi/jndXel6HVwE/mqdefault.jpg" alt="ファネルの仕組みや考え方を直接聞けて良か"></div><div class="lp-vslider-thumb" onclick="lpSliderGoto(17)" id="lp-thumb-17"><img src="https://img.youtube.com/vi/aTzB2Soxsqw/mqdefault.jpg" alt="今回は一部講師としても参加しました。また"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- SCRIPTS -->
+<!-- ============================================================ -->
+  </div>
+</div>
+
+<script>
+// ===== PARTICLES =====
+function initParticles(canvasId) {
+  const canvas = document.getElementById(canvasId);
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let w, h, particles;
+
+  function resize() {
+    w = canvas.width = canvas.parentElement.offsetWidth;
+    h = canvas.height = canvas.parentElement.offsetHeight;
+  }
+
+  function createParticles(count) {
+    return Array.from({ length: count }, () => ({
+      x: Math.random() * w,
+      y: Math.random() * h,
+      r: Math.random() * 1.5 + 0.5,
+      dx: (Math.random() - 0.5) * 0.3,
+      dy: (Math.random() - 0.5) * 0.3,
+      opacity: Math.random() * 0.5 + 0.1
+    }));
+  }
+
+  resize();
+  particles = createParticles(30);
+  window.addEventListener('resize', () => { resize(); particles = createParticles(30); });
+
+  function draw() {
+    ctx.clearRect(0, 0, w, h);
+    particles.forEach(p => {
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(201,168,76,${p.opacity})`;
+      ctx.fill();
+      p.x += p.dx;
+      p.y += p.dy;
+      if (p.x < 0 || p.x > w) p.dx *= -1;
+      if (p.y < 0 || p.y > h) p.dy *= -1;
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+}
+
+initParticles('particles-canvas');
+initParticles('particles-canvas-2');
+
+// ===== SCROLL FADE IN =====
+const fadeEls = document.querySelectorAll('.fade-in');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+fadeEls.forEach(el => observer.observe(el));
+
+// ===== FUTURE STEPS animation =====
+const futureSteps = document.querySelectorAll('.future-step');
+const futureObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const steps = entry.target.closest('.future-steps').querySelectorAll('.future-step');
+      steps.forEach((step, i) => {
+        setTimeout(() => step.classList.add('visible'), i * 150);
+      });
+      futureObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.3 });
+if (futureSteps.length) futureObserver.observe(futureSteps[0]);
+
+// ===== STICKY CTA =====
+const stickyBtn = document.getElementById('sticky-cta');
+const heroSection = document.getElementById('sec-hero');
+const heroObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      stickyBtn.classList.remove('show');
+    } else {
+      stickyBtn.classList.add('show');
+    }
+  });
+}, { threshold: 0.1 });
+if (heroSection) heroObserver.observe(heroSection);
+
+// ===== STICKY HEADER NAV =====
+(function() {
+  const nav = document.getElementById('sticky-nav');
+  if (!nav) return;
+  const navLinks = nav.querySelectorAll('[data-nav]');
+  const sectionIds = Array.from(navLinks).map(a => a.getAttribute('href').slice(1));
+  const sections = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
+
+  // Active section highlight
+  const secObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        navLinks.forEach(a => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '-52px 0px -50% 0px' });
+  sections.forEach(s => secObserver.observe(s));
+
+  // Smooth scroll on click
+  navLinks.forEach(a => {
+    a.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.getElementById(this.getAttribute('href').slice(1));
+      if (target) {
+        const y = target.getBoundingClientRect().top + window.pageYOffset - 56;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    });
+  });
+  // Brand link smooth scroll
+  const brand = nav.querySelector('.sticky-nav-brand');
+  if (brand) {
+    brand.addEventListener('click', function(e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+
+// ===== VIDEO SLIDER =====
+var lpSliderVideos = [
+  {id:"PsZdLqeFKW4",cap:"すぐにその場で解決できて、みなさんと一緒だから頑張れた！"},
+  {id:"GpDnEez3Vp4",cap:"コネワン初めて1ヶ月で200万を達成！次は1000万を目指したい"},
+  {id:"SYoYUwAKr74",cap:"リアルで作業できたことがすごく何よりも楽しかった！"},
+  {id:"0rcetHgqCD0",cap:"日頃はお店が忙しく集中ができなかったけど、集中して作成ができたのがすごく良かった！"},
+  {id:"kkF8vPrtiIU",cap:"メンバーの方が着々と進んでいるのを見て私にも希望が見えてきた"},
+  {id:"U5WGP1ltQ4s",cap:"始めたばかりだったのですぐ聞けて良かった！色々な業種の方がいるのも楽しかった！"},
+  {id:"nsgmCIH6ZKs",cap:"新しいPDF資料がまとまった！やっぱり、集中をして作業ができる！"},
+  {id:"aQJHm6RSTkg",cap:"日常は誘惑が多く進まないことが多かったけど、やる環境でかなり進んだ！"},
+  {id:"bIGzOHoR_pU",cap:"コネワンに対する苦手意識は思い込みだった！でもその気持ちが払拭された。"},
+  {id:"kD4ULxJ4dA0",cap:"コネワンだけに集中できたし、皆さんとコミュニケーションができたの良かった！"},
+  {id:"vs1p2UgwaSQ",cap:"コネワンを使わないとこのビジネスは無理だな！どうにかして活用したい"},
+  {id:"DpBJhV_Xd5s",cap:"LPが3つ、ビデオセールスレターが2つ、eBook1つが2日間でできました！"},
+  {id:"eEFgL8-R5Pk",cap:"ファネルの設計図から形にするところまですごく進みました！本当に参加して良かった。"},
+  {id:"jX28SrJcJik",cap:"コネワンの可能性がありすぎて、散らかっていたのが2日間で整理されてきました。"},
+  {id:"sI4YINTuISs",cap:"ほぼゼロ位置で参加しましたが、ebookやオプトインLPができました。参加しなかったら何ヶ月も進まなかった。"},
+  {id:"zGmWJoB27Nc",cap:"動画のサイト、クイズフォームなどできました。ちょっとしたことを参加者の方同士で質問をすぐできて良かったです。"},
+  {id:"jndXel6HVwE",cap:"ファネルの仕組みや考え方を直接聞けて良かったです！"},
+  {id:"aTzB2Soxsqw",cap:"今回は一部講師としても参加しました。また皆さんの役に立つように精進したいです。"}
+];
+var lpSliderCur = 0;
+function lpSliderOpen(idx) {
+  document.getElementById('lp-vslider-overlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
+  lpSliderGoto(idx);
+}
+function lpSliderClose() {
+  document.getElementById('lp-vslider-overlay').classList.remove('active');
+  document.getElementById('lp-vslider-iframe').src = '';
+  document.body.style.overflow = '';
+}
+function lpSliderGoto(idx) {
+  var n = lpSliderVideos.length;
+  idx = ((idx % n) + n) % n;
+  lpSliderCur = idx;
+  var v = lpSliderVideos[idx];
+  document.getElementById('lp-vslider-iframe').src =
+    'https://www.youtube.com/embed/' + v.id + '?autoplay=1&rel=0';
+  document.getElementById('lp-vslider-caption').textContent = v.cap;
+  document.getElementById('lp-vslider-counter').textContent = (idx+1) + ' / ' + n;
+  document.querySelectorAll('.lp-vslider-thumb').forEach(function(t,i){
+    t.classList.toggle('active', i===idx);
+  });
+  // スクロールしてアクティブサムネイルを中央に
+  var strip = document.getElementById('lp-vslider-strip');
+  var thumb = document.getElementById('lp-thumb-'+idx);
+  if(thumb && strip) {
+    var sw = strip.parentElement.offsetWidth;
+    var tl = thumb.offsetLeft;
+    var tw = thumb.offsetWidth;
+    strip.parentElement.scrollLeft = tl - sw/2 + tw/2;
+  }
+}
+document.addEventListener('keydown', function(e) {
+  var ov = document.getElementById('lp-vslider-overlay');
+  if(!ov || !ov.classList.contains('active')) return;
+  if(e.key==='Escape') lpSliderClose();
+  if(e.key==='ArrowRight') lpSliderGoto(lpSliderCur+1);
+  if(e.key==='ArrowLeft') lpSliderGoto(lpSliderCur-1);
+});
+document.getElementById('lp-vslider-overlay').addEventListener('click', function(e) {
+  if(e.target===this) lpSliderClose();
+});
+
+
+</script>
+
+</div>

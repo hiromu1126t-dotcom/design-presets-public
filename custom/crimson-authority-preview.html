@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crimson Authority — Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --crimson:#BC121A;--crimson-10:rgba(188,18,26,0.1);
+  --dark:#333333;--beige:#E7E2D7;--light-gray:#F5F5F5;
+  --white:#FFFFFF;--black:#000000;
+  --text:#333333;--text-sub:#666666;--border:#D2D2D2;
+  --orange:#D35400;--navy:#34495E;
+  --font-heading:"EB Garamond","Noto Serif JP",serif;
+  --font-body:"Noto Sans JP",sans-serif;
+  --font-label:"EB Garamond",serif;
+}
+body{font-family:var(--font-body);font-size:16px;line-height:1.8;color:var(--text);letter-spacing:.04em;background:#fff}
+h1,h2,h3{font-family:var(--font-heading)}
+h4{font-family:var(--font-body);font-weight:600}
+.container{max-width:960px;margin:0 auto;padding:0 24px}
+.section{padding:80px 0}
+.section--dark{background:var(--dark);color:#fff}
+.section--beige{background:var(--beige);color:var(--text)}
+.section--light{background:var(--light-gray)}
+.section--white{background:#fff}
+.text-center{text-align:center}
+
+/* EN Label */
+.en-label{font-family:var(--font-label);color:var(--crimson);font-size:20px;font-weight:400;letter-spacing:.08em;line-height:1.2;margin-bottom:8px;display:block}
+.en-label--white{color:rgba(255,255,255,.5)}
+
+/* Hero */
+.hero{background:var(--dark);color:#fff;padding:120px 0 100px;text-align:center}
+.hero .en-label{color:rgba(255,255,255,.45);font-size:16px;margin-bottom:16px}
+.hero h1{font-size:44px;font-weight:600;line-height:1.5;margin-bottom:20px;letter-spacing:.04em}
+.hero p{font-size:18px;opacity:.75;margin-bottom:48px;max-width:600px;margin-left:auto;margin-right:auto;line-height:1.8}
+
+/* Buttons */
+.btn{display:inline-block;text-decoration:none;font-weight:600;cursor:pointer;transition:all .3s ease;border:none;font-family:var(--font-body);letter-spacing:.04em}
+.btn-primary{background:var(--crimson);color:#fff;padding:20px 64px;border-radius:80px;font-size:18px;box-shadow:0 8px 24px rgba(188,18,26,.35)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(188,18,26,.45)}
+.btn-secondary{background:transparent;color:var(--crimson);padding:16px 48px;border-radius:80px;font-size:16px;border:2px solid var(--crimson)}
+.btn-secondary:hover{background:var(--crimson);color:#fff}
+.btn-ghost{background:transparent;color:#fff;padding:16px 48px;border-radius:80px;font-size:16px;border:2px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.btn-ghost--dark{color:var(--text);border-color:var(--border)}
+.btn-ghost--dark:hover{background:var(--light-gray);border-color:var(--text)}
+
+/* Cards */
+.card{background:#fff;border-radius:20px;padding:40px;box-shadow:0 4px 20px rgba(0,0,0,.06);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.1)}
+.card h3{font-size:22px;font-weight:600;color:var(--black);margin-bottom:12px}
+.card p{font-size:16px;color:var(--text-sub);line-height:1.8}
+
+/* Grid */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+
+/* Section Title */
+.section-title{text-align:center;margin-bottom:56px}
+.section-title h2{font-size:36px;font-weight:600;line-height:1.4;letter-spacing:.04em;margin-top:4px}
+.section-title h2 span{color:var(--crimson)}
+.section-title--dark h2{color:#fff}
+.section-title--dark .en-label{color:rgba(255,255,255,.4)}
+
+/* Color Swatch */
+.swatch-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.swatch{border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.swatch-color{height:80px}
+.swatch-info{padding:12px;background:#fff;font-size:13px}
+.swatch-info strong{display:block;font-size:14px;margin-bottom:2px}
+.swatch-info code{font-size:12px;color:var(--text-sub)}
+
+/* Testimonial */
+.testimonial{background:#fff;border-radius:20px;padding:40px;box-shadow:0 4px 20px rgba(0,0,0,.06)}
+.testimonial-label{font-size:12px;font-weight:600;letter-spacing:.06em;padding:4px 14px;border-radius:80px;display:inline-block;margin-bottom:16px}
+.testimonial-label--before{background:rgba(211,84,0,.1);color:var(--orange)}
+.testimonial-label--after{background:var(--crimson-10);color:var(--crimson)}
+.testimonial blockquote{font-size:16px;line-height:1.8;color:var(--text);border-left:3px solid var(--crimson);padding-left:20px;margin-bottom:20px;font-style:normal}
+.testimonial .author{font-weight:600;color:var(--black);font-family:var(--font-heading);font-size:18px}
+.testimonial .role{font-size:14px;color:var(--text-sub);margin-top:2px}
+
+/* Steps / Timeline */
+.step-list{counter-reset:step}
+.step-item{display:flex;gap:24px;margin-bottom:48px;position:relative;align-items:flex-start}
+.step-item:last-child{margin-bottom:0}
+.step-number{flex-shrink:0;width:64px;height:64px;border-radius:50%;background:var(--crimson-10);display:flex;align-items:center;justify-content:center;font-family:var(--font-label);font-size:28px;font-weight:600;color:var(--crimson)}
+.step-content h3{font-size:22px;font-weight:600;margin-bottom:8px;color:var(--black)}
+.step-content p{font-size:16px;color:var(--text-sub);line-height:1.8}
+.step-connector{position:absolute;left:32px;top:64px;width:2px;height:48px;background:var(--border)}
+.step-item:last-child .step-connector{display:none}
+
+/* FAQ Accordion */
+.accordion{background:#fff;border:1px solid var(--border);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.accordion-header{padding:20px 24px;font-weight:600;color:var(--text);cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:16px;background:none;border:none;width:100%;text-align:left;font-family:var(--font-body);letter-spacing:.04em}
+.accordion-header:hover{background:var(--light-gray)}
+.accordion-icon{font-size:20px;color:var(--crimson);transition:transform .3s;font-family:var(--font-label)}
+.accordion-body{padding:0 24px 20px;color:var(--text-sub);line-height:1.8;display:none}
+.accordion.open .accordion-body{display:block}
+.accordion.open .accordion-icon{transform:rotate(45deg)}
+
+/* Stats */
+.stat-item{text-align:center}
+.stat-number{font-family:"Noto Serif JP",serif;font-size:72px;font-weight:700;color:var(--crimson);line-height:1;margin-bottom:8px}
+.stat-number--white{color:#fff}
+.stat-unit{font-size:20px;font-weight:400;margin-left:2px}
+.stat-label{font-size:16px;color:var(--text-sub)}
+.stat-label--white{color:rgba(255,255,255,.6)}
+
+/* CTA Banner */
+.cta-banner{background:var(--dark);border-radius:20px;padding:80px 40px;text-align:center;color:#fff}
+.cta-banner h2{font-size:36px;font-weight:600;margin-bottom:16px;line-height:1.4}
+.cta-banner p{opacity:.7;margin-bottom:40px;font-size:18px;max-width:540px;margin-left:auto;margin-right:auto}
+
+/* Footer */
+.footer{background:var(--dark);color:rgba(255,255,255,.5);padding:60px 0 40px;font-size:14px}
+.footer-inner{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:40px}
+.footer-brand h3{font-family:var(--font-heading);font-size:24px;color:#fff;font-weight:600;margin-bottom:8px}
+.footer-brand p{font-size:14px;color:rgba(255,255,255,.4);max-width:300px;line-height:1.7}
+.footer-links{display:flex;gap:48px}
+.footer-links h4{font-size:14px;font-weight:600;color:rgba(255,255,255,.7);margin-bottom:12px;font-family:var(--font-body)}
+.footer-links a{display:block;color:rgba(255,255,255,.45);text-decoration:none;font-size:14px;line-height:2}
+.footer-links a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;text-align:center;font-size:13px;color:rgba(255,255,255,.3)}
+
+/* Typography Showcase */
+.typo-table{width:100%;border-collapse:collapse;margin-top:24px}
+.typo-table td{padding:16px 0;border-bottom:1px solid var(--border);vertical-align:baseline}
+.typo-table td:first-child{width:140px;font-size:13px;color:var(--text-sub);font-weight:500}
+.typo-sample-h1{font-family:var(--font-heading);font-size:40px;font-weight:600;line-height:1.5;letter-spacing:.04em;color:var(--black)}
+.typo-sample-h2{font-family:var(--font-heading);font-size:36px;font-weight:600;line-height:1.4;letter-spacing:.04em;color:var(--black)}
+.typo-sample-h3{font-family:var(--font-heading);font-size:24px;font-weight:600;line-height:1.6;letter-spacing:.01em;color:var(--black)}
+.typo-sample-h4{font-family:var(--font-body);font-size:20px;font-weight:600;line-height:1.6;letter-spacing:.02em;color:var(--black)}
+.typo-sample-body{font-size:16px;line-height:1.8;color:var(--text)}
+.typo-sample-caption{font-size:14px;line-height:1.6;color:var(--text-sub);letter-spacing:.02em}
+.typo-sample-en{font-family:var(--font-label);font-size:20px;color:var(--crimson);letter-spacing:.08em}
+
+/* Responsive */
+@media(max-width:768px){
+  .hero h1{font-size:28px}
+  .hero{padding:80px 0 64px}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .swatch-grid{grid-template-columns:repeat(3,1fr)}
+  .footer-inner{flex-direction:column;gap:32px}
+  .footer-links{flex-direction:column;gap:24px}
+  .stat-number{font-size:48px}
+  .section{padding:56px 0}
+  .section-title h2{font-size:26px}
+  .step-item{flex-direction:column;align-items:center;text-align:center}
+  .step-connector{display:none}
+  .cta-banner{padding:48px 24px}
+  .cta-banner h2{font-size:26px}
+}
+</style>
+</head>
+<body>
+
+<!-- ========== HERO (Dark) ========== -->
+<section class="hero">
+  <div class="container">
+    <span class="en-label" style="color:rgba(255,255,255,.45)">Premium Authority Design</span>
+    <h1>権威性と信頼を兼ね備えた<br>プレミアムデザイン</h1>
+    <p>深紅のアクセントと格式ある明朝体が、ブランドの権威性と専門性を際立たせます。</p>
+    <a href="#" class="btn btn-primary">無料で相談する</a>
+  </div>
+</section>
+
+<!-- ========== Typography (White) ========== -->
+<section class="section section--white">
+  <div class="container">
+    <div class="section-title">
+      <span class="en-label">Typography</span>
+      <h2>タイポグラフィ</h2>
+    </div>
+    <table class="typo-table">
+      <tr>
+        <td>H1</td>
+        <td><span class="typo-sample-h1">見出しレベル1の書体</span></td>
+      </tr>
+      <tr>
+        <td>H2</td>
+        <td><span class="typo-sample-h2">見出しレベル2の書体</span></td>
+      </tr>
+      <tr>
+        <td>H3</td>
+        <td><span class="typo-sample-h3">見出しレベル3の書体サンプル</span></td>
+      </tr>
+      <tr>
+        <td>H4</td>
+        <td><span class="typo-sample-h4">見出しレベル4の書体サンプル</span></td>
+      </tr>
+      <tr>
+        <td>Body</td>
+        <td><span class="typo-sample-body">本文テキストのサンプルです。Noto Sans JPを使用し、16px / line-height 1.8 で可読性を確保しています。日本語の長文でも読みやすいスタイリングです。</span></td>
+      </tr>
+      <tr>
+        <td>Caption</td>
+        <td><span class="typo-sample-caption">キャプション・補足テキスト。14px、#666のサブカラーを使用。</span></td>
+      </tr>
+      <tr>
+        <td>EN Label</td>
+        <td><span class="typo-sample-en">Section Label</span></td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<!-- ========== Color Palette (Beige) ========== -->
+<section class="section section--beige">
+  <div class="container">
+    <div class="section-title">
+      <span class="en-label">Color Palette</span>
+      <h2>カラーパレット</h2>
+    </div>
+    <div class="swatch-grid">
+      <div class="swatch">
+        <div class="swatch-color" style="background:#BC121A"></div>
+        <div class="swatch-info"><strong>Crimson</strong><code>#BC121A</code></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#333333"></div>
+        <div class="swatch-info"><strong>Dark</strong><code>#333333</code></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#E7E2D7"></div>
+        <div class="swatch-info"><strong>Beige</strong><code>#E7E2D7</code></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#F5F5F5"></div>
+        <div class="swatch-info"><strong>Light Gray</strong><code>#F5F5F5</code></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#FFFFFF;border:1px solid #E0E0E0"></div>
+        <div class="swatch-info"><strong>White</strong><code>#FFFFFF</code></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#000000"></div>
+        <div class="swatch-info"><strong>Black</strong><code>#000000</code></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#666666"></div>
+        <div class="swatch-info"><strong>Sub Text</strong><code>#666666</code></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#D2D2D2"></div>
+        <div class="swatch-info"><strong>Border</strong><code>#D2D2D2</code></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#D35400"></div>
+        <div class="swatch-info"><strong>Orange</strong><code>#D35400</code></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#34495E"></div>
+        <div class="swatch-info"><strong>Navy</strong><code>#34495E</code></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Buttons (White) ========== -->
+<section class="section section--white">
+  <div class="container">
+    <div class="section-title">
+      <span class="en-label">Buttons</span>
+      <h2>ボタンバリエーション</h2>
+    </div>
+    <div style="display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:center;margin-bottom:32px">
+      <a href="#" class="btn btn-primary">Primary Button</a>
+      <a href="#" class="btn btn-secondary">Secondary Button</a>
+      <a href="#" class="btn btn-ghost--dark" style="padding:16px 48px;border-radius:80px;border:2px solid var(--border);color:var(--text);text-decoration:none;font-weight:600;font-family:var(--font-body);font-size:16px">Ghost Button</a>
+    </div>
+    <div style="background:var(--dark);border-radius:16px;padding:40px;display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:center">
+      <a href="#" class="btn btn-primary">Primary on Dark</a>
+      <a href="#" class="btn btn-ghost">Ghost on Dark</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Card Component (Light Gray) ========== -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-title">
+      <span class="en-label">Card Component</span>
+      <h2>カードコンポーネント</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div style="font-size:32px;margin-bottom:16px">&#9670;</div>
+        <h3>戦略立案</h3>
+        <p>豊富な実績データに基づいた最適な戦略をご提案します。目標達成までのロードマップを明確に設計。</p>
+      </div>
+      <div class="card">
+        <div style="font-size:32px;margin-bottom:16px">&#9670;</div>
+        <h3>実行支援</h3>
+        <p>計画を確実に実行に移すための伴走支援。現場レベルの課題解決まで徹底的にサポートします。</p>
+      </div>
+      <div class="card">
+        <div style="font-size:32px;margin-bottom:16px">&#9670;</div>
+        <h3>成果検証</h3>
+        <p>定量・定性の両面から成果を可視化。次のアクションにつながるレポートを定期的にご提供。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Testimonial / Before-After (Beige) ========== -->
+<section class="section section--beige">
+  <div class="container">
+    <div class="section-title">
+      <span class="en-label">Testimonial</span>
+      <h2>お客様の<span>成果</span></h2>
+    </div>
+    <div class="grid-2">
+      <div class="testimonial">
+        <span class="testimonial-label testimonial-label--before">Before</span>
+        <blockquote>集客の方法がわからず、毎月の売上が不安定でした。広告費をかけても成果が見えず、何を改善すればいいのか手探りの状態が続いていました。</blockquote>
+        <div class="author">田中 美咲 様</div>
+        <div class="role">美容サロン経営 / 導入前</div>
+      </div>
+      <div class="testimonial">
+        <span class="testimonial-label testimonial-label--after">After</span>
+        <blockquote>導入からわずか3ヶ月で月商が2.4倍に。集客の仕組みが明確になり、安定した経営基盤を築くことができました。今では新規のお客様が毎週途切れません。</blockquote>
+        <div class="author">田中 美咲 様</div>
+        <div class="role">美容サロン経営 / 導入3ヶ月後</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Steps / Timeline (White) ========== -->
+<section class="section section--white">
+  <div class="container">
+    <div class="section-title">
+      <span class="en-label">Steps</span>
+      <h2>ご利用の<span>流れ</span></h2>
+    </div>
+    <div class="step-list" style="max-width:640px;margin:0 auto">
+      <div class="step-item">
+        <div class="step-number">01</div>
+        <div class="step-content">
+          <h3>無料カウンセリング</h3>
+          <p>現在の課題や目標をヒアリングし、最適なプランをご提案いたします。所要時間は約60分です。</p>
+        </div>
+        <div class="step-connector"></div>
+      </div>
+      <div class="step-item">
+        <div class="step-number">02</div>
+        <div class="step-content">
+          <h3>戦略設計・プランニング</h3>
+          <p>ヒアリング内容をもとに、具体的な実行計画を策定。KPIの設定からスケジュールまで詳細に設計します。</p>
+        </div>
+        <div class="step-connector"></div>
+      </div>
+      <div class="step-item">
+        <div class="step-number">03</div>
+        <div class="step-content">
+          <h3>実行・伴走サポート</h3>
+          <p>計画に沿って施策を実行。週次の進捗確認と月次レポートで成果を可視化しながら改善を繰り返します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ (Light Gray) ========== -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-title">
+      <span class="en-label">FAQ</span>
+      <h2>よくあるご質問</h2>
+    </div>
+    <div style="max-width:720px;margin:0 auto">
+      <div class="accordion open">
+        <button class="accordion-header">
+          契約期間の縛りはありますか？
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-body">
+          <p>最低契約期間は3ヶ月となっております。成果をしっかりと実感いただくために必要な期間です。3ヶ月経過後は、1ヶ月単位でいつでも解約が可能です。</p>
+        </div>
+      </div>
+      <div class="accordion">
+        <button class="accordion-header">
+          他のコンサルティングとの違いは何ですか？
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-body">
+          <p>私たちは戦略立案だけでなく、実行支援まで一貫してサポートする点が最大の違いです。計画倒れにならないよう、現場に入り込んで伴走します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Statistics (Dark) ========== -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="section-title section-title--dark">
+      <span class="en-label" style="color:rgba(255,255,255,.4)">Results</span>
+      <h2 style="color:#fff">数字で見る<span style="color:var(--crimson)">実績</span></h2>
+    </div>
+    <div class="grid-3">
+      <div class="stat-item">
+        <div class="stat-number stat-number--white">98<span class="stat-unit">%</span></div>
+        <div class="stat-label stat-label--white">顧客満足度</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number stat-number--white">500<span class="stat-unit">+</span></div>
+        <div class="stat-label stat-label--white">累計導入企業数</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number stat-number--white">2.8<span class="stat-unit">倍</span></div>
+        <div class="stat-label stat-label--white">平均売上改善率</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA Banner (White section with dark card) ========== -->
+<section class="section section--white">
+  <div class="container">
+    <div class="cta-banner">
+      <span class="en-label" style="color:rgba(255,255,255,.35);margin-bottom:12px">Contact Us</span>
+      <h2>まずは無料相談から<br>始めてみませんか？</h2>
+      <p>あなたのビジネスの課題をお聞かせください。最適なソリューションをご提案いたします。</p>
+      <a href="#" class="btn btn-primary" style="font-size:22px;padding:22px 72px">無料で相談する</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Footer (Dark) ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Crimson Authority</h3>
+        <p>権威性と信頼感を演出するプレミアムデザインシステム。格式ある印象でビジネスの価値を最大化。</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>サービス</h4>
+          <a href="#">戦略コンサルティング</a>
+          <a href="#">実行支援プログラム</a>
+          <a href="#">成果検証レポート</a>
+        </div>
+        <div>
+          <h4>企業情報</h4>
+          <a href="#">会社概要</a>
+          <a href="#">実績紹介</a>
+          <a href="#">お問い合わせ</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Crimson Authority. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.accordion-header').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var acc=this.parentElement;
+    acc.classList.toggle('open');
+  });
+});
+</script>
+
+</body>
+</html>

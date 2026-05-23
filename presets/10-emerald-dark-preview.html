@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emerald Dark — Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Sans+JP:wght@400;700&family=Source+Code+Pro:wght@400&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter','Noto Sans JP',sans-serif;background:#171717;color:#b4b4b4}
+.section{padding:48px 40px}
+.section-light{background:#fafafa;color:#171717}
+.section-alt{background:#0f0f0f}
+h1{font-size:72px;font-weight:400;color:#fafafa;line-height:1.4;margin-bottom:8px}
+h1 span.jp{font-family:'Noto Sans JP',sans-serif;font-weight:400;font-size:48px;letter-spacing:0.02em}
+h2{font-size:36px;font-weight:400;color:#fafafa;line-height:1.5;margin-bottom:16px}
+h3{font-size:24px;font-weight:400;color:#fafafa;letter-spacing:-0.16px;margin-bottom:12px}
+p{font-size:16px;line-height:1.7;letter-spacing:0.04em;margin-bottom:16px}
+.label{font-size:12px;font-weight:400;color:#898989;text-transform:uppercase;letter-spacing:1.2px;margin-bottom:24px;font-family:'Source Code Pro',monospace}
+
+/* Colors */
+.colors{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.color-card{width:120px;text-align:center}
+.color-swatch{height:64px;border-radius:8px;margin-bottom:8px;border:1px solid #2e2e2e}
+.color-name{font-size:11px;font-weight:500;color:#fafafa}
+.color-hex{font-size:11px;color:#898989;font-family:'Source Code Pro',monospace}
+
+/* Typography */
+.type-row{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #242424}
+.type-label{font-size:11px;color:#898989;margin-bottom:4px;font-family:'Source Code Pro',monospace}
+
+/* Buttons */
+.buttons{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:24px}
+.btn{padding:8px 32px;border-radius:9999px;font-size:14px;font-weight:500;border:none;cursor:pointer;font-family:'Inter','Noto Sans JP',sans-serif}
+.btn-primary{background:#0f0f0f;color:#fafafa;border:1px solid #fafafa}
+.btn-outline{background:#0f0f0f;color:#fafafa;border:1px solid #2e2e2e;opacity:0.8}
+.btn-ghost{background:transparent;color:#fafafa;border:1px solid transparent;border-radius:6px;padding:8px}
+
+/* Cards */
+.cards{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.card{background:#171717;border:1px solid #2e2e2e;border-radius:16px;padding:24px;width:240px}
+.card h4{font-size:18px;font-weight:400;color:#fafafa;margin-bottom:8px}
+.card p{font-size:14px;line-height:1.6;margin-bottom:12px;color:#b4b4b4}
+.card .price{font-size:24px;font-weight:400;color:#3ecf8e;font-family:'Source Code Pro','Inter',monospace}
+
+/* Form */
+.form-group{margin-bottom:16px;max-width:320px}
+.form-label{font-size:14px;font-weight:500;color:#fafafa;margin-bottom:6px;display:block}
+.form-input{width:100%;padding:12px 16px;border:1px solid #2e2e2e;border-radius:6px;font-size:16px;font-family:inherit;outline:none;background:#0f0f0f;color:#fafafa}
+.form-input:focus{border-color:#3ecf8e;box-shadow:rgba(0,0,0,0.1) 0px 4px 12px}
+
+/* Shadow demo — borders as depth */
+.shadow-demo{display:flex;gap:16px;margin-bottom:24px}
+.shadow-box{width:100px;height:80px;background:#171717;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:11px;color:#898989}
+.shadow-1{border:1px solid #2e2e2e}
+.shadow-2{border:1px solid #363636}
+.shadow-3{border:1px solid rgba(62,207,142,0.3)}
+
+/* Badge */
+.badge{display:inline-block;background:rgba(62,207,142,0.15);color:#3ecf8e;padding:4px 12px;border-radius:9999px;font-size:12px;font-weight:500;margin-right:8px}
+
+/* Light section overrides */
+.section-light h2{color:#171717}
+.section-light h3{color:#171717}
+.section-light p{color:#4d4d4d}
+.section-light .btn-primary{background:#171717;color:#fafafa;border-color:#171717}
+</style>
+</head>
+<body>
+
+<div class="section">
+  <div class="label">11 — Emerald Dark</div>
+  <h1><span class="jp">暗闇に、光を灯す。</span></h1>
+  <p>ダークモードネイティブのデベロッパー向けデザイン。深い黒背景にエメラルドグリーンのアクセントが、ターミナルのような静謐さを演出。</p>
+  <div class="buttons">
+    <button class="btn btn-primary">今すぐ始める</button>
+    <button class="btn btn-outline">詳しく見る</button>
+    <button class="btn btn-ghost">ドキュメント →</button>
+  </div>
+  <div style="display:flex;gap:8px;margin-bottom:8px"><span class="badge">Dark Mode</span><span class="badge">Developer</span><span class="badge">Terminal</span></div>
+</div>
+
+<div class="section section-alt">
+  <div class="label">Color Palette</div>
+  <div class="colors">
+    <div class="color-card"><div class="color-swatch" style="background:#3ecf8e"></div><div class="color-name">Emerald Green</div><div class="color-hex">#3ecf8e</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#00c573"></div><div class="color-name">Green Link</div><div class="color-hex">#00c573</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#171717"></div><div class="color-name">Dark</div><div class="color-hex">#171717</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#0f0f0f"></div><div class="color-name">Near Black</div><div class="color-hex">#0f0f0f</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#fafafa"></div><div class="color-name">Off White</div><div class="color-hex">#fafafa</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#2e2e2e"></div><div class="color-name">Border Dark</div><div class="color-hex">#2e2e2e</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#898989"></div><div class="color-name">Mid Gray</div><div class="color-hex">#898989</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#b4b4b4"></div><div class="color-name">Light Gray</div><div class="color-hex">#b4b4b4</div></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="label">Typography</div>
+  <div class="type-row"><div class="type-label">Display Hero — Inter 400 / 72px</div><h1><span class="jp">コードを、美しく。</span></h1></div>
+  <div class="type-row"><div class="type-label">Section Heading — Inter 400 / 36px</div><h2>開発者のための空間を設計する</h2></div>
+  <div class="type-row"><div class="type-label">Card Title — Inter 400 / 24px / -0.16px</div><h3>ターミナルから生まれたデザイン</h3></div>
+  <div class="type-row"><div class="type-label">Body — Inter 400 / Noto Sans JP 400 / 16px</div><p>すべてのユーザーが迷わず使える、洗練されたインターフェースを設計します。暗い画面の中で、情報が自然に浮かび上がります。</p></div>
+  <div class="type-row"><div class="type-label">Caption — 14px / Code — Source Code Pro 12px</div><p style="font-size:14px;color:#898989">最終更新: 2026年4月6日 <span style="font-family:'Source Code Pro',monospace;background:#0f0f0f;padding:2px 8px;border-radius:4px;font-size:12px;margin-left:8px;border:1px solid #2e2e2e">DEPLOYED</span></p></div>
+</div>
+
+<div class="section section-alt">
+  <div class="label">Components</div>
+  <h3 style="margin-bottom:20px">Cards</h3>
+  <div class="cards">
+    <div class="card"><h4>スタンダード</h4><p>基本機能がすべて揃ったプラン。小規模チームに最適です。</p><div class="price">¥4,980<span style="font-size:14px;color:#898989">/月</span></div></div>
+    <div class="card" style="border-color:rgba(62,207,142,0.3)"><h4>プロフェッショナル</h4><p>高度な分析と優先サポートを含むプラン。</p><div class="price">¥9,800<span style="font-size:14px;color:#898989">/月</span></div></div>
+    <div class="card"><h4>エンタープライズ</h4><p>カスタマイズ可能な大規模向けプラン。</p><div class="price">要相談</div></div>
+  </div>
+
+  <h3 style="margin-bottom:20px">Form</h3>
+  <div class="form-group"><label class="form-label">メールアドレス</label><input class="form-input" type="email" placeholder="you@example.com"></div>
+  <div class="form-group"><label class="form-label">会社名</label><input class="form-input" type="text" placeholder="株式会社サンプル"></div>
+</div>
+
+<div class="section">
+  <div class="label">Elevation (Border Depth)</div>
+  <div class="shadow-demo">
+    <div class="shadow-box shadow-1">Level 1</div>
+    <div class="shadow-box shadow-2">Level 2</div>
+    <div class="shadow-box shadow-3">Level 3</div>
+  </div>
+</div>
+
+<!-- Tabs -->
+<div class="section section-alt">
+  <div class="label">Tabs</div>
+  <h3 style="margin-bottom:20px">Underline Variant</h3>
+  <div style="border-bottom:1px solid #2e2e2e;display:flex;gap:0;margin-bottom:24px">
+    <div style="padding:10px 16px;font-size:14px;font-weight:500;color:#3ecf8e;border-bottom:2px solid #3ecf8e;cursor:pointer">タブ1</div>
+    <div style="padding:10px 16px;font-size:14px;font-weight:500;color:#898989;cursor:pointer">タブ2</div>
+    <div style="padding:10px 16px;font-size:14px;font-weight:500;color:#898989;cursor:pointer">タブ3</div>
+  </div>
+  <h3 style="margin-bottom:20px">Pill Variant</h3>
+  <div style="display:flex;gap:4px;margin-bottom:32px">
+    <div style="padding:6px 16px;font-size:14px;font-weight:500;background:#3ecf8e;color:#0f0f0f;border-radius:9999px;cursor:pointer">タブ1</div>
+    <div style="padding:6px 16px;font-size:14px;font-weight:500;background:#171717;color:#898989;border:1px solid #2e2e2e;border-radius:9999px;cursor:pointer">タブ2</div>
+    <div style="padding:6px 16px;font-size:14px;font-weight:500;background:#171717;color:#898989;border:1px solid #2e2e2e;border-radius:9999px;cursor:pointer">タブ3</div>
+  </div>
+</div>
+
+<!-- Accordion / FAQ -->
+<div class="section">
+  <div class="label">Accordion / FAQ</div>
+  <div style="background:#171717;border:1px solid #2e2e2e;border-radius:8px;overflow:hidden;max-width:640px">
+    <div style="padding:16px 20px;font-size:16px;font-weight:600;color:#fafafa;display:flex;justify-content:space-between;align-items:center;cursor:pointer">初心者でも利用できますか？<span style="color:#898989;font-size:20px;transform:rotate(180deg);display:inline-block">&#9662;</span></div>
+    <div style="padding:0 20px 16px;font-size:16px;font-weight:400;color:#b4b4b4;line-height:1.7">はい、専門知識は不要です。直感的なインターフェースで、どなたでもすぐにお使いいただけます。</div>
+    <div style="border-top:1px solid #2e2e2e;padding:16px 20px;font-size:16px;font-weight:600;color:#fafafa;display:flex;justify-content:space-between;align-items:center;cursor:pointer">料金プランの変更はいつでもできますか？<span style="color:#898989;font-size:20px">&#9662;</span></div>
+    <div style="border-top:1px solid #2e2e2e;padding:16px 20px;font-size:16px;font-weight:600;color:#fafafa;display:flex;justify-content:space-between;align-items:center;cursor:pointer">サポート体制について教えてください。<span style="color:#898989;font-size:20px">&#9662;</span></div>
+  </div>
+</div>
+
+<!-- Pricing Table -->
+<div class="section section-alt">
+  <div class="label">Pricing Table</div>
+  <div style="display:flex;gap:24px;flex-wrap:wrap">
+    <div style="background:#171717;border:1px solid #2e2e2e;border-radius:8px;padding:32px;width:280px">
+      <div style="font-size:24px;font-weight:400;color:#fafafa;margin-bottom:8px">ベーシック</div>
+      <div style="font-size:36px;font-weight:700;color:#fafafa;margin-bottom:16px">¥4,980<span style="font-size:16px;font-weight:400;color:#898989">/月</span></div>
+      <div style="margin-bottom:24px">
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> 基本機能</div>
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> メールサポート</div>
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> 5GBストレージ</div>
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> 月次レポート</div>
+      </div>
+      <button class="btn btn-primary" style="width:100%;padding:12px 0;text-align:center">選択する</button>
+    </div>
+    <div style="background:#171717;border:1px solid rgba(62,207,142,0.3);border-radius:8px;padding:32px;width:280px;position:relative">
+      <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:rgba(62,207,142,0.15);color:#3ecf8e;padding:4px 10px;border-radius:9999px;font-size:12px;font-weight:500">おすすめ</div>
+      <div style="font-size:24px;font-weight:400;color:#fafafa;margin-bottom:8px">プロ</div>
+      <div style="font-size:36px;font-weight:700;color:#fafafa;margin-bottom:16px">¥9,800<span style="font-size:16px;font-weight:400;color:#898989">/月</span></div>
+      <div style="margin-bottom:24px">
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> 全機能利用可能</div>
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> 優先サポート</div>
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> 50GBストレージ</div>
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> リアルタイム分析</div>
+      </div>
+      <button class="btn btn-primary" style="width:100%;padding:12px 0;text-align:center">選択する</button>
+    </div>
+    <div style="background:#171717;border:1px solid #2e2e2e;border-radius:8px;padding:32px;width:280px">
+      <div style="font-size:24px;font-weight:400;color:#fafafa;margin-bottom:8px">エンタープライズ</div>
+      <div style="font-size:36px;font-weight:700;color:#fafafa;margin-bottom:16px">要相談</div>
+      <div style="margin-bottom:24px">
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> カスタム機能</div>
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> 専任担当者</div>
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> 無制限ストレージ</div>
+        <div style="font-size:16px;color:#b4b4b4;padding:6px 0"><span style="color:#3ecf8e">&#10003;</span> SLA保証</div>
+      </div>
+      <button class="btn btn-primary" style="width:100%;padding:12px 0;text-align:center">お問い合わせ</button>
+    </div>
+  </div>
+</div>
+
+<!-- Testimonial -->
+<div class="section">
+  <div class="label">Testimonial</div>
+  <div style="display:flex;gap:16px;flex-wrap:wrap">
+    <div style="background:#171717;border:1px solid #2e2e2e;border-radius:8px;padding:24px;width:300px">
+      <p style="font-size:15px;font-weight:400;color:#b4b4b4;line-height:1.7;margin-bottom:16px">「導入後、業務効率が30%向上しました。チーム全員がすぐに使いこなせたのが大きかったです。」</p>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:40px;height:40px;border-radius:50%;background:#0f0f0f;border:1px solid #2e2e2e;display:flex;align-items:center;justify-content:center;color:#3ecf8e;font-weight:500;font-size:14px">田</div>
+        <div><div style="font-size:14px;font-weight:600;color:#fafafa">田中 一郎</div><div style="font-size:14px;color:#898989">株式会社ABC / CTO</div></div>
+      </div>
+    </div>
+    <div style="background:#171717;border:1px solid #2e2e2e;border-radius:8px;padding:24px;width:300px">
+      <p style="font-size:15px;font-weight:400;color:#b4b4b4;line-height:1.7;margin-bottom:16px">「カスタマーサポートの対応が素晴らしく、安心して運用を続けられています。」</p>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:40px;height:40px;border-radius:50%;background:#0f0f0f;border:1px solid #2e2e2e;display:flex;align-items:center;justify-content:center;color:#3ecf8e;font-weight:500;font-size:14px">佐</div>
+        <div><div style="font-size:14px;font-weight:600;color:#fafafa">佐藤 花子</div><div style="font-size:14px;color:#898989">DEF株式会社 / 事業部長</div></div>
+      </div>
+    </div>
+    <div style="background:#171717;border:1px solid #2e2e2e;border-radius:8px;padding:24px;width:300px">
+      <p style="font-size:15px;font-weight:400;color:#b4b4b4;line-height:1.7;margin-bottom:16px">「他社から乗り換えましたが、データ移行もスムーズで驚きました。」</p>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:40px;height:40px;border-radius:50%;background:#0f0f0f;border:1px solid #2e2e2e;display:flex;align-items:center;justify-content:center;color:#3ecf8e;font-weight:500;font-size:14px">鈴</div>
+        <div><div style="font-size:14px;font-weight:600;color:#fafafa">鈴木 太郎</div><div style="font-size:14px;color:#898989">GHI株式会社 / 代表取締役</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Step / Timeline -->
+<div class="section section-alt">
+  <div class="label">Step / Timeline</div>
+  <div style="position:relative;padding-left:48px;max-width:480px">
+    <div style="position:absolute;left:15px;top:0;bottom:0;width:2px;background:#2e2e2e"></div>
+    <div style="position:relative;margin-bottom:32px">
+      <div style="position:absolute;left:-48px;width:32px;height:32px;border-radius:50%;background:#3ecf8e;color:#0f0f0f;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:500">1</div>
+      <div style="font-size:18px;font-weight:600;color:#fafafa;margin-bottom:4px">アカウント作成</div>
+      <div style="font-size:16px;color:#b4b4b4;line-height:1.7">メールアドレスを入力して、無料アカウントを作成します。</div>
+    </div>
+    <div style="position:relative;margin-bottom:32px">
+      <div style="position:absolute;left:-48px;width:32px;height:32px;border-radius:50%;background:#3ecf8e;color:#0f0f0f;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:500">2</div>
+      <div style="font-size:18px;font-weight:600;color:#fafafa;margin-bottom:4px">初期設定</div>
+      <div style="font-size:16px;color:#b4b4b4;line-height:1.7">ガイドに従って、チームとプロジェクトを設定します。</div>
+    </div>
+    <div style="position:relative;margin-bottom:32px">
+      <div style="position:absolute;left:-48px;width:32px;height:32px;border-radius:50%;background:#3ecf8e;color:#0f0f0f;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:500">3</div>
+      <div style="font-size:18px;font-weight:600;color:#fafafa;margin-bottom:4px">データ連携</div>
+      <div style="font-size:16px;color:#b4b4b4;line-height:1.7">既存のツールやデータベースと連携させます。</div>
+    </div>
+    <div style="position:relative">
+      <div style="position:absolute;left:-48px;width:32px;height:32px;border-radius:50%;background:#3ecf8e;color:#0f0f0f;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:500">4</div>
+      <div style="font-size:18px;font-weight:600;color:#fafafa;margin-bottom:4px">運用開始</div>
+      <div style="font-size:16px;color:#b4b4b4;line-height:1.7">すべての準備が整いました。チームで運用を始めましょう。</div>
+    </div>
+  </div>
+</div>
+
+<!-- Alert -->
+<div class="section">
+  <div class="label">Alert / Notice</div>
+  <div style="max-width:560px;display:flex;flex-direction:column;gap:12px">
+    <div style="background:rgba(62,207,142,0.1);border-left:4px solid #3ecf8e;border-radius:8px;padding:16px 20px;font-size:14px;font-weight:500;color:#fafafa">システムメンテナンスのお知らせ：4月10日（木）午前2時〜4時にメンテナンスを実施いたします。</div>
+    <div style="background:rgba(62,207,142,0.1);border-left:4px solid #3ecf8e;border-radius:8px;padding:16px 20px;font-size:14px;font-weight:500;color:#fafafa">データのエクスポートが完了しました。ダウンロードページからファイルを取得できます。</div>
+    <div style="background:rgba(245,158,11,0.1);border-left:4px solid #f59e0b;border-radius:8px;padding:16px 20px;font-size:14px;font-weight:500;color:#fafafa">ストレージ容量が残り10%です。プランのアップグレードをご検討ください。</div>
+  </div>
+</div>
+
+<!-- CTA Banner -->
+<div class="section" style="padding:0 40px 48px">
+  <div style="background:#3ecf8e;border-radius:8px;padding:48px;text-align:center">
+    <div style="font-size:24px;font-weight:700;color:#0f0f0f;margin-bottom:8px">今すぐ無料で始めましょう</div>
+    <div style="font-size:16px;font-weight:400;color:rgba(15,15,15,0.8);margin-bottom:24px">14日間の無料トライアルで、すべての機能をお試しいただけます。</div>
+    <button class="btn" style="background:#0f0f0f;color:#3ecf8e;border-radius:9999px;padding:12px 28px;font-weight:500;font-size:14px;border:none">無料トライアルを開始</button>
+  </div>
+</div>
+
+<div class="section section-light">
+  <h2>ライトセクション</h2>
+  <p>ダークモードネイティブのデザインにおけるライトセクション。明るい面での視認性を確認。</p>
+  <div class="buttons" style="margin-top:16px">
+    <button class="btn btn-primary">無料で試す</button>
+    <button class="btn btn-outline" style="color:#171717;border-color:#2e2e2e;background:#fff">デモを見る</button>
+  </div>
+</div>
+
+</body>
+</html>

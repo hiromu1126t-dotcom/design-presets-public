@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trust Blue Crypto — Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;700&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter','Noto Sans JP',sans-serif;background:#ffffff;color:#0a0b0d}
+.section{padding:48px 40px}
+.section-dark{background:#0a0b0d;color:#ffffff}
+.section-alt{background:#eef0f3}
+h1{font-size:80px;font-weight:400;color:#0a0b0d;line-height:1.4;margin-bottom:8px}
+h1 span.jp{font-family:'Noto Sans JP',sans-serif;font-weight:700;font-size:48px;letter-spacing:0.02em}
+h2{font-size:36px;font-weight:400;color:#0a0b0d;line-height:1.5;margin-bottom:16px}
+h3{font-size:32px;font-weight:400;color:#0a0b0d;margin-bottom:12px}
+p{font-size:18px;line-height:1.8;letter-spacing:0.04em;margin-bottom:16px}
+.label{font-size:13px;font-weight:600;color:#5b616e;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:24px}
+
+/* Colors */
+.colors{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.color-card{width:120px;text-align:center}
+.color-swatch{height:64px;border-radius:16px;margin-bottom:8px;border:1px solid rgba(91,97,110,0.2)}
+.color-name{font-size:11px;font-weight:600;color:#0a0b0d}
+.color-hex{font-size:11px;color:#5b616e;font-family:'Source Code Pro',monospace}
+
+/* Typography */
+.type-row{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid rgba(91,97,110,0.2)}
+.type-label{font-size:11px;color:#5b616e;margin-bottom:4px;font-family:'Source Code Pro',monospace}
+
+/* Buttons */
+.buttons{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:24px}
+.btn{padding:12px 24px;border-radius:56px;font-size:16px;font-weight:600;border:none;cursor:pointer;font-family:'Inter','Noto Sans JP',sans-serif;letter-spacing:0.16px}
+.btn-primary{background:#eef0f3;color:#0a0b0d}
+.btn-primary:hover{background:#578bfa;color:#fff}
+.btn-outline{background:transparent;color:#0052ff;border:1px solid #0052ff;border-radius:56px}
+.btn-ghost{background:transparent;color:#5b616e}
+
+/* Cards */
+.cards{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.card{background:#fff;border:1px solid rgba(91,97,110,0.2);border-radius:16px;padding:24px;width:240px}
+.card h4{font-size:18px;font-weight:600;color:#0a0b0d;margin-bottom:8px}
+.card p{font-size:16px;line-height:1.6;margin-bottom:12px;color:#5b616e}
+.card .price{font-size:24px;font-weight:400;color:#0052ff;font-family:'Source Code Pro','Inter',monospace}
+
+/* Form */
+.form-group{margin-bottom:16px;max-width:320px}
+.form-label{font-size:14px;font-weight:600;color:#0a0b0d;margin-bottom:6px;display:block}
+.form-input{width:100%;padding:12px 16px;border:1px solid rgba(91,97,110,0.2);border-radius:56px;font-size:16px;font-family:inherit;outline:none;color:#0a0b0d}
+.form-input:focus{border-color:#0052ff;box-shadow:0 0 0 2px rgba(0,82,255,0.15)}
+
+/* Shadow demo */
+.shadow-demo{display:flex;gap:16px;margin-bottom:24px}
+.shadow-box{width:100px;height:80px;background:#fff;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5b616e}
+.shadow-1{border:1px solid rgba(91,97,110,0.2)}
+.shadow-2{border:1px solid rgba(91,97,110,0.2);background:#eef0f3}
+.shadow-3{background:#0a0b0d;color:#fff;border:1px solid #282b31}
+
+/* Badge */
+.badge{display:inline-block;background:rgba(0,82,255,0.1);color:#0052ff;padding:4px 12px;border-radius:56px;font-size:13px;font-weight:600;margin-right:8px}
+
+/* Dark section overrides */
+.section-dark h2{color:#fff}
+.section-dark h3{color:#fff}
+.section-dark p{color:rgba(255,255,255,0.7)}
+.section-dark .btn-primary{background:#0052ff;color:#fff;border-radius:56px}
+.section-dark .color-name{color:#fff}
+</style>
+</head>
+<body>
+
+<div class="section">
+  <div class="label">27 — Trust Blue Crypto</div>
+  <h1><span class="jp">信頼を、コードに刻む。</span></h1>
+  <p>クリーンで信頼感のある暗号資産プラットフォーム向けデザイン。深い青を唯一のブランドアクセントとし、白と近黒のバイナリパレットで金融グレードの信頼性を表現。</p>
+  <div class="buttons">
+    <button class="btn btn-primary">今すぐ始める</button>
+    <button class="btn btn-outline">詳しく見る</button>
+    <button class="btn btn-ghost">ドキュメント →</button>
+  </div>
+  <div style="display:flex;gap:8px;margin-bottom:8px"><span class="badge">Crypto</span><span class="badge">Finance</span><span class="badge">Trust</span></div>
+</div>
+
+<div class="section section-alt">
+  <div class="label">Color Palette</div>
+  <div class="colors">
+    <div class="color-card"><div class="color-swatch" style="background:#0052ff"></div><div class="color-name">Deep Blue</div><div class="color-hex">#0052ff</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#0a0b0d"></div><div class="color-name">Near Black</div><div class="color-hex">#0a0b0d</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#ffffff"></div><div class="color-name">Pure White</div><div class="color-hex">#ffffff</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#eef0f3"></div><div class="color-name">Cool Gray</div><div class="color-hex">#eef0f3</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#578bfa"></div><div class="color-name">Hover Blue</div><div class="color-hex">#578bfa</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#0667d0"></div><div class="color-name">Link Blue</div><div class="color-hex">#0667d0</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#282b31"></div><div class="color-name">Dark Card</div><div class="color-hex">#282b31</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#5b616e"></div><div class="color-name">Muted Blue</div><div class="color-hex">#5b616e</div></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="label">Typography</div>
+  <div class="type-row"><div class="type-label">Display Hero — Inter 400 / 80px</div><h1><span class="jp">未来を、取引する。</span></h1></div>
+  <div class="type-row"><div class="type-label">Section Heading — Inter 400 / 36px</div><h2>金融グレードの信頼性</h2></div>
+  <div class="type-row"><div class="type-label">Card Title — Inter 400 / 32px</div><h3>ディープブルーの機能的アクセント</h3></div>
+  <div class="type-row"><div class="type-label">Body — Inter 400 / Noto Sans JP 400 / 18px</div><p>白い背景とニアブラックのダークセクションを交互に配置し、プロフェッショナルな金融インターフェースを構築します。56pxラディウスのピル型CTAがブランドの一貫性を担います。</p></div>
+  <div class="type-row"><div class="type-label">Caption — 14px / Code — Source Code Pro</div><p style="font-size:14px;color:#5b616e;font-weight:600">最終更新: 2026年4月6日 <span style="font-family:'Source Code Pro',monospace;background:#eef0f3;padding:2px 8px;border-radius:56px;font-size:13px;margin-left:8px;font-weight:600">MAINNET</span></p></div>
+</div>
+
+<div class="section section-alt">
+  <div class="label">Components</div>
+  <h3 style="margin-bottom:20px">Cards</h3>
+  <div class="cards">
+    <div class="card"><h4>スタンダード</h4><p>基本機能がすべて揃ったプラン。個人投資家に最適です。</p><div class="price">¥0<span style="font-size:14px;color:#5b616e">/月</span></div></div>
+    <div class="card" style="border-color:#0052ff;border-width:2px"><h4>プロフェッショナル</h4><p>高度な分析と優先サポートを含むプラン。</p><div class="price">¥4,980<span style="font-size:14px;color:#5b616e">/月</span></div></div>
+    <div class="card"><h4>エンタープライズ</h4><p>機関投資家向けのカスタムプラン。</p><div class="price">要相談</div></div>
+  </div>
+
+  <h3 style="margin-bottom:20px">Form</h3>
+  <div class="form-group"><label class="form-label">メールアドレス</label><input class="form-input" type="email" placeholder="you@example.com"></div>
+  <div class="form-group"><label class="form-label">ウォレットアドレス</label><input class="form-input" type="text" placeholder="0x..."></div>
+</div>
+
+<div class="section">
+  <div class="label">Elevation</div>
+  <div class="shadow-demo">
+    <div class="shadow-box shadow-1">Level 1</div>
+    <div class="shadow-box shadow-2">Level 2</div>
+    <div class="shadow-box shadow-3">Level 3</div>
+  </div>
+</div>
+
+<!-- Tabs -->
+<div class="section section-alt">
+  <div class="label">Tabs</div>
+  <h3 style="margin-bottom:20px">Underline Variant</h3>
+  <div style="display:flex;gap:0;border-bottom:1px solid rgba(91,97,110,0.2);margin-bottom:32px">
+    <div style="padding:12px 20px;font-size:14px;font-weight:500;color:#0a0b0d;border-bottom:2px solid #0052ff;cursor:pointer">タブ1</div>
+    <div style="padding:12px 20px;font-size:14px;font-weight:500;color:#5b616e;border-bottom:2px solid transparent;cursor:pointer">タブ2</div>
+    <div style="padding:12px 20px;font-size:14px;font-weight:500;color:#5b616e;border-bottom:2px solid transparent;cursor:pointer">タブ3</div>
+  </div>
+  <h3 style="margin-bottom:20px">Pill Variant</h3>
+  <div style="display:flex;gap:8px;margin-bottom:24px">
+    <div style="padding:8px 16px;background:#0052ff;color:#fff;border-radius:9999px;font-size:14px;font-weight:500;cursor:pointer">タブ1</div>
+    <div style="padding:8px 16px;background:#eef0f3;color:#5b616e;border-radius:9999px;font-size:14px;font-weight:500;cursor:pointer">タブ2</div>
+    <div style="padding:8px 16px;background:#eef0f3;color:#5b616e;border-radius:9999px;font-size:14px;font-weight:500;cursor:pointer">タブ3</div>
+  </div>
+</div>
+
+<!-- Accordion / FAQ -->
+<div class="section">
+  <div class="label">Accordion / FAQ</div>
+  <div style="border:1px solid rgba(91,97,110,0.2);border-radius:8px;overflow:hidden">
+    <div style="padding:16px 20px;border-bottom:1px solid rgba(91,97,110,0.2)">
+      <div style="font-size:16px;font-weight:600;color:#0a0b0d;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center">初心者でも利用できますか？<span style="color:#5b616e;font-size:14px">&#9660;</span></div>
+      <div style="font-size:16px;font-weight:400;color:#5b616e;line-height:1.8">はい、専門知識は不要です。直感的なインターフェースで、どなたでもすぐにお使いいただけます。</div>
+    </div>
+    <div style="padding:16px 20px;border-bottom:1px solid rgba(91,97,110,0.2)">
+      <div style="font-size:16px;font-weight:600;color:#0a0b0d;display:flex;justify-content:space-between;align-items:center">料金プランの変更はいつでもできますか？<span style="color:#5b616e;font-size:14px">&#9654;</span></div>
+    </div>
+    <div style="padding:16px 20px">
+      <div style="font-size:16px;font-weight:600;color:#0a0b0d;display:flex;justify-content:space-between;align-items:center">サポート体制について教えてください。<span style="color:#5b616e;font-size:14px">&#9654;</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Pricing Table -->
+<div class="section section-alt">
+  <div class="label">Pricing Table</div>
+  <div style="display:flex;gap:24px;flex-wrap:wrap">
+    <div style="flex:1;min-width:240px;border:1px solid rgba(91,97,110,0.2);border-radius:8px;padding:32px;background:#fff">
+      <div style="font-size:18px;font-weight:600;color:#0a0b0d;margin-bottom:8px">ベーシック</div>
+      <div style="font-size:36px;font-weight:700;color:#0a0b0d;margin-bottom:4px">¥4,980<span style="font-size:16px;font-weight:400;color:#5b616e">/月</span></div>
+      <div style="margin:24px 0;display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:16px;color:#0a0b0d">&#10003; <span style="color:#0052ff;margin-right:4px"></span>基本機能すべて利用可能</div>
+        <div style="font-size:16px;color:#0a0b0d">&#10003; メールサポート</div>
+        <div style="font-size:16px;color:#0a0b0d">&#10003; 5GBストレージ</div>
+        <div style="font-size:16px;color:#0a0b0d">&#10003; APIアクセス</div>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;display:flex">選択する</button>
+    </div>
+    <div style="flex:1;min-width:240px;border:2px solid #0052ff;border-radius:8px;padding:32px;background:#fff;position:relative">
+      <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#0052ff;color:#fff;padding:4px 16px;border-radius:56px;font-size:13px;font-weight:600">おすすめ</div>
+      <div style="font-size:18px;font-weight:600;color:#0a0b0d;margin-bottom:8px">プロ</div>
+      <div style="font-size:36px;font-weight:700;color:#0a0b0d;margin-bottom:4px">¥9,800<span style="font-size:16px;font-weight:400;color:#5b616e">/月</span></div>
+      <div style="margin:24px 0;display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:16px;color:#0a0b0d">&#10003; ベーシック全機能</div>
+        <div style="font-size:16px;color:#0a0b0d">&#10003; 優先サポート</div>
+        <div style="font-size:16px;color:#0a0b0d">&#10003; 50GBストレージ</div>
+        <div style="font-size:16px;color:#0a0b0d">&#10003; 高度な分析機能</div>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;display:flex;background:#0052ff;color:#fff">選択する</button>
+    </div>
+    <div style="flex:1;min-width:240px;border:1px solid rgba(91,97,110,0.2);border-radius:8px;padding:32px;background:#fff">
+      <div style="font-size:18px;font-weight:600;color:#0a0b0d;margin-bottom:8px">エンタープライズ</div>
+      <div style="font-size:36px;font-weight:700;color:#0a0b0d;margin-bottom:4px">要相談</div>
+      <div style="margin:24px 0;display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:16px;color:#0a0b0d">&#10003; プロ全機能</div>
+        <div style="font-size:16px;color:#0a0b0d">&#10003; 専任サポート</div>
+        <div style="font-size:16px;color:#0a0b0d">&#10003; 無制限ストレージ</div>
+        <div style="font-size:16px;color:#0a0b0d">&#10003; カスタムインテグレーション</div>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;display:flex">お問い合わせ</button>
+    </div>
+  </div>
+</div>
+
+<!-- Testimonial -->
+<div class="section">
+  <div class="label">Testimonial</div>
+  <div style="display:flex;gap:24px;flex-wrap:wrap">
+    <div style="flex:1;min-width:240px;background:#fff;border:1px solid rgba(91,97,110,0.2);border-radius:8px;padding:24px">
+      <p style="font-size:15px;font-weight:400;color:#0a0b0d;line-height:1.8;margin-bottom:16px">「セキュリティの高さと使いやすさのバランスが素晴らしい。資産管理が格段に楽になりました。」</p>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:40px;height:40px;border-radius:50%;background:#eef0f3;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#0a0b0d">田</div>
+        <div><div style="font-size:14px;font-weight:600;color:#0a0b0d">田中 太郎</div><div style="font-size:13px;color:#5b616e">プロダクトマネージャー</div></div>
+      </div>
+    </div>
+    <div style="flex:1;min-width:240px;background:#fff;border:1px solid rgba(91,97,110,0.2);border-radius:8px;padding:24px">
+      <p style="font-size:15px;font-weight:400;color:#0a0b0d;line-height:1.8;margin-bottom:16px">「APIの統合がシームレスで、開発チームの生産性が大幅に向上しました。」</p>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:40px;height:40px;border-radius:50%;background:#eef0f3;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#0a0b0d">佐</div>
+        <div><div style="font-size:14px;font-weight:600;color:#0a0b0d">佐藤 花子</div><div style="font-size:13px;color:#5b616e">エンジニアリングリード</div></div>
+      </div>
+    </div>
+    <div style="flex:1;min-width:240px;background:#fff;border:1px solid rgba(91,97,110,0.2);border-radius:8px;padding:24px">
+      <p style="font-size:15px;font-weight:400;color:#0a0b0d;line-height:1.8;margin-bottom:16px">「カスタマーサポートの対応が迅速で、安心して利用できています。」</p>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:40px;height:40px;border-radius:50%;background:#eef0f3;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#0a0b0d">鈴</div>
+        <div><div style="font-size:14px;font-weight:600;color:#0a0b0d">鈴木 一郎</div><div style="font-size:13px;color:#5b616e">CEO / 創業者</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Step / Timeline -->
+<div class="section section-alt">
+  <div class="label">Step / Timeline</div>
+  <div style="position:relative;padding-left:48px">
+    <div style="position:absolute;left:15px;top:0;bottom:0;width:2px;background:rgba(91,97,110,0.2)"></div>
+    <div style="position:relative;margin-bottom:32px">
+      <div style="position:absolute;left:-48px;top:0;width:32px;height:32px;border-radius:50%;background:#0052ff;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">1</div>
+      <div style="font-size:18px;font-weight:600;color:#0a0b0d;margin-bottom:4px">アカウント作成</div>
+      <div style="font-size:16px;color:#5b616e;line-height:1.8">メールアドレスで簡単に登録できます。</div>
+    </div>
+    <div style="position:relative;margin-bottom:32px">
+      <div style="position:absolute;left:-48px;top:0;width:32px;height:32px;border-radius:50%;background:#0052ff;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">2</div>
+      <div style="font-size:18px;font-weight:600;color:#0a0b0d;margin-bottom:4px">本人確認</div>
+      <div style="font-size:16px;color:#5b616e;line-height:1.8">必要書類をアップロードして認証を完了します。</div>
+    </div>
+    <div style="position:relative;margin-bottom:32px">
+      <div style="position:absolute;left:-48px;top:0;width:32px;height:32px;border-radius:50%;background:#0052ff;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">3</div>
+      <div style="font-size:18px;font-weight:600;color:#0a0b0d;margin-bottom:4px">入金</div>
+      <div style="font-size:16px;color:#5b616e;line-height:1.8">銀行振込またはクレジットカードで資金を入金します。</div>
+    </div>
+    <div style="position:relative">
+      <div style="position:absolute;left:-48px;top:0;width:32px;height:32px;border-radius:50%;background:#0052ff;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">4</div>
+      <div style="font-size:18px;font-weight:600;color:#0a0b0d;margin-bottom:4px">取引開始</div>
+      <div style="font-size:16px;color:#5b616e;line-height:1.8">準備完了。すぐに取引を始められます。</div>
+    </div>
+  </div>
+</div>
+
+<!-- Alert -->
+<div class="section">
+  <div class="label">Alert / Notice</div>
+  <div style="background:rgba(0,82,255,0.1);border-left:4px solid #0052ff;border-radius:8px;padding:16px 20px;margin-bottom:16px">
+    <div style="font-size:14px;font-weight:500;color:#0a0b0d">ご利用のアカウントに新しいセキュリティ機能が追加されました。設定画面からご確認ください。</div>
+  </div>
+  <div style="background:rgba(0,180,80,0.1);border-left:4px solid #00b450;border-radius:8px;padding:16px 20px;margin-bottom:16px">
+    <div style="font-size:14px;font-weight:500;color:#0a0b0d">本人確認が完了しました。すべての機能をご利用いただけます。</div>
+  </div>
+  <div style="background:rgba(255,180,0,0.1);border-left:4px solid #ffb400;border-radius:8px;padding:16px 20px;margin-bottom:16px">
+    <div style="font-size:14px;font-weight:500;color:#0a0b0d">メンテナンスのため、本日22:00〜翌2:00の間サービスが一時停止します。</div>
+  </div>
+</div>
+
+<!-- CTA Banner -->
+<div class="section" style="background:#0052ff;padding:48px 40px;text-align:center">
+  <h2 style="font-size:24px;font-weight:700;color:#fff;margin-bottom:16px">今すぐ始めて、未来の資産を築きましょう</h2>
+  <button class="btn" style="background:#fff;color:#0052ff;border-radius:56px;font-size:16px;font-weight:600;padding:12px 32px">無料で口座開設</button>
+</div>
+
+<div class="section section-dark">
+  <h2>ダークセクション</h2>
+  <p>ニアブラック背景にディープブルーのCTAが信頼感を演出。ダーク/ライトの二値構造が金融プラットフォームの安定感を表現。</p>
+  <div class="buttons" style="margin-top:16px">
+    <button class="btn btn-primary">口座開設</button>
+    <button class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.3)">取引を始める</button>
+  </div>
+</div>
+
+</body>
+</html>

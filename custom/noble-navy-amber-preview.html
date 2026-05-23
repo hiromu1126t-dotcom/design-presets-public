@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noble Navy Amber — Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#1B2246;--deep:#0E1229;--blue:#3B5998;
+  --amber:#D4883A;--amber-light:#E5A35B;--gold:#F0C78A;
+  --bg-light:#F7F7FB;--white:#FFFFFF;
+  --text:#333333;--text-sub:#666666;--border:#E0E0E0;
+}
+body{font-family:'Zen Kaku Gothic New','Noto Sans JP',sans-serif;font-size:18px;line-height:1.8;color:var(--text);letter-spacing:.04em}
+h1,h2,h3{font-family:'Shippori Mincho',serif}
+.container{max-width:1000px;margin:0 auto;padding:0 20px}
+.section{padding:80px 0}
+.section--dark{background:var(--navy);color:#fff}
+.section--gray{background:var(--bg-light)}
+.section--deep{background:var(--deep);color:rgba(255,255,255,.6)}
+.text-center{text-align:center}
+
+/* Hero */
+.hero{background:linear-gradient(180deg,var(--navy),var(--deep));color:#fff;padding:120px 0 100px;text-align:center}
+.hero h1{font-size:3.5rem;font-weight:900;line-height:1.3;margin-bottom:20px;text-shadow:0 4px 15px rgba(0,0,0,.6)}
+.hero p{font-size:18px;opacity:.85;margin-bottom:40px;max-width:600px;margin-left:auto;margin-right:auto}
+
+/* Buttons */
+.btn{display:inline-block;text-decoration:none;font-weight:700;cursor:pointer;transition:all .3s ease;border:none;font-family:inherit}
+.btn-primary{background:linear-gradient(135deg,var(--amber),var(--amber-light));color:#fff;padding:20px 60px;border-radius:50px;font-size:18px;box-shadow:0 10px 25px rgba(212,136,58,.4)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 15px 30px rgba(212,136,58,.5)}
+.btn-secondary{background:transparent;color:var(--amber);padding:16px 40px;border-radius:50px;font-size:16px;border:2px solid var(--amber)}
+.btn-secondary:hover{background:var(--amber);color:#fff}
+.btn-ghost{background:transparent;color:#fff;padding:16px 40px;border-radius:50px;font-size:16px;border:2px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+
+/* Badge */
+.badge{display:inline-block;background:rgba(212,136,58,.12);color:var(--amber);padding:6px 16px;border-radius:50px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.badge--dark{background:rgba(240,199,138,.15);color:var(--gold)}
+
+/* Cards */
+.card{background:#fff;border-radius:12px;padding:40px;box-shadow:0 5px 20px rgba(0,0,0,.05);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(27,34,70,.08)}
+.card h3{font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:12px;font-family:'Zen Kaku Gothic New',sans-serif}
+.card p{font-size:16px;color:var(--text-sub);line-height:1.7}
+
+/* Grid */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+
+/* Timeline */
+.timeline{position:relative;padding-left:40px}
+.timeline::before{content:'';position:absolute;left:15px;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--amber),var(--gold))}
+.timeline-item{position:relative;margin-bottom:40px}
+.timeline-dot{position:absolute;left:-33px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--amber);border:3px solid #fff;box-shadow:0 0 0 3px rgba(212,136,58,.2)}
+.timeline-phase{font-size:12px;font-weight:700;color:var(--amber);letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.timeline-title{font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:8px}
+
+/* Testimonial */
+.testimonial{background:#fff;border-radius:12px;padding:32px;box-shadow:0 5px 20px rgba(0,0,0,.05)}
+.testimonial blockquote{font-size:16px;line-height:1.8;color:var(--text);font-style:italic;border-left:3px solid var(--amber);padding-left:20px;margin-bottom:16px}
+.testimonial .author{font-weight:700;color:var(--navy)}
+.testimonial .role{font-size:14px;color:var(--text-sub)}
+
+/* Accordion */
+.accordion{background:#fff;border:1px solid var(--border);border-radius:8px;margin-bottom:12px;overflow:hidden}
+.accordion summary{padding:20px 24px;font-weight:700;color:var(--text);cursor:pointer;list-style:none}
+.accordion summary:hover{background:var(--bg-light)}
+.accordion .acc-body{padding:0 24px 20px;color:var(--text-sub);line-height:1.8}
+
+/* Pricing */
+.pricing{background:#fff;border-radius:12px;padding:48px 40px;box-shadow:0 5px 20px rgba(0,0,0,.05);text-align:center;position:relative}
+.pricing--featured{border:2px solid var(--amber);box-shadow:0 10px 30px rgba(212,136,58,.15)}
+.pricing .price{font-size:3rem;font-weight:900;color:var(--navy);font-family:'Shippori Mincho',serif}
+.pricing .period{font-size:14px;color:var(--text-sub)}
+.pricing .badge-top{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--amber),var(--amber-light));color:#fff;padding:6px 24px;border-radius:50px;font-size:13px;font-weight:700}
+
+/* Alert */
+.alert{padding:16px 20px;border-radius:8px;font-size:15px;line-height:1.6;margin-bottom:16px}
+.alert--info{background:rgba(59,89,152,.08);color:var(--blue);border-left:4px solid var(--blue)}
+.alert--warning{background:rgba(212,136,58,.1);color:var(--amber);border-left:4px solid var(--amber)}
+.alert--success{background:rgba(46,125,50,.08);color:#2E7D32;border-left:4px solid #2E7D32}
+
+/* Table */
+table{width:100%;border-collapse:collapse}
+th{background:var(--navy);color:#fff;padding:14px 20px;text-align:left;font-weight:700}
+td{padding:14px 20px;border-bottom:1px solid var(--border);color:var(--text)}
+tr:hover td{background:var(--bg-light)}
+
+/* Checklist */
+.checklist li{display:flex;align-items:flex-start;gap:12px;padding:10px 0;font-size:16px;list-style:none}
+.check-icon{flex-shrink:0;width:24px;height:24px;border-radius:50%;background:rgba(212,136,58,.12);color:var(--amber);display:flex;align-items:center;justify-content:center;font-size:14px}
+
+/* CTA Banner */
+.cta-banner{background:linear-gradient(135deg,var(--navy),var(--blue));border-radius:16px;padding:60px 40px;text-align:center;color:#fff}
+.cta-banner h2{font-size:2rem;font-weight:900;margin-bottom:16px}
+.cta-banner p{opacity:.85;margin-bottom:32px}
+
+/* Progress */
+.progress{background:var(--border);border-radius:50px;height:10px;overflow:hidden}
+.progress-fill{background:linear-gradient(90deg,var(--amber),var(--amber-light));height:100%;border-radius:50px}
+
+/* Input */
+.input{background:#fff;border:1px solid var(--border);border-radius:8px;padding:14px 18px;font-size:16px;color:var(--text);width:100%;font-family:inherit}
+.input:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(212,136,58,.15);outline:none}
+
+/* Floating CTA */
+.floating-cta{position:fixed;bottom:24px;right:24px;z-index:999;background:linear-gradient(135deg,var(--amber),var(--amber-light));color:#fff;padding:16px 32px;border-radius:50px;font-weight:700;box-shadow:0 8px 24px rgba(212,136,58,.4);cursor:pointer;transition:all .3s;text-decoration:none;font-size:15px}
+.floating-cta:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(212,136,58,.5)}
+
+@media(max-width:768px){
+  .hero h1{font-size:2rem}
+  .section{padding:60px 0}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .card{padding:25px 20px}
+  .btn-primary{width:100%;padding:18px 24px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <span class="badge badge--dark">7-Month Program</span>
+    <h1 style="margin-top:20px">資格を、仕事にする。<br>あなた専用の道を描く</h1>
+    <p>専門性を武器に、実践とつながりで最初の一歩を踏み出す7ヶ月間のプログラム</p>
+    <a class="btn btn-primary" href="#">今すぐ始める</a>
+    <div style="margin-top:16px"><a class="btn btn-ghost" href="#">詳しく見る</a></div>
+  </div>
+</section>
+
+<!-- Cards (Light) -->
+<section class="section section--gray">
+  <div class="container">
+    <h2 class="text-center" style="font-size:2.2rem;font-weight:900;margin-bottom:40px;color:var(--navy)">3つの柱</h2>
+    <div class="grid-3">
+      <div class="card">
+        <span class="badge">Pillar 01</span>
+        <h3 style="margin-top:16px">武器をつくる</h3>
+        <p>専門スキルを体系的に習得する動画講座。週1本×3ヶ月で実践力を構築。</p>
+      </div>
+      <div class="card">
+        <span class="badge">Pillar 02</span>
+        <h3 style="margin-top:16px">道を描く</h3>
+        <p>グループコンサルとゲスト講師セッションで自分軸を言語化しビジネスを設計。</p>
+      </div>
+      <div class="card">
+        <span class="badge">Pillar 03</span>
+        <h3 style="margin-top:16px">仕事と出会う</h3>
+        <p>ネットワークを活用した案件紹介。企業・教育機関との接点を創出。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Timeline (White) -->
+<section class="section">
+  <div class="container">
+    <h2 class="text-center" style="font-size:2.2rem;font-weight:900;margin-bottom:48px;color:var(--navy)">7ヶ月ロードマップ</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-phase">Phase 1 — Month 1-3</div>
+        <div class="timeline-title">自分軸確立 × 基礎知識</div>
+        <p style="color:var(--text-sub);font-size:16px">知識を習得しながら自分の強みと方向性を言語化する期間。</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-phase">Phase 2 — Month 4-5</div>
+        <div class="timeline-title">サービス設計 × 行動開始</div>
+        <p style="color:var(--text-sub);font-size:16px">学びを商品化し、実際の営業活動をスタート。</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-phase">Phase 3 — Month 6-7</div>
+        <div class="timeline-title">初案件 × 初売上へ</div>
+        <p style="color:var(--text-sub);font-size:16px">最初の仕事を獲得し、実績を作るフェーズ。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials (Dark) -->
+<section class="section section--dark">
+  <div class="container">
+    <h2 class="text-center" style="font-size:2.2rem;font-weight:900;margin-bottom:40px">受講者の声</h2>
+    <div class="grid-2">
+      <div class="testimonial">
+        <blockquote>「実践を通じて自信がつき、最初の案件を獲得できました。座学だけでは得られない経験です。」</blockquote>
+        <div class="author">田中 花子</div>
+        <div class="role">キャリアコンサルタント</div>
+      </div>
+      <div class="testimonial">
+        <blockquote>「ネットワークのおかげで企業からの依頼が直接入るようになりました。」</blockquote>
+        <div class="author">佐藤 太郎</div>
+        <div class="role">研修講師</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Checklist + Alerts (Light) -->
+<section class="section section--gray">
+  <div class="container">
+    <h2 class="text-center" style="font-size:2.2rem;font-weight:900;margin-bottom:40px;color:var(--navy)">コンポーネント一覧</h2>
+
+    <div class="grid-2" style="margin-bottom:40px">
+      <div>
+        <h3 style="color:var(--navy);margin-bottom:16px;font-family:'Zen Kaku Gothic New',sans-serif">チェックリスト</h3>
+        <ul class="checklist">
+          <li><span class="check-icon">&#10003;</span> 全12本の動画講座</li>
+          <li><span class="check-icon">&#10003;</span> 月1回のグループコンサル</li>
+          <li><span class="check-icon">&#10003;</span> ゲスト講師セッション</li>
+          <li><span class="check-icon">&#10003;</span> 案件紹介ネットワーク</li>
+          <li><span class="check-icon">&#10003;</span> 生涯会員アクセス</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="color:var(--navy);margin-bottom:16px;font-family:'Zen Kaku Gothic New',sans-serif">アラート</h3>
+        <div class="alert alert--info">お知らせ: 次回のグループコンサルは4月15日です。</div>
+        <div class="alert alert--warning">注意: 立ち上げメンバー価格は期間限定です。</div>
+        <div class="alert alert--success">完了: 動画講座のアップロードが完了しました。</div>
+      </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <h3 style="color:var(--navy);margin-bottom:12px;font-family:'Zen Kaku Gothic New',sans-serif">プログレスバー</h3>
+    <div class="progress" style="margin-bottom:8px"><div class="progress-fill" style="width:65%"></div></div>
+    <p style="font-size:14px;color:var(--text-sub)">カリキュラム進捗: 65%</p>
+  </div>
+</section>
+
+<!-- Table (White) -->
+<section class="section">
+  <div class="container">
+    <h2 class="text-center" style="font-size:2.2rem;font-weight:900;margin-bottom:40px;color:var(--navy)">テーブル</h2>
+    <table>
+      <thead><tr><th>項目</th><th>内容</th><th>期間</th></tr></thead>
+      <tbody>
+        <tr><td>動画講座</td><td>採用面接エキスパート全12本</td><td>月1-3</td></tr>
+        <tr><td>グループコンサル</td><td>月1回のオンラインセッション</td><td>月1-7</td></tr>
+        <tr><td>ゲスト講師</td><td>各分野の専門家を招聘</td><td>月2-6</td></tr>
+        <tr><td>案件紹介</td><td>ネットワーク経由の仕事紹介</td><td>月4-7</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- Pricing (Dark) -->
+<section class="section section--dark">
+  <div class="container">
+    <h2 class="text-center" style="font-size:2.2rem;font-weight:900;margin-bottom:40px">料金プラン</h2>
+    <div class="grid-2" style="max-width:700px;margin:0 auto">
+      <div class="pricing">
+        <h3 style="color:var(--navy);margin-bottom:8px;font-family:'Zen Kaku Gothic New',sans-serif">通常プラン</h3>
+        <div class="price">¥88,000</div>
+        <div class="period">税別 / 7ヶ月</div>
+        <ul class="checklist" style="text-align:left;margin:24px 0">
+          <li><span class="check-icon">&#10003;</span> 動画講座全12本</li>
+          <li><span class="check-icon">&#10003;</span> グループコンサル</li>
+        </ul>
+        <a class="btn btn-secondary" href="#">申し込む</a>
+      </div>
+      <div class="pricing pricing--featured">
+        <div class="badge-top">おすすめ</div>
+        <h3 style="color:var(--navy);margin-bottom:8px;font-family:'Zen Kaku Gothic New',sans-serif">立ち上げメンバー</h3>
+        <div class="price">¥55,000</div>
+        <div class="period">税別 / 生涯アクセス</div>
+        <ul class="checklist" style="text-align:left;margin:24px 0">
+          <li><span class="check-icon">&#10003;</span> 全機能アクセス</li>
+          <li><span class="check-icon">&#10003;</span> 案件紹介あり</li>
+        </ul>
+        <a class="btn btn-primary" href="#" style="width:100%;text-align:center">申し込む</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tabs + Input (Light) -->
+<section class="section section--gray">
+  <div class="container">
+    <h2 class="text-center" style="font-size:2.2rem;font-weight:900;margin-bottom:40px;color:var(--navy)">タブ & フォーム</h2>
+    <div style="display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap">
+      <span class="btn" style="padding:10px 24px;border-radius:50px;background:linear-gradient(135deg,var(--amber),var(--amber-light));color:#fff;font-size:14px">概要</span>
+      <span class="btn" style="padding:10px 24px;border-radius:50px;background:transparent;color:var(--text-sub);font-size:14px;border:1px solid var(--border)">カリキュラム</span>
+      <span class="btn" style="padding:10px 24px;border-radius:50px;background:transparent;color:var(--text-sub);font-size:14px;border:1px solid var(--border)">講師紹介</span>
+    </div>
+    <div style="display:flex;gap:16px;margin-bottom:24px;border-bottom:2px solid var(--border);padding-bottom:2px">
+      <span style="padding:12px 24px;border-bottom:3px solid var(--amber);color:var(--amber);font-weight:600;margin-bottom:-2px">概要</span>
+      <span style="padding:12px 24px;color:var(--text-sub);font-weight:600">カリキュラム</span>
+      <span style="padding:12px 24px;color:var(--text-sub);font-weight:600">講師紹介</span>
+    </div>
+    <div style="max-width:500px">
+      <label style="display:block;font-weight:700;margin-bottom:8px;color:var(--navy)">お名前</label>
+      <input class="input" type="text" placeholder="山田 太郎" style="margin-bottom:16px">
+      <label style="display:block;font-weight:700;margin-bottom:8px;color:var(--navy)">メールアドレス</label>
+      <input class="input" type="email" placeholder="example@mail.com">
+    </div>
+  </div>
+</section>
+
+<!-- FAQ (White) -->
+<section class="section">
+  <div class="container">
+    <h2 class="text-center" style="font-size:2.2rem;font-weight:900;margin-bottom:40px;color:var(--navy)">よくある質問</h2>
+    <details class="accordion"><summary>サポートはありますか？</summary><div class="acc-body">はい、専用コミュニティでサポートしています。グループコンサルや質問掲示板をご利用いただけます。</div></details>
+    <details class="accordion"><summary>途中解約はできますか？</summary><div class="acc-body">はい、いつでも解約可能です。日割り計算で返金対応いたします。</div></details>
+    <details class="accordion"><summary>未経験でも参加できますか？</summary><div class="acc-body">はい、資格を持っていれば実務未経験でも参加いただけます。基礎から丁寧にカバーします。</div></details>
+  </div>
+</section>
+
+<!-- CTA Banner -->
+<section class="section section--gray">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>まずは一歩を踏み出しませんか？</h2>
+      <p>立ち上げメンバーは期間限定の特別価格。生涯アクセス付き。</p>
+      <a class="btn btn-primary" href="#">お申し込みへ進む</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="section--deep" style="padding:60px 0 30px">
+  <div class="container text-center">
+    <p style="color:#fff;font-family:'Shippori Mincho',serif;font-size:20px;margin-bottom:24px">Noble Navy Amber</p>
+    <div style="display:flex;gap:24px;justify-content:center;margin-bottom:32px;flex-wrap:wrap">
+      <a href="#" style="color:rgba(255,255,255,.6);text-decoration:none;font-size:14px">ホーム</a>
+      <a href="#" style="color:rgba(255,255,255,.6);text-decoration:none;font-size:14px">サービス</a>
+      <a href="#" style="color:rgba(255,255,255,.6);text-decoration:none;font-size:14px">料金</a>
+      <a href="#" style="color:rgba(255,255,255,.6);text-decoration:none;font-size:14px">お問い合わせ</a>
+    </div>
+    <p style="font-size:13px">&copy; 2026 Noble Navy Amber Preview</p>
+  </div>
+</footer>
+
+<a class="floating-cta" href="#">今すぐ申し込む</a>
+
+</body>
+</html>

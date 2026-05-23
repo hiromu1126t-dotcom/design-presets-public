@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Friendly Blue Messaging — Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;700&family=DM+Mono:wght@400;500&family=Shippori+Mincho:wght@300;400&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans','Noto Sans JP',sans-serif;background:#faf9f6;color:#111111}
+.section{padding:48px 40px}
+.section-dark{background:#111111;color:#faf9f6}
+.section-alt{background:#ffffff}
+h1{font-size:48px;font-weight:400;color:#111111;letter-spacing:0.02em;line-height:1.4;margin-bottom:8px}
+h1 span.jp{font-family:'Noto Sans JP',sans-serif;font-weight:700;font-size:40px;letter-spacing:0.02em}
+h2{font-size:36px;font-weight:400;color:#111111;line-height:1.4;margin-bottom:16px}
+h3{font-size:24px;font-weight:400;color:#111111;margin-bottom:12px}
+p{font-size:16px;line-height:1.8;letter-spacing:0.04em;margin-bottom:16px;color:#313130}
+.label{font-size:12px;font-weight:500;color:#7b7b78;text-transform:uppercase;letter-spacing:0.6px;margin-bottom:24px;font-family:'DM Mono',monospace}
+
+/* Colors */
+.colors{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.color-card{width:120px;text-align:center}
+.color-swatch{height:64px;border-radius:8px;margin-bottom:8px;border:1px solid #dedbd6}
+.color-name{font-size:11px;font-weight:500;color:#111111}
+.color-hex{font-size:11px;color:#7b7b78;font-family:'DM Mono',monospace}
+
+/* Typography */
+.type-row{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #dedbd6}
+.type-label{font-size:11px;color:#7b7b78;margin-bottom:4px;font-family:'DM Mono',monospace}
+
+/* Buttons */
+.buttons{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:24px}
+.btn{padding:0px 14px;height:40px;display:inline-flex;align-items:center;border-radius:4px;font-size:16px;font-weight:400;border:none;cursor:pointer;font-family:'DM Sans','Noto Sans JP',sans-serif;transition:transform 0.2s}
+.btn:hover{transform:scale(1.1)}
+.btn-primary{background:#111111;color:#ffffff}
+.btn-outline{background:transparent;color:#111111;border:1px solid #111111}
+.btn-ghost{background:transparent;color:#7b7b78}
+
+/* Cards */
+.cards{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.card{background:#faf9f6;border:1px solid #dedbd6;border-radius:8px;padding:24px;width:240px}
+.card h4{font-size:18px;font-weight:400;color:#111111;margin-bottom:8px}
+.card p{font-size:14px;line-height:1.6;margin-bottom:12px;color:#626260}
+.card .price{font-size:24px;font-weight:400;color:#ff5600;font-family:'DM Sans',sans-serif}
+
+/* Form */
+.form-group{margin-bottom:16px;max-width:320px}
+.form-label{font-size:14px;font-weight:500;color:#111111;margin-bottom:6px;display:block}
+.form-input{width:100%;padding:12px 16px;border:1px solid #dedbd6;border-radius:4px;font-size:16px;font-family:inherit;outline:none;background:#ffffff}
+.form-input:focus{border-color:#ff5600}
+
+/* Shadow demo */
+.shadow-demo{display:flex;gap:16px;margin-bottom:24px}
+.shadow-box{width:100px;height:80px;background:#ffffff;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:11px;color:#7b7b78}
+.shadow-1{border:1px solid #dedbd6}
+.shadow-2{border:1px solid #111111}
+.shadow-3{border:2px solid #111111}
+
+/* Badge */
+.badge{display:inline-block;background:rgba(255,86,0,0.1);color:#ff5600;padding:4px 12px;border-radius:4px;font-size:13px;font-weight:500;margin-right:8px}
+
+/* Dark section overrides */
+.section-dark h2{color:#faf9f6}
+.section-dark h3{color:#faf9f6}
+.section-dark p{color:rgba(250,249,246,0.7)}
+.section-dark .btn-primary{background:#faf9f6;color:#111111}
+</style>
+</head>
+<body>
+
+<div class="section">
+  <div class="label">36 — Friendly Blue Messaging</div>
+  <h1><span class="jp">つながりを、もっと身近に。</span></h1>
+  <p>オフホワイトのキャンバスにオレンジアクセントを配した、親しみやすいメッセージングデザイン。シャープな4pxラジアスとスケールホバーが特徴。</p>
+  <div class="buttons">
+    <button class="btn btn-primary">無料で始める</button>
+    <button class="btn btn-outline">機能を見る</button>
+    <button class="btn btn-ghost">お問い合わせ →</button>
+  </div>
+  <div style="display:flex;gap:8px;margin-bottom:8px"><span class="badge">メッセージング</span><span class="badge">サポート</span><span class="badge">チャット</span></div>
+</div>
+
+<div class="section section-alt">
+  <div class="label">Color Palette</div>
+  <div class="colors">
+    <div class="color-card"><div class="color-swatch" style="background:#111111"></div><div class="color-name">Off Black</div><div class="color-hex">#111111</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#ff5600"></div><div class="color-name">Signature Orange</div><div class="color-hex">#ff5600</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#faf9f6"></div><div class="color-name">Warm Cream</div><div class="color-hex">#faf9f6</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#ffffff"></div><div class="color-name">Pure White</div><div class="color-hex">#ffffff</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#dedbd6"></div><div class="color-name">Oat Border</div><div class="color-hex">#dedbd6</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#7b7b78"></div><div class="color-name">Muted</div><div class="color-hex">#7b7b78</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#65b5ff"></div><div class="color-name">Report Blue</div><div class="color-hex">#65b5ff</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#0bdf50"></div><div class="color-name">Report Green</div><div class="color-hex">#0bdf50</div></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="label">Typography</div>
+  <div class="type-row"><div class="type-label">Display Hero — DM Sans 400 / 80px / Noto Sans JP 700</div><h1><span class="jp">会話から、信頼が生まれる。</span></h1></div>
+  <div class="type-row"><div class="type-label">Section Heading — DM Sans 400 / 54px</div><h2>顧客体験を再設計する</h2></div>
+  <div class="type-row"><div class="type-label">Sub-heading — DM Sans 400 / 40px</div><h3>リアルタイムで寄り添うサポート</h3></div>
+  <div class="type-row"><div class="type-label">Body — DM Sans 400 / Noto Sans JP 400 / 16px</div><p>すべてのお客様に最適なタイミングで、パーソナライズされたメッセージを届けます。自動化と人の温かみを両立する新しいコミュニケーション。</p></div>
+  <div class="type-row"><div class="type-label">Caption — 14px / Mono Label — DM Mono 500 12px</div><p style="font-size:14px;color:#7b7b78">最終更新: 2026年4月6日 <span style="font-family:'DM Mono',monospace;background:#eee;padding:2px 8px;border-radius:4px;font-size:12px;margin-left:8px;text-transform:uppercase;letter-spacing:0.6px">v1.2.0</span></p></div>
+</div>
+
+<div class="section section-alt">
+  <div class="label">Components</div>
+  <h3 style="margin-bottom:20px">Cards</h3>
+  <div class="cards">
+    <div class="card"><h4>スターター</h4><p>個人やスモールチーム向けの基本プラン。</p><div class="price">¥2,980<span style="font-size:14px;color:#7b7b78">/月</span></div></div>
+    <div class="card" style="border-color:#ff5600;border-width:2px"><h4>ビジネス</h4><p>成長中のチームに最適な高機能プラン。</p><div class="price">¥7,800<span style="font-size:14px;color:#7b7b78">/月</span></div></div>
+    <div class="card"><h4>エンタープライズ</h4><p>大規模組織向けのカスタムプラン。</p><div class="price">要相談</div></div>
+  </div>
+
+  <h3 style="margin-bottom:20px">Form</h3>
+  <div class="form-group"><label class="form-label">メールアドレス</label><input class="form-input" type="email" placeholder="you@example.com"></div>
+  <div class="form-group"><label class="form-label">お名前</label><input class="form-input" type="text" placeholder="山田 太郎"></div>
+</div>
+
+<div class="section">
+  <div class="label">Elevation</div>
+  <div class="shadow-demo">
+    <div class="shadow-box shadow-1">Level 1</div>
+    <div class="shadow-box shadow-2">Level 2</div>
+    <div class="shadow-box shadow-3">Level 3</div>
+  </div>
+</div>
+
+<!-- Tabs -->
+<div class="section section-alt">
+  <div class="label">Tabs</div>
+  <h3 style="margin-bottom:20px">Underline Variant</h3>
+  <div style="display:flex;gap:0;border-bottom:1px solid #dedbd6;margin-bottom:32px">
+    <div style="padding:12px 20px;font-size:14px;font-weight:500;color:#111111;border-bottom:2px solid #ff5600;cursor:pointer">タブ1</div>
+    <div style="padding:12px 20px;font-size:14px;font-weight:500;color:#7b7b78;border-bottom:2px solid transparent;cursor:pointer">タブ2</div>
+    <div style="padding:12px 20px;font-size:14px;font-weight:500;color:#7b7b78;border-bottom:2px solid transparent;cursor:pointer">タブ3</div>
+  </div>
+  <h3 style="margin-bottom:20px">Pill Variant</h3>
+  <div style="display:flex;gap:8px;margin-bottom:24px">
+    <div style="padding:8px 16px;background:#ff5600;color:#fff;border-radius:9999px;font-size:14px;font-weight:500;cursor:pointer">タブ1</div>
+    <div style="padding:8px 16px;background:#faf9f6;color:#7b7b78;border-radius:9999px;font-size:14px;font-weight:500;cursor:pointer">タブ2</div>
+    <div style="padding:8px 16px;background:#faf9f6;color:#7b7b78;border-radius:9999px;font-size:14px;font-weight:500;cursor:pointer">タブ3</div>
+  </div>
+</div>
+
+<!-- Accordion / FAQ -->
+<div class="section">
+  <div class="label">Accordion / FAQ</div>
+  <div style="border:1px solid #dedbd6;border-radius:8px;overflow:hidden">
+    <div style="padding:16px 20px;border-bottom:1px solid #dedbd6">
+      <div style="font-size:16px;font-weight:600;color:#111111;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center">初心者でも利用できますか？<span style="color:#7b7b78;font-size:14px">&#9660;</span></div>
+      <div style="font-size:16px;font-weight:400;color:#626260;line-height:1.8">はい、専門知識は不要です。直感的なインターフェースで、どなたでもすぐにお使いいただけます。</div>
+    </div>
+    <div style="padding:16px 20px;border-bottom:1px solid #dedbd6">
+      <div style="font-size:16px;font-weight:600;color:#111111;display:flex;justify-content:space-between;align-items:center">料金プランの変更はいつでもできますか？<span style="color:#7b7b78;font-size:14px">&#9654;</span></div>
+    </div>
+    <div style="padding:16px 20px">
+      <div style="font-size:16px;font-weight:600;color:#111111;display:flex;justify-content:space-between;align-items:center">サポート体制について教えてください。<span style="color:#7b7b78;font-size:14px">&#9654;</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Pricing Table -->
+<div class="section section-alt">
+  <div class="label">Pricing Table</div>
+  <div style="display:flex;gap:24px;flex-wrap:wrap">
+    <div style="flex:1;min-width:240px;border:1px solid #dedbd6;border-radius:8px;padding:32px;background:#faf9f6">
+      <div style="font-size:18px;font-weight:600;color:#111111;margin-bottom:8px">ベーシック</div>
+      <div style="font-size:36px;font-weight:700;color:#111111;margin-bottom:4px">¥4,980<span style="font-size:16px;font-weight:400;color:#7b7b78">/月</span></div>
+      <div style="margin:24px 0;display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>基本機能すべて利用可能</div>
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>メールサポート</div>
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>5GBストレージ</div>
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>APIアクセス</div>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;display:flex;height:40px">選択する</button>
+    </div>
+    <div style="flex:1;min-width:240px;border:2px solid #ff5600;border-radius:8px;padding:32px;background:#faf9f6;position:relative">
+      <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#ff5600;color:#fff;padding:4px 16px;border-radius:4px;font-size:13px;font-weight:500">おすすめ</div>
+      <div style="font-size:18px;font-weight:600;color:#111111;margin-bottom:8px">プロ</div>
+      <div style="font-size:36px;font-weight:700;color:#111111;margin-bottom:4px">¥9,800<span style="font-size:16px;font-weight:400;color:#7b7b78">/月</span></div>
+      <div style="margin:24px 0;display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>ベーシック全機能</div>
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>優先サポート</div>
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>50GBストレージ</div>
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>高度な分析機能</div>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;display:flex;height:40px">選択する</button>
+    </div>
+    <div style="flex:1;min-width:240px;border:1px solid #dedbd6;border-radius:8px;padding:32px;background:#faf9f6">
+      <div style="font-size:18px;font-weight:600;color:#111111;margin-bottom:8px">エンタープライズ</div>
+      <div style="font-size:36px;font-weight:700;color:#111111;margin-bottom:4px">要相談</div>
+      <div style="margin:24px 0;display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>プロ全機能</div>
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>専任サポート</div>
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>無制限ストレージ</div>
+        <div style="font-size:16px;color:#111111"><span style="color:#ff5600;margin-right:8px">&#10003;</span>カスタムインテグレーション</div>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;display:flex;height:40px">お問い合わせ</button>
+    </div>
+  </div>
+</div>
+
+<!-- Testimonial -->
+<div class="section">
+  <div class="label">Testimonial</div>
+  <div style="display:flex;gap:24px;flex-wrap:wrap">
+    <div style="flex:1;min-width:240px;background:#faf9f6;border:1px solid #dedbd6;border-radius:8px;padding:24px">
+      <p style="font-size:15px;font-weight:400;color:#111111;line-height:1.8;margin-bottom:16px">「チャットサポートの品質が劇的に向上しました。顧客満足度も過去最高です。」</p>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:40px;height:40px;border-radius:50%;background:#dedbd6;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#111111">田</div>
+        <div><div style="font-size:14px;font-weight:600;color:#111111">田中 太郎</div><div style="font-size:13px;color:#7b7b78">カスタマーサクセス</div></div>
+      </div>
+    </div>
+    <div style="flex:1;min-width:240px;background:#faf9f6;border:1px solid #dedbd6;border-radius:8px;padding:24px">
+      <p style="font-size:15px;font-weight:400;color:#111111;line-height:1.8;margin-bottom:16px">「導入後、問い合わせ対応時間が半分以下になりました。自動化の力を実感しています。」</p>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:40px;height:40px;border-radius:50%;background:#dedbd6;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#111111">佐</div>
+        <div><div style="font-size:14px;font-weight:600;color:#111111">佐藤 花子</div><div style="font-size:13px;color:#7b7b78">プロダクトマネージャー</div></div>
+      </div>
+    </div>
+    <div style="flex:1;min-width:240px;background:#faf9f6;border:1px solid #dedbd6;border-radius:8px;padding:24px">
+      <p style="font-size:15px;font-weight:400;color:#111111;line-height:1.8;margin-bottom:16px">「シンプルなUIで、チーム全員がすぐに使い始められました。」</p>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:40px;height:40px;border-radius:50%;background:#dedbd6;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#111111">鈴</div>
+        <div><div style="font-size:14px;font-weight:600;color:#111111">鈴木 一郎</div><div style="font-size:13px;color:#7b7b78">CEO / 創業者</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Step / Timeline -->
+<div class="section section-alt">
+  <div class="label">Step / Timeline</div>
+  <div style="position:relative;padding-left:48px">
+    <div style="position:absolute;left:15px;top:0;bottom:0;width:2px;background:#dedbd6"></div>
+    <div style="position:relative;margin-bottom:32px">
+      <div style="position:absolute;left:-48px;top:0;width:32px;height:32px;border-radius:50%;background:#ff5600;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">1</div>
+      <div style="font-size:18px;font-weight:600;color:#111111;margin-bottom:4px">アカウント登録</div>
+      <div style="font-size:16px;color:#626260;line-height:1.8">メールアドレスで簡単に登録できます。</div>
+    </div>
+    <div style="position:relative;margin-bottom:32px">
+      <div style="position:absolute;left:-48px;top:0;width:32px;height:32px;border-radius:50%;background:#ff5600;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">2</div>
+      <div style="font-size:18px;font-weight:600;color:#111111;margin-bottom:4px">チャネル設定</div>
+      <div style="font-size:16px;color:#626260;line-height:1.8">Webサイトやアプリにチャットウィジェットを設置します。</div>
+    </div>
+    <div style="position:relative;margin-bottom:32px">
+      <div style="position:absolute;left:-48px;top:0;width:32px;height:32px;border-radius:50%;background:#ff5600;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">3</div>
+      <div style="font-size:18px;font-weight:600;color:#111111;margin-bottom:4px">自動応答設定</div>
+      <div style="font-size:16px;color:#626260;line-height:1.8">よくある質問への自動応答を設定します。</div>
+    </div>
+    <div style="position:relative">
+      <div style="position:absolute;left:-48px;top:0;width:32px;height:32px;border-radius:50%;background:#ff5600;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600">4</div>
+      <div style="font-size:18px;font-weight:600;color:#111111;margin-bottom:4px">運用開始</div>
+      <div style="font-size:16px;color:#626260;line-height:1.8">リアルタイムでお客様とつながりましょう。</div>
+    </div>
+  </div>
+</div>
+
+<!-- Alert -->
+<div class="section">
+  <div class="label">Alert / Notice</div>
+  <div style="background:rgba(255,86,0,0.1);border-left:4px solid #ff5600;border-radius:8px;padding:16px 20px;margin-bottom:16px">
+    <div style="font-size:14px;font-weight:500;color:#111111">新しいメッセージテンプレートが利用可能になりました。テンプレート設定からご確認ください。</div>
+  </div>
+  <div style="background:rgba(0,218,0,0.1);border-left:4px solid #00da00;border-radius:8px;padding:16px 20px;margin-bottom:16px">
+    <div style="font-size:14px;font-weight:500;color:#111111">チャットウィジェットの設置が完了しました。</div>
+  </div>
+  <div style="background:rgba(255,180,0,0.1);border-left:4px solid #ffb400;border-radius:8px;padding:16px 20px;margin-bottom:16px">
+    <div style="font-size:14px;font-weight:500;color:#111111">無料プランの月間メッセージ数の上限に近づいています。</div>
+  </div>
+</div>
+
+<!-- CTA Banner -->
+<div class="section" style="background:#ff5600;padding:48px 40px;text-align:center">
+  <h2 style="font-size:24px;font-weight:700;color:#fff;margin-bottom:16px">お客様との対話を、もっとスマートに</h2>
+  <button class="btn" style="background:#fff;color:#ff5600;border-radius:4px;font-size:16px;font-weight:400;padding:0 14px;height:40px;display:inline-flex;align-items:center">無料で始める</button>
+</div>
+
+<div class="section section-dark">
+  <h2>ダークセクション</h2>
+  <p>オフブラックの背景でコンテンツを際立たせる。オレンジアクセントが暗闇で輝く。</p>
+  <div class="buttons" style="margin-top:16px">
+    <button class="btn btn-primary">無料で試す</button>
+    <button class="btn btn-outline" style="color:#faf9f6;border-color:rgba(250,249,246,0.3)">デモを見る</button>
+  </div>
+</div>
+
+</body>
+</html>

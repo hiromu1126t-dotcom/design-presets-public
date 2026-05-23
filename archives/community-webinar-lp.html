@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>コミュニティ型講座の作り方｜無料ウェビナー｜Connected One</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #fefcfa;
+  --white: #ffffff;
+  --surface: #fff5ef;
+  --surface-pink: #fff0ee;
+  --accent: #f07060;
+  --accent-dark: #d85848;
+  --accent-light: #fde8e4;
+  --orange: #ff9f43;
+  --text-primary: #333333;
+  --text-body: #555555;
+  --text-secondary: #888888;
+  --text-muted: #bbbbbb;
+  --border: rgba(0,0,0,0.06);
+  --shadow-sm: 0 2px 12px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 20px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.1);
+  --radius-card: 20px;
+  --radius-pill: 9999px;
+  --radius-input: 12px;
+  --max-w: 1120px;
+  --font-heading: 'Zen Maru Gothic', sans-serif;
+  --font-body: 'Noto Sans JP', sans-serif;
+  --font-en: 'Nunito', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-body);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.9;
+  letter-spacing: 0.06em;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+  letter-spacing: 0.04em;
+}
+
+/* ========== HEADER ========== */
+.site-header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(254,252,250,0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  height: 64px;
+  display: flex; align-items: center;
+}
+.site-header .container { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+.site-header .logo { font-family: var(--font-heading); font-size: 18px; font-weight: 700; color: var(--text-primary); text-decoration: none; }
+.header-cta {
+  background: var(--accent); color: var(--white);
+  padding: 10px 24px; border-radius: var(--radius-pill);
+  font-family: var(--font-heading); font-size: 14px; font-weight: 700;
+  text-decoration: none; letter-spacing: 0.08em;
+  transition: background 0.2s;
+}
+.header-cta:hover { background: var(--accent-dark); }
+
+/* ========== HERO ========== */
+.hero {
+  padding: 140px 0 80px;
+  text-align: center;
+  background: linear-gradient(180deg, var(--bg) 0%, var(--surface) 100%);
+}
+.hero .badge {
+  display: inline-block;
+  background: var(--accent-light); color: var(--accent-dark);
+  padding: 6px 16px; border-radius: var(--radius-pill);
+  font-size: 13px; font-weight: 500; margin-bottom: 24px;
+}
+.hero h1 { font-size: 36px; line-height: 1.5; margin-bottom: 24px; }
+.hero .sub { font-size: 17px; line-height: 1.9; color: var(--text-body); max-width: 640px; margin: 0 auto 40px; }
+.btn-primary {
+  display: inline-block;
+  background: var(--accent); color: var(--white);
+  padding: 18px 40px; border-radius: var(--radius-pill);
+  font-family: var(--font-heading); font-size: 17px; font-weight: 700;
+  text-decoration: none; letter-spacing: 0.08em;
+  box-shadow: 0 4px 12px rgba(240,112,96,0.3);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.btn-primary:hover { background: var(--accent-dark); box-shadow: 0 6px 20px rgba(240,112,96,0.4); }
+.btn-primary-large { padding: 20px 48px; font-size: 18px; }
+
+/* ========== SECTIONS ========== */
+.section { padding: 80px 0; }
+.section-surface { background: var(--surface); }
+.section-white { background: var(--white); }
+.section-title { font-size: 28px; text-align: center; margin-bottom: 48px; line-height: 1.6; }
+.section-lead { text-align: center; font-size: 17px; color: var(--text-body); max-width: 640px; margin: -32px auto 48px; }
+
+/* ========== PROBLEMS ========== */
+.problems-list { max-width: 680px; margin: 0 auto; }
+.problem-item {
+  display: flex; align-items: flex-start; gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 16px;
+}
+.problem-item:last-child { border-bottom: none; }
+.problem-icon {
+  flex-shrink: 0; width: 28px; height: 28px;
+  background: var(--accent-light); color: var(--accent);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 700; margin-top: 4px;
+}
+.problems-footer { text-align: center; margin-top: 32px; font-size: 17px; font-weight: 500; color: var(--text-primary); font-family: var(--font-heading); }
+
+/* ========== BENEFITS ========== */
+.benefits-grid { display: grid; grid-template-columns: 1fr; gap: 20px; max-width: 800px; margin: 0 auto; }
+.benefit-card {
+  background: var(--white);
+  border-radius: var(--radius-card);
+  padding: 28px 32px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s;
+}
+.benefit-card:hover { box-shadow: var(--shadow-md); }
+.benefit-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px;
+  background: var(--accent); color: var(--white);
+  border-radius: 50%; font-family: var(--font-en); font-size: 14px; font-weight: 700;
+  margin-bottom: 12px;
+}
+.benefit-card h3 { font-size: 18px; margin-bottom: 8px; line-height: 1.6; }
+.benefit-card p { font-size: 15px; color: var(--text-secondary); line-height: 1.8; }
+
+/* ========== SPEAKER ========== */
+.speaker-box {
+  display: flex; gap: 40px; align-items: center;
+  max-width: 800px; margin: 0 auto;
+  background: var(--white); border-radius: var(--radius-card);
+  padding: 40px; box-shadow: var(--shadow-sm);
+}
+.speaker-avatar {
+  flex-shrink: 0; width: 120px; height: 120px;
+  background: linear-gradient(135deg, var(--accent), var(--orange));
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-size: 48px; color: var(--white);
+}
+.speaker-info h3 { font-size: 22px; margin-bottom: 4px; }
+.speaker-title { font-size: 14px; color: var(--text-secondary); margin-bottom: 16px; }
+.speaker-info ul { list-style: none; }
+.speaker-info li { position: relative; padding-left: 20px; margin-bottom: 8px; font-size: 15px; }
+.speaker-info li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+
+/* ========== TESTIMONIALS ========== */
+.testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.testimonial-card {
+  background: var(--white);
+  border-radius: var(--radius-card);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+}
+.testimonial-quote { font-size: 15px; line-height: 1.9; margin-bottom: 20px; font-style: italic; color: var(--text-body); }
+.testimonial-author { display: flex; align-items: center; gap: 12px; }
+.testimonial-avatar {
+  width: 40px; height: 40px; background: var(--accent-light);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-size: 16px; color: var(--accent);
+}
+.testimonial-name { font-size: 14px; font-weight: 600; color: var(--text-primary); }
+.testimonial-role { font-size: 13px; color: var(--text-secondary); }
+
+/* ========== DETAILS TABLE ========== */
+.details-table {
+  max-width: 600px; margin: 0 auto;
+  background: var(--white);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.details-row {
+  display: flex; border-bottom: 1px solid var(--border);
+}
+.details-row:last-child { border-bottom: none; }
+.details-label {
+  flex-shrink: 0; width: 120px;
+  background: var(--surface);
+  padding: 16px 20px;
+  font-size: 14px; font-weight: 600; color: var(--text-primary);
+  font-family: var(--font-heading);
+}
+.details-value { padding: 16px 20px; font-size: 15px; }
+
+/* ========== BONUSES ========== */
+.bonus-list { max-width: 700px; margin: 0 auto; }
+.bonus-item {
+  background: var(--white);
+  border-radius: var(--radius-card);
+  padding: 28px 32px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow-sm);
+}
+.bonus-tag {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--accent), var(--orange));
+  color: var(--white);
+  padding: 4px 14px; border-radius: var(--radius-pill);
+  font-size: 12px; font-weight: 700; margin-bottom: 12px;
+  font-family: var(--font-heading);
+}
+.bonus-item h3 { font-size: 17px; margin-bottom: 8px; }
+.bonus-item p { font-size: 14px; color: var(--text-secondary); }
+
+/* ========== FAQ ========== */
+.faq-list { max-width: 700px; margin: 0 auto; background: var(--white); border-radius: var(--radius-card); overflow: hidden; box-shadow: var(--shadow-sm); }
+.faq-item { border-bottom: 1px solid var(--border); }
+.faq-item:last-child { border-bottom: none; }
+.faq-q {
+  padding: 20px 24px;
+  font-size: 16px; font-weight: 600; color: var(--text-primary);
+  cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.faq-q::after { content: '+'; font-size: 20px; color: var(--text-muted); }
+.faq-a { padding: 0 24px 20px; font-size: 15px; color: var(--text-body); line-height: 1.9; }
+
+/* ========== CTA BANNER ========== */
+.cta-banner {
+  background: linear-gradient(135deg, var(--accent), var(--orange));
+  border-radius: var(--radius-card);
+  padding: 56px 40px;
+  text-align: center;
+  color: var(--white);
+  max-width: 800px;
+  margin: 0 auto;
+}
+.cta-banner h2 { color: var(--white); font-size: 26px; margin-bottom: 16px; line-height: 1.6; }
+.cta-banner p { font-size: 16px; opacity: 0.9; margin-bottom: 32px; line-height: 1.8; max-width: 560px; margin-left: auto; margin-right: auto; margin-bottom: 32px; }
+.btn-white {
+  display: inline-block;
+  background: var(--white); color: var(--accent);
+  padding: 18px 40px; border-radius: var(--radius-pill);
+  font-family: var(--font-heading); font-size: 17px; font-weight: 700;
+  text-decoration: none; letter-spacing: 0.08em;
+  transition: transform 0.2s;
+}
+.btn-white:hover { transform: translateY(-2px); }
+
+/* ========== PS ========== */
+.ps-section { max-width: 640px; margin: 0 auto; text-align: center; }
+.ps-section p { font-size: 15px; color: var(--text-body); line-height: 2.0; }
+.ps-label { font-family: var(--font-heading); font-weight: 700; color: var(--text-primary); }
+
+/* ========== FOOTER ========== */
+.site-footer {
+  background: var(--text-primary);
+  padding: 40px 0;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+/* ========== MOBILE ========== */
+@media (max-width: 768px) {
+  .hero { padding: 120px 0 60px; }
+  .hero h1 { font-size: 26px; }
+  .section { padding: 60px 0; }
+  .section-title { font-size: 22px; }
+  .speaker-box { flex-direction: column; text-align: center; padding: 28px; }
+  .speaker-avatar { width: 80px; height: 80px; font-size: 32px; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .details-label { width: 100px; font-size: 13px; }
+  .cta-banner { padding: 40px 24px; }
+  .cta-banner h2 { font-size: 22px; }
+  .btn-primary, .btn-white { padding: 16px 32px; font-size: 16px; }
+  .btn-primary-large { padding: 18px 36px; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container">
+    <a href="https://connected-one.world" class="logo">Connected One</a>
+    <a href="#register" class="header-cta">無料で参加する</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <span class="badge">無料ウェビナー｜オンライン講座・コミュニティ運営者向け</span>
+    <h1>講座の完了率が変わる。<br>「学び×交流×販売」を1つにした<br>"コミュニティ型講座"の作り方</h1>
+    <p class="sub">動画を作った。講座ページも用意した。でも受講が途中で止まる——。<br>その原因は「バラバラのツール」にあります。<br>60分で、講座・コミュニティ・販売導線を"つなげて"自動化する方法をお見せします。</p>
+    <a href="#register" class="btn-primary btn-primary-large">無料で参加する（残席あり）</a>
+  </div>
+</section>
+
+<!-- PROBLEMS -->
+<section class="section section-white">
+  <div class="container">
+    <h2 class="section-title">こんなお悩みありませんか？</h2>
+    <div class="problems-list">
+      <div class="problem-item">
+        <span class="problem-icon">1</span>
+        <span>オンライン講座を作ったのに、受講完了率が30%以下で止まっている</span>
+      </div>
+      <div class="problem-item">
+        <span class="problem-icon">2</span>
+        <span>講座とコミュニティが別ツールで、受講者が行き来に疲れて離脱する</span>
+      </div>
+      <div class="problem-item">
+        <span class="problem-icon">3</span>
+        <span>受講者同士の交流が生まれず、「一人で動画を見て終わり」になっている</span>
+      </div>
+      <div class="problem-item">
+        <span class="problem-icon">4</span>
+        <span>講座の中で次の商品を案内したいが、導線が途切れてしまう</span>
+      </div>
+      <div class="problem-item">
+        <span class="problem-icon">5</span>
+        <span>LMS、コミュニティ、メール配信、決済…ツールが5個以上になって管理しきれない</span>
+      </div>
+    </div>
+    <p class="problems-footer">1つでも当てはまるなら、このウェビナーがお役に立ちます。</p>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">このウェビナーで学べること</h2>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <span class="benefit-num">1</span>
+        <h3>受講完了率を上げる「コミュニティ型講座」の設計法</h3>
+        <p>動画+交流+通知が連動する仕組みで、受講者が自然と最後まで進む環境の作り方</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-num">2</span>
+        <h3>5つのツールを1つにまとめる具体的な手順</h3>
+        <p>LMS・コミュニティ・メール・決済・CRMをConnected Oneで統合するステップを実演</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-num">3</span>
+        <h3>「申し込んだ瞬間」から自動で始まるコミュニティ運営</h3>
+        <p>購入→グループ参加→コンテンツ開放→通知まで、すべて自動化するオートメーション設計</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-num">4</span>
+        <h3>受講者の声が"次の集客"になるレビュー自動収集</h3>
+        <p>満足度の高いタイミングでレビューを集め、LPや広告の素材にする方法</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-num">5</span>
+        <h3>講座内でアップセル・クロスセルを自然に組み込む方法</h3>
+        <p>無料→有料、基本→上位講座への導線を、押し売り感なく設計するテクニック</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPEAKER -->
+<section class="section section-surface">
+  <div class="container">
+    <h2 class="section-title">講師紹介</h2>
+    <div class="speaker-box">
+      <div class="speaker-avatar">髙</div>
+      <div class="speaker-info">
+        <h3>髙橋拡</h3>
+        <p class="speaker-title">株式会社コネクティッドビレッジ 代表</p>
+        <ul>
+          <li>Connected One 開発・運営。2,000社以上が利用するオールインワンマーケティングプラットフォーム</li>
+          <li>コーチ・コンサルタント・オンラインスクール運営者の「仕組み化」を支援して10年以上</li>
+          <li>自社でも講座型コミュニティを運営し、受講完了率80%以上を継続</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">参加者の声</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <p class="testimonial-quote">「バラバラだったツールが1つになって、運営の手間が激減しました。以前はLMS・Discord・メルマガ・Stripeを別々に管理していましたが、Connected Oneに統合したことで毎月10時間以上の管理時間が削減できました。」</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div>
+            <div class="testimonial-name">Aさん</div>
+            <div class="testimonial-role">コーチング事業</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-quote">「受講者同士の交流が生まれて、講座の満足度が上がりました。講座ページにコメント機能と投稿機能がついているので、受講者が自然と感想や質問を共有するように。講座完了率が45%→78%に。」</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">B</div>
+          <div>
+            <div class="testimonial-name">Bさん</div>
+            <div class="testimonial-role">オンラインスクール運営</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-quote">「申し込みから講座開始まで、何もしなくても動いている。購入と同時にグループ参加・ドリップ配信開始・ウェルカムメール送信…全部自動。運営側のオペレーションがほぼゼロに。」</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">C</div>
+          <div>
+            <div class="testimonial-name">Cさん</div>
+            <div class="testimonial-role">セミナー講師</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DETAILS -->
+<section class="section section-surface" id="register">
+  <div class="container">
+    <h2 class="section-title">ウェビナー詳細</h2>
+    <div class="details-table">
+      <div class="details-row">
+        <div class="details-label">日時</div>
+        <div class="details-value">○月○日（○）20:00〜21:00</div>
+      </div>
+      <div class="details-row">
+        <div class="details-label">形式</div>
+        <div class="details-value">オンライン（Zoom）</div>
+      </div>
+      <div class="details-row">
+        <div class="details-label">参加費</div>
+        <div class="details-value" style="color: var(--accent); font-weight: 700; font-family: var(--font-heading);">無料</div>
+      </div>
+      <div class="details-row">
+        <div class="details-label">定員</div>
+        <div class="details-value">50名（先��順）</div>
+      </div>
+      <div class="details-row">
+        <div class="details-label">対象</div>
+        <div class="details-value">オンライン講座・コミュニティを運営中 or これから始めたい方</div>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="#" class="btn-primary btn-primary-large">今すぐ無料で参加する</a>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">参加特典</h2>
+    <div class="bonus-list">
+      <div class="bonus-item">
+        <span class="bonus-tag">特典 1</span>
+        <h3>コミュニティ型講座 設計テンプレート（PDF）</h3>
+        <p>講座構成・コンテンツ開放スケジュール・グループ設計を1枚にまとめたワークシート。通常¥5,000で提供している内容です。</p>
+      </div>
+      <div class="bonus-item">
+        <span class="bonus-tag">特典 2</span>
+        <h3>講座×コミュニティ 機能比較表</h3>
+        <p>Connected One・Teachable・Thinkific・Discord+LMS連携の機能比較を一覧化。ツール選定の判断材料にそのまま使えます。</p>
+      </div>
+      <div class="bonus-item">
+        <span class="bonus-tag">特典 3</span>
+        <h3>ウェビナー参加者限定 個別相談（30分）</h3>
+        <p>先着10名様に、あなたの講座・コミュニティの設計を一緒に考える個別相談を無料で実施します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-surface">
+  <div class="container">
+    <h2 class="section-title">よくある質問</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">オンライン講座をまだ作っていませんが参加できますか？</div>
+        <div class="faq-a">はい。これから講座を作りたい方にこそ、最初の設計段階で「コミュニティ型」の考え方を知っておいていただきたいです。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Connected Oneを使っていなくても参考になりますか？</div>
+        <div class="faq-a">はい。コミュニティ型講座の設計思想はどのツールでも応用できます。ただし、実演はConnected Oneの画面で行います。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">録画アーカイブはありますか？</div>
+        <div class="faq-a">はい。参加登録いただいた方全員に、後日録画をお届けします。当日参加できなくても特典は受け取れます。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">商品の売り込みはありますか？</div>
+        <div class="faq-a">ウェビナーの最後にConnected Oneのご紹介はしますが、大半の時間は実践ノウハウの共有です。売り込みが目的ではありません。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="section">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>2,000社以上が選んだ<br>「つながる講座設計」の方法を、<br>60分で学んでみませんか？</h2>
+      <p>無料・録画あり・特典つき。リスクはゼロです。</p>
+      <a href="#register" class="btn-white">今すぐ無料で参加する</a>
+    </div>
+  </div>
+</section>
+
+<!-- PS -->
+<section class="section" style="padding-top: 0;">
+  <div class="container">
+    <div class="ps-section">
+      <p><span class="ps-label">PS.</span> 正直なところ、コミュニティ機能がなくても講座は作れます。でも、受講者が「最後まで学びきる」講座、受講者同士が「勝手に盛り上がる」講座、受講者の声が「次の集客」になる講座——それを実現するには、"つながった設計"が必要です。その全体像を60分でお見せします。</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; Connected One by 株式会社コネクティッドビレッジ</p>
+  </div>
+</footer>
+
+</body>
+</html>
